@@ -1,0 +1,11 @@
+// Resource groups sin recursos (ruido operativo, candidatos a eliminar).
+resourcecontainers
+| where type =~ 'microsoft.resources/subscriptions/resourcegroups'
+| extend rgKey = strcat(tolower(name), '--', subscriptionId)
+| join kind=leftouter (
+    resources
+    | extend rgKey = strcat(tolower(resourceGroup), '--', subscriptionId)
+    | summarize recursos = count() by rgKey
+) on rgKey
+| where isnull(recursos)
+| project id, subscriptionId, resourceGroup = name, location, tags

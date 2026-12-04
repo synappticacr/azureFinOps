@@ -1,0 +1,14 @@
+// Componentes de red de costo fijo relevante: gateways, firewalls, App Gateway, Bastion, NAT, Front Door, ER.
+resources
+| where type in~ (
+    'microsoft.network/virtualnetworkgateways', 'microsoft.network/azurefirewalls', 'microsoft.network/firewallpolicies',
+    'microsoft.network/applicationgateways', 'microsoft.network/bastionhosts', 'microsoft.network/natgateways',
+    'microsoft.network/expressroutecircuits', 'microsoft.network/frontdoors', 'microsoft.cdn/profiles',
+    'microsoft.network/loadbalancers', 'microsoft.network/privatednszones', 'microsoft.network/ddosprotectionplans',
+    'microsoft.network/virtualhubs', 'microsoft.network/privateendpoints')
+| project id, name, type, resourceGroup, subscriptionId, location, tags,
+    skuName = coalesce(tostring(sku.name), tostring(properties.sku.name)),
+    skuTier = coalesce(tostring(sku.tier), tostring(properties.sku.tier)),
+    capacity = coalesce(toint(sku.capacity), toint(properties.sku.capacity)),
+    autoscale = properties.autoscaleConfiguration,
+    backendPools = array_length(properties.backendAddressPools)

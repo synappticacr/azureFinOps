@@ -1,0 +1,13 @@
+// Storage accounts: redundancia, tier por defecto y postura de seguridad básica.
+resources
+| where type =~ 'microsoft.storage/storageaccounts'
+| project id, name, kind, resourceGroup, subscriptionId, location, tags,
+    sku = tostring(sku.name),
+    accessTier = tostring(properties.accessTier),
+    allowBlobPublicAccess = tobool(properties.allowBlobPublicAccess),
+    minimumTlsVersion = tostring(properties.minimumTlsVersion),
+    httpsOnly = tobool(properties.supportsHttpsTrafficOnly),
+    allowSharedKeyAccess = tobool(properties.allowSharedKeyAccess),
+    networkDefaultAction = tostring(properties.networkAcls.defaultAction),
+    publicNetworkAccess = tostring(properties.publicNetworkAccess),
+    isHnsEnabled = tobool(properties.isHnsEnabled)

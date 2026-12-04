@@ -1,0 +1,7 @@
+// Claves de etiqueta en uso y su cobertura (para diseñar la taxonomía de tags).
+resources
+| where isnotnull(tags) and tostring(tags) !in ('', '{}')
+| mv-expand bagexpansion=array tags
+| extend tagKey = tostring(tags[0])
+| summarize recursos = count() by tagKey
+| order by recursos desc

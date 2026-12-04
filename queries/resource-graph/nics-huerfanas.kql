@@ -1,0 +1,5 @@
+// Interfaces de red sin VM ni private endpoint (residuos de despliegues).
+resources
+| where type =~ 'microsoft.network/networkinterfaces'
+| where isnull(properties.virtualMachine) and isnull(properties.privateEndpoint) and isnull(properties.privateLinkService)
+| project id, name, resourceGroup, subscriptionId, location, tags

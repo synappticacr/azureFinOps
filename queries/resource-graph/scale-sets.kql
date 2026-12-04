@@ -1,0 +1,8 @@
+// Virtual Machine Scale Sets: capacidad, SKU, modo de orquestación y Spot.
+resources
+| where type =~ 'microsoft.compute/virtualmachinescalesets'
+| project id, name, resourceGroup, subscriptionId, location, zones, tags,
+    vmSize = tostring(sku.name), capacity = toint(sku.capacity),
+    orchestrationMode = tostring(properties.orchestrationMode),
+    priority = tostring(properties.virtualMachineProfile.priority),
+    licenseType = tostring(properties.virtualMachineProfile.licenseType)

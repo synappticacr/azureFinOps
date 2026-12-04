@@ -1,0 +1,20 @@
+// Bases de datos administradas: Azure SQL (DB, pools, MI), PostgreSQL/MySQL flexibles, Cosmos DB, Redis.
+resources
+| where type in~ (
+    'microsoft.sql/servers/databases', 'microsoft.sql/servers/elasticpools', 'microsoft.sql/managedinstances',
+    'microsoft.dbforpostgresql/flexibleservers', 'microsoft.dbformysql/flexibleservers',
+    'microsoft.documentdb/databaseaccounts', 'microsoft.cache/redis', 'microsoft.cache/redisenterprise')
+| where not(type =~ 'microsoft.sql/servers/databases' and name =~ 'master')
+| project id, name, type, kind, resourceGroup, subscriptionId, location, tags,
+    skuName = tostring(sku.name), skuTier = tostring(sku.tier), skuCapacity = toint(sku.capacity),
+    serviceObjective = tostring(properties.currentServiceObjectiveName),
+    licenseType = tostring(properties.licenseType),
+    elasticPoolId = tostring(properties.elasticPoolId),
+    autoPauseDelay = toint(properties.autoPauseDelay),
+    maxSizeBytes = tolong(properties.maxSizeBytes),
+    zoneRedundant = tobool(properties.zoneRedundant),
+    storageGB = toint(properties.storage.storageSizeGB),
+    haMode = tostring(properties.highAvailability.mode),
+    backupRetentionDays = toint(properties.backup.backupRetentionDays),
+    capabilities = properties.capabilities,
+    locations = properties.locations

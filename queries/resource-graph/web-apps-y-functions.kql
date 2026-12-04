@@ -1,0 +1,10 @@
+// Web Apps / Function Apps: plan, estado, runtime, always on, slots.
+resources
+| where type =~ 'microsoft.web/sites' or type =~ 'microsoft.web/sites/slots'
+| project id, name, type, kind, resourceGroup, subscriptionId, location, tags,
+    state = tostring(properties.state),
+    serverFarmId = tostring(properties.serverFarmId),
+    httpsOnly = tobool(properties.httpsOnly),
+    linuxFx = tostring(properties.siteConfig.linuxFxVersion),
+    publicNetworkAccess = tostring(properties.publicNetworkAccess),
+    defaultHostName = tostring(properties.defaultHostName)

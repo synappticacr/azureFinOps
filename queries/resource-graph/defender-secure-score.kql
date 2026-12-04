@@ -1,0 +1,6 @@
+// Microsoft Defender for Cloud: Secure Score por suscripción.
+securityresources
+| where type =~ 'microsoft.security/securescores'
+| project id, subscriptionId,
+    current = todouble(properties.score.current), max = todouble(properties.score.max),
+    percentage = todouble(properties.score.percentage)

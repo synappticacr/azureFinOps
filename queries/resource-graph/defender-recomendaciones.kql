@@ -1,0 +1,8 @@
+// Recomendaciones de seguridad no saludables agrupadas por control y severidad.
+securityresources
+| where type =~ 'microsoft.security/assessments'
+| where tostring(properties.status.code) =~ 'Unhealthy'
+| summarize recursos = count() by subscriptionId,
+    recomendacion = tostring(properties.displayName),
+    severidad = tostring(properties.metadata.severity)
+| order by recursos desc

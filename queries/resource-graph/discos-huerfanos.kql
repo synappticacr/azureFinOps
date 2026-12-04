@@ -1,0 +1,10 @@
+// Discos administrados no conectados a ninguna VM: se pagan completos sin uso.
+resources
+| where type =~ 'microsoft.compute/disks'
+| extend diskState = tostring(properties.diskState)
+| where diskState =~ 'Unattached' or (isempty(managedBy) and diskState !~ 'ActiveSAS')
+| project id, name, resourceGroup, subscriptionId, location,
+    sku = tostring(sku.name), diskSizeGB = toint(properties.diskSizeGB),
+    tier = tostring(properties.tier), diskState,
+    timeCreated = todatetime(properties.timeCreated), tags
+| order by diskSizeGB desc

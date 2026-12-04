@@ -1,0 +1,4 @@
+// Conteo de recursos por tipo y región.
+resources
+| summarize recursos = count() by type, location, subscriptionId
+| order by recursos desc

@@ -1,0 +1,5 @@
+// Planes de Defender for Cloud habilitados (impacto directo en costo).
+securityresources
+| where type =~ 'microsoft.security/pricings'
+| project id, subscriptionId, plan = name,
+    tier = tostring(properties.pricingTier), subPlan = tostring(properties.subPlan)

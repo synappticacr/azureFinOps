@@ -1,0 +1,4 @@
+// Recursos sin etiquetas (impiden asignar costos por cliente/proyecto/ambiente).
+resources
+| where isnull(tags) or tostring(tags) in ('', '{}')
+| project id, name, type, resourceGroup, subscriptionId, location

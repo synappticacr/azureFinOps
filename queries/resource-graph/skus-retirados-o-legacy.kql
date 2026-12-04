@@ -1,0 +1,7 @@
+// SKUs retirados por Microsoft (Basic Public IP y Basic Load Balancer: retiro 30-sep-2025)
+// y discos no administrados (retiro 30-sep-2025). Riesgo operativo inmediato.
+resources
+| where (type =~ 'microsoft.network/publicipaddresses' and sku.name =~ 'Basic')
+    or (type =~ 'microsoft.network/loadbalancers' and sku.name =~ 'Basic')
+    or (type =~ 'microsoft.compute/virtualmachines' and isnotempty(properties.storageProfile.osDisk.vhd.uri))
+| project id, name, type, resourceGroup, subscriptionId, location, sku = tostring(sku.name), tags

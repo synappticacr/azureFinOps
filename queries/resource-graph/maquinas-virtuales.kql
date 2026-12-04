@@ -1,0 +1,15 @@
+// VMs: tamaño, estado de energía (stopped != deallocated: stopped sigue cobrando cómputo),
+// licencia (Azure Hybrid Benefit), prioridad (Spot) y zona.
+resources
+| where type =~ 'microsoft.compute/virtualmachines'
+| project id, name, resourceGroup, subscriptionId, location, zones, tags,
+    vmSize = tostring(properties.hardwareProfile.vmSize),
+    powerState = tostring(properties.extended.instanceView.powerState.code),
+    osType = tostring(properties.storageProfile.osDisk.osType),
+    osImage = strcat(tostring(properties.storageProfile.imageReference.offer), ' ', tostring(properties.storageProfile.imageReference.sku)),
+    licenseType = tostring(properties.licenseType),
+    priority = tostring(properties.priority),
+    osDiskSku = tostring(properties.storageProfile.osDisk.managedDisk.storageAccountType),
+    dataDisks = array_length(properties.storageProfile.dataDisks),
+    availabilitySet = tostring(properties.availabilitySet.id),
+    vmss = tostring(properties.virtualMachineScaleSet.id)

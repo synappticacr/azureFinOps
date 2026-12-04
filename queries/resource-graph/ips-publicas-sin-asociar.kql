@@ -1,0 +1,7 @@
+// IPs públicas no asociadas (las IPv4 públicas tienen costo por hora aunque no se usen).
+resources
+| where type =~ 'microsoft.network/publicipaddresses'
+| where isnull(properties.ipConfiguration) and isnull(properties.natGateway) and isnull(properties.linkedPublicIPAddress)
+| project id, name, resourceGroup, subscriptionId, location,
+    sku = tostring(sku.name), allocation = tostring(properties.publicIPAllocationMethod),
+    ipAddress = tostring(properties.ipAddress), tags

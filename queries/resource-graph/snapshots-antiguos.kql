@@ -1,0 +1,9 @@
+// Snapshots de disco con más de 90 días.
+resources
+| where type =~ 'microsoft.compute/snapshots'
+| extend timeCreated = todatetime(properties.timeCreated)
+| where timeCreated < ago(90d)
+| project id, name, resourceGroup, subscriptionId, location,
+    sku = tostring(sku.name), diskSizeGB = toint(properties.diskSizeGB),
+    incremental = tobool(properties.incremental), timeCreated, tags
+| order by timeCreated asc

@@ -1,0 +1,23 @@
+# Archivos comprimidos de snapshots (el contenido ya se versiona en la carpeta)
+data/snapshots/*.tar.gz
+
+# Secretos y credenciales: nunca versionar
+*.pem
+*.pfx
+*.key
+*.publishsettings
+.env
+.env.*
+*secret*
+*credential*
+azureProfile.json
+accessTokens.json
+msal_token_cache.*
+
+# Python / editores / SO
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,15 @@
+// Recomendaciones de Azure Advisor (todas las categorías; Cost trae ahorro estimado).
+advisorresources
+| where type =~ 'microsoft.advisor/recommendations'
+| extend p = properties
+| project id, subscriptionId, resourceGroup,
+    category = tostring(p.category), impact = tostring(p.impact),
+    problem = tostring(p.shortDescription.problem), solution = tostring(p.shortDescription.solution),
+    impactedField = tostring(p.impactedField), impactedValue = tostring(p.impactedValue),
+    resourceId = tostring(p.resourceMetadata.resourceId),
+    recommendationTypeId = tostring(p.recommendationTypeId),
+    savingsAmount = todouble(p.extendedProperties.savingsAmount),
+    annualSavingsAmount = todouble(p.extendedProperties.annualSavingsAmount),
+    savingsCurrency = tostring(p.extendedProperties.savingsCurrency),
+    extendedProperties = p.extendedProperties,
+    lastUpdated = todatetime(p.lastUpdated)

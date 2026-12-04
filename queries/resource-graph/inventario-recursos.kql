@@ -1,0 +1,3 @@
+// Inventario completo de recursos (base de todo el análisis).
+resources
+| project id, name, type, kind, location, resourceGroup, subscriptionId, sku, tags, managedBy, zones, properties

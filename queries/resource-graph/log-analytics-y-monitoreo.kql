@@ -1,0 +1,11 @@
+// Workspaces de Log Analytics (retención, tier, daily cap) y Application Insights.
+resources
+| where type in~ ('microsoft.operationalinsights/workspaces', 'microsoft.insights/components')
+| project id, name, type, resourceGroup, subscriptionId, location, tags,
+    skuName = tostring(properties.sku.name),
+    capacityReservationGB = toint(properties.sku.capacityReservationLevel),
+    retentionInDays = toint(properties.retentionInDays),
+    dailyQuotaGb = todouble(properties.workspaceCapping.dailyQuotaGb),
+    workspaceResourceId = tostring(properties.WorkspaceResourceId),
+    ingestionMode = tostring(properties.IngestionMode),
+    samplingPercentage = todouble(properties.SamplingPercentage)

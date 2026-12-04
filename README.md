@@ -1,0 +1,70 @@
+# Azure Infra Assessment — Synapptica
+
+Repositorio de trabajo para **analizar toda la infraestructura cloud de Synapptica en Azure**, producir un
+**diagnóstico** (costos, arquitectura, seguridad, operación) y un **plan de acción priorizado** con foco en
+**optimización de costos (FinOps)** sin degradar confiabilidad ni seguridad.
+
+Todo el contexto del análisis vive aquí: objetivos, supuestos, datos recolectados, hallazgos, decisiones y avance.
+
+## Estado
+
+| Fase | Estado | Entregable |
+|---|---|---|
+| 0. Preparación (repo, metodología, recolector) | ✅ Completo | Este repositorio |
+| 1. Accesos e información de negocio | ⏳ Pendiente del CTO | [`docs/02-solicitud-de-accesos.md`](docs/02-solicitud-de-accesos.md), [`docs/03-cuestionario-cto.md`](docs/03-cuestionario-cto.md) |
+| 2. Recolección (snapshot) | ⏳ Pendiente | `data/snapshots/<fecha>/` |
+| 3. Diagnóstico | ⏳ Pendiente | [`diagnostico/`](diagnostico/) |
+| 4. Plan de acción | ⏳ Pendiente | [`plan-accion/`](plan-accion/) |
+| 5. Ejecución y seguimiento (FinOps continuo) | ⏳ Pendiente | `plan-accion/seguimiento.md` |
+
+## Estructura
+
+```
+.
+├── CLAUDE.md                     # Contexto e instrucciones para sesiones de Claude Code
+├── docs/
+│   ├── 00-contexto.md            # Qué sabemos de Synapptica y su plataforma (hechos vs. supuestos)
+│   ├── 01-alcance-y-metodologia.md
+│   ├── 02-solicitud-de-accesos.md  # Qué accesos se necesitan y cómo otorgarlos (mínimo privilegio)
+│   ├── 03-cuestionario-cto.md    # Información de negocio que no está en Azure
+│   └── 04-palancas-de-optimizacion.md  # Checklist FinOps por servicio
+├── queries/resource-graph/*.kql  # Consultas de Azure Resource Graph (una por dataset)
+├── scripts/
+│   ├── collect.py                # Recolector de SOLO LECTURA (Python stdlib + az CLI)
+│   └── summarize.py              # Genera RESUMEN.md de un snapshot
+├── data/snapshots/<fecha>/       # Datos crudos recolectados (versionados)
+├── diagnostico/                  # Informe de diagnóstico
+├── plan-accion/                  # Plan priorizado y seguimiento
+└── decisiones/                   # ADRs del proceso de análisis
+```
+
+## Cómo generar un snapshot (5 minutos, en Azure Cloud Shell)
+
+1. Abrir <https://shell.azure.com> (Bash) con una cuenta que tenga los roles de
+   [`docs/02-solicitud-de-accesos.md`](docs/02-solicitud-de-accesos.md).
+2. Clonar este repo y ejecutar:
+
+```bash
+git clone https://github.com/synappticacr/azure-infra-assessment.git && cd azure-infra-assessment
+```
+
+```bash
+python3 scripts/collect.py --months 12
+```
+
+```bash
+python3 scripts/summarize.py data/snapshots/$(date +%F)
+```
+
+3. Subir el resultado (`git add data/snapshots && git commit && git push`) o descargar el `.tar.gz`
+   generado en `data/snapshots/` y adjuntarlo.
+
+El recolector **solo lee**: no crea, modifica ni borra recursos. Ver detalle en
+[`decisiones/ADR-0001-recoleccion-solo-lectura.md`](decisiones/ADR-0001-recoleccion-solo-lectura.md).
+
+## Principios
+
+- **Datos antes que opiniones**: cada hallazgo referencia el dataset del snapshot que lo respalda.
+- **Ahorro con riesgo controlado**: ninguna acción baja confiabilidad/seguridad sin decisión explícita.
+- **Mínimo privilegio**: la recolección usa roles de lectura únicamente.
+- **Sin secretos en el repo**: ni llaves, ni connection strings, ni tokens.

@@ -1,0 +1,11 @@
+// AKS: versión, tier, estado y node pools (autoscaling, Spot, tamaños).
+resources
+| where type =~ 'microsoft.containerservice/managedclusters'
+| project id, name, resourceGroup, subscriptionId, location, tags,
+    kubernetesVersion = tostring(properties.kubernetesVersion),
+    skuTier = tostring(sku.tier),
+    powerState = tostring(properties.powerState.code),
+    nodeResourceGroup = tostring(properties.nodeResourceGroup),
+    networkPlugin = tostring(properties.networkProfile.networkPlugin),
+    agentPools = properties.agentPoolProfiles,
+    autoUpgrade = tostring(properties.autoUpgradeProfile.upgradeChannel)

@@ -1,0 +1,11 @@
+// App Service Plans: SKU, instancias y cantidad de apps (numberOfSites = 0 => plan vacío pagando).
+resources
+| where type =~ 'microsoft.web/serverfarms'
+| project id, name, resourceGroup, subscriptionId, location, tags, kind,
+    skuName = tostring(sku.name), skuTier = tostring(sku.tier), instances = toint(sku.capacity),
+    numberOfSites = toint(properties.numberOfSites),
+    perSiteScaling = tobool(properties.perSiteScaling),
+    zoneRedundant = tobool(properties.zoneRedundant),
+    elasticScale = tobool(properties.elasticScaleEnabled),
+    maxElasticWorkers = toint(properties.maximumElasticWorkerCount)
+| order by numberOfSites asc

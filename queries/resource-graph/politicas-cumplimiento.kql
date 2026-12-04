@@ -1,0 +1,7 @@
+// Estado de cumplimiento de Azure Policy por asignación.
+policyresources
+| where type =~ 'microsoft.policyinsights/policystates'
+| summarize recursos = count() by subscriptionId,
+    assignment = tostring(properties.policyAssignmentName),
+    definition = tostring(properties.policyDefinitionName),
+    complianceState = tostring(properties.complianceState)

@@ -1,0 +1,9 @@
+// Suscripciones (quotaId revela el tipo de oferta: EA, MCA, PAYG, CSP, MSDN/Dev-Test) y management groups.
+resourcecontainers
+| where type in~ ('microsoft.resources/subscriptions', 'microsoft.management/managementgroups')
+| project id, name, type, subscriptionId, tags,
+    state = tostring(properties.state),
+    quotaId = tostring(properties.subscriptionPolicies.quotaId),
+    spendingLimit = tostring(properties.subscriptionPolicies.spendingLimit),
+    displayName = tostring(properties.displayName),
+    managementGroupAncestors = properties.managementGroupAncestorsChain
