@@ -1,4 +1,4 @@
-# Azure Infra Assessment — Synapptica
+# azureFinOps — Assessment de infraestructura Azure de Synapptica
 
 Repositorio de trabajo para **analizar toda la infraestructura cloud de Synapptica en Azure**, producir un
 **diagnóstico** (costos, arquitectura, seguridad, operación) y un **plan de acción priorizado** con foco en
@@ -45,7 +45,7 @@ Todo el contexto del análisis vive aquí: objetivos, supuestos, datos recolecta
 2. Clonar este repo y ejecutar:
 
 ```bash
-git clone https://github.com/synappticacr/azure-infra-assessment.git && cd azure-infra-assessment
+git clone https://github.com/synappticacr/azureFinOps.git && cd azureFinOps
 ```
 
 ```bash
