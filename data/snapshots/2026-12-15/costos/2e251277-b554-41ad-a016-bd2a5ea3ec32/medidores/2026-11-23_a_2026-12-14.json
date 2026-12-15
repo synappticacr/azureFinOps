@@ -1,0 +1,1051 @@
+{
+ "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+ "from": "2026-11-23",
+ "to": "2026-12-14",
+ "type": "ActualCost",
+ "rows": [
+  {
+   "Cost": 0.0277510660933331,
+   "CostUSD": 0.0277510660933331,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/me_voz-bcr-cae_rg-voz-bcr-eus2_eastus2/providers/microsoft.network/loadbalancers/capp-svc-lb",
+   "Meter": "Standard Data Processed",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 13.2,
+   "CostUSD": 13.2,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/me_voz-bcr-cae_rg-voz-bcr-eus2_eastus2/providers/microsoft.network/loadbalancers/capp-svc-lb",
+   "Meter": "Standard Included LB Rules and Outbound Rules",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/me_voz-bcr-cae_rg-voz-bcr-eus2_eastus2/providers/microsoft.network/publicipaddresses/capp-svc-lb-ip",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 6.8954112,
+   "CostUSD": 6.8954112,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/disks/vm-ticket-mobile_osdisk_1_29590c098b244b9eb243d086cde0222a",
+   "Meter": "E10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.8363564,
+   "CostUSD": 0.8363564,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/disks/vm-ticket-mobile_osdisk_1_29590c098b244b9eb243d086cde0222a",
+   "Meter": "E4 LRS Disk Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 33.865069095,
+   "CostUSD": 33.865069095,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/virtualmachines/vm-ticket-mobile",
+   "Meter": "D2ads v5",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/virtualmachines/vm-ticket-mobile",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000468259900808333,
+   "CostUSD": 0.000468259900808333,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/virtualmachines/vm-ticket-mobile",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.compute/virtualmachines/vm-ticket-mobile",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/orchestra/providers/microsoft.network/publicipaddresses/vm-ticket-mobile-ip",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.792117024,
+   "CostUSD": 3.792117024,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.compute/disks/portal-synapptica_osdisk_1_97579f6c3e1a43068677ce694a42b0ca",
+   "Meter": "P4 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 39.5552,
+   "CostUSD": 39.5552,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.compute/virtualmachines/portal-synapptica",
+   "Meter": "B2as v2",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.compute/virtualmachines/portal-synapptica",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000161951053887608,
+   "CostUSD": 0.000161951053887608,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.compute/virtualmachines/portal-synapptica",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.compute/virtualmachines/portal-synapptica",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/portal-synapptica/providers/microsoft.network/publicipaddresses/portal-synapptica-ip",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0009,
+   "CostUSD": 0.0009,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.keyvault/vaults/bcr-1-syn-kv",
+   "Meter": "Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0002128,
+   "CostUSD": 0.0002128,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.network/privatednszones/privatelink.database.windows.net",
+   "Meter": "Private Queries",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.354166666666667,
+   "CostUSD": 0.354166666666667,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.network/privatednszones/privatelink.database.windows.net",
+   "Meter": "Private Zone",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.354838709677419,
+   "CostUSD": 0.354838709677419,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.network/privatednszones/privatelink.vaultcore.windows.net",
+   "Meter": "Private Zone",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.28,
+   "CostUSD": 5.28,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.network/privateendpoints/bcr-1-syn-db-pe",
+   "Meter": "Standard Private Endpoint",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.28,
+   "CostUSD": 5.28,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.network/privateendpoints/bcr-1-syn-kv-pe",
+   "Meter": "Standard Private Endpoint",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 10.605475,
+   "CostUSD": 10.605475,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.sql/servers/bcr-1-syn-sql/databases/bcr-1-synampsaasdb",
+   "Meter": "S0 DTUs",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 39.45,
+   "CostUSD": 39.45,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.web/serverfarms/bcr-1-syn-asp",
+   "Meter": "B1 App",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.web/sites/bcr-1-syn-admin",
+   "Meter": "F1 App",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.web/sites/bcr-1-syn-admin",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.web/sites/bcr-1-syn-portal",
+   "Meter": "F1 App",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-bcr-syn/providers/microsoft.web/sites/bcr-1-syn-portal",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 6.8954112,
+   "CostUSD": 6.8954112,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/disks/vm-orchestra_osdisk_1_ded53d53ca374dfab391083d4dd52ce8",
+   "Meter": "E10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.2259116,
+   "CostUSD": 1.2259116,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/disks/vm-orchestra_osdisk_1_ded53d53ca374dfab391083d4dd52ce8",
+   "Meter": "E4 LRS Disk Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 69.509994256,
+   "CostUSD": 69.509994256,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/virtualmachines/vm-orchestra",
+   "Meter": "D4a v4/D4as v4",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/virtualmachines/vm-orchestra",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0011732835136354,
+   "CostUSD": 0.0011732835136354,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/virtualmachines/vm-orchestra",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.compute/virtualmachines/vm-orchestra",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00165,
+   "CostUSD": 0.00165,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/apagar_vms_noche",
+   "Meter": "Consumption Built-in Actions",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.048828035504e-05,
+   "CostUSD": 4.048828035504e-05,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/apagar_vms_noche",
+   "Meter": "Consumption Data Retention",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00825,
+   "CostUSD": 0.00825,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/apagar_vms_noche",
+   "Meter": "Consumption Standard Connector Actions",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0012,
+   "CostUSD": 0.0012,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/encender_vms",
+   "Meter": "Consumption Built-in Actions",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.938091754924e-05,
+   "CostUSD": 2.938091754924e-05,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/encender_vms",
+   "Meter": "Consumption Data Retention",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.006,
+   "CostUSD": 0.006,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.logic/workflows/encender_vms",
+   "Meter": "Consumption Standard Connector Actions",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-orchestra/providers/microsoft.network/publicipaddresses/vm-orchestra",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 6.6656359872,
+   "CostUSD": 6.6656359872,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/disks/disk-pg-data",
+   "Meter": "P6 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.4477774272,
+   "CostUSD": 3.4477774272,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/disks/vm-api-gw_osdisk_1_67f78e2b66424ebe890d5715a20380b3",
+   "Meter": "P4 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.87143424,
+   "CostUSD": 12.87143424,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/disks/vm-frontend_osdisk_1_4023946c21934a6bbdc87e1484614c48",
+   "Meter": "P10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.87143424,
+   "CostUSD": 12.87143424,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/disks/vm-orch-central_osdisk_1_485675a03be645d58d9295ed436e3021",
+   "Meter": "P10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.87143424,
+   "CostUSD": 12.87143424,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/disks/vm-sql-server_osdisk_1_c385710d3f4a4048997e2fd58e4bcc62",
+   "Meter": "P10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1625136,
+   "CostUSD": 0.1625136,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-api-gw-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0173914,
+   "CostUSD": 0.0173914,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-api-gw-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.6189144,
+   "CostUSD": 0.6189144,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-frontend-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0063864,
+   "CostUSD": 0.0063864,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-frontend-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.48675065,
+   "CostUSD": 0.48675065,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-orch-central-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0082272,
+   "CostUSD": 0.0082272,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-orch-central-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1924104,
+   "CostUSD": 0.1924104,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-pg-data-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0067296,
+   "CostUSD": 0.0067296,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-pg-data-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.25659495,
+   "CostUSD": 0.25659495,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-sql-server-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.003576,
+   "CostUSD": 0.003576,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/snapshots/snap-sql-server-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 50.494401792,
+   "CostUSD": 50.494401792,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-api-gw",
+   "Meter": "D2 v3/D2s v3",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-api-gw",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0146427783370018,
+   "CostUSD": 0.0146427783370018,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-api-gw",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-api-gw",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 98.678091232,
+   "CostUSD": 98.678091232,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-frontend",
+   "Meter": "D2 v3/D2s v3",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-frontend",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0629438259080052,
+   "CostUSD": 0.0629438259080052,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-frontend",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-frontend",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 100.988803584,
+   "CostUSD": 100.988803584,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-orch-central",
+   "Meter": "D4s v4",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-orch-central",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 27.424663451016,
+   "CostUSD": 27.424663451016,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-orch-central",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-orch-central",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 100.796803584,
+   "CostUSD": 100.796803584,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-sql-server",
+   "Meter": "D4s v4",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.compute/virtualmachines/vm-sql-server",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000528,
+   "CostUSD": 0.000528,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.keyvault/vaults/kv-qmatic-bcr-eus2",
+   "Meter": "Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13866455317941,
+   "CostUSD": 1.13866455317941,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/natgateways/natgw-qmatic-bcr",
+   "Meter": "Standard Data Processed",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 23.76,
+   "CostUSD": 23.76,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/natgateways/natgw-qmatic-bcr",
+   "Meter": "Standard Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/publicipaddresses/pip-api-gw",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/publicipaddresses/pip-frontend",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/publicipaddresses/pip-natgw-qmatic",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.network/publicipaddresses/pip-orch-afd",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0315241312,
+   "CostUSD": 0.0315241312,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-eus2/providers/microsoft.storage/storageaccounts/stqmaticbcreus2",
+   "Meter": "Hot LRS Data Stored",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 24.8387096774194,
+   "CostUSD": 24.8387096774194,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.cdn/profiles/afd-qmatic-bcr",
+   "Meter": "Standard Base Fees",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.216368505005,
+   "CostUSD": 0.216368505005,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.cdn/profiles/afd-qmatic-bcr",
+   "Meter": "Standard Data Transfer In",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 155.095449592822,
+   "CostUSD": 155.095449592822,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.cdn/profiles/afd-qmatic-bcr",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.39379257,
+   "CostUSD": 5.39379257,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.cdn/profiles/afd-qmatic-bcr",
+   "Meter": "Standard Requests",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000245861892700196,
+   "CostUSD": 0.000245861892700196,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.communication/communicationservices/acs-bcr-orchestra",
+   "Meter": "Basic Data Transferred",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1345,
+   "CostUSD": 0.1345,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.communication/communicationservices/acs-bcr-orchestra",
+   "Meter": "Basic Sent Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.221018496,
+   "CostUSD": 0.221018496,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-api-gw-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.02369664,
+   "CostUSD": 0.02369664,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-api-gw-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.841723584,
+   "CostUSD": 0.841723584,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-frontend-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.008685504,
+   "CostUSD": 0.008685504,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-frontend-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.663221952,
+   "CostUSD": 0.663221952,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-orch-central-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.011188992,
+   "CostUSD": 0.011188992,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-orch-central-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.261678144,
+   "CostUSD": 0.261678144,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-pg-data-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.009152256,
+   "CostUSD": 0.009152256,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-pg-data-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.34962336,
+   "CostUSD": 0.34962336,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-sql-server-os-base",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00486336,
+   "CostUSD": 0.00486336,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.compute/snapshots/snap-sql-server-os-final",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000522,
+   "CostUSD": 0.000522,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.keyvault/vaults/kv-qmatic-bcr",
+   "Meter": "Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.network/publicipaddresses/pip-api-gw",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.network/publicipaddresses/pip-frontend",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.network/publicipaddresses/pip-orch-afd",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0001265206,
+   "CostUSD": 0.0001265206,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-qmatic-bcr-prod/providers/microsoft.storage/storageaccounts/stqmaticbcrsetup",
+   "Meter": "Hot LRS Data Stored",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.05494368,
+   "CostUSD": 0.05494368,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/disks/vm-synapptica-prod-datadisk",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.87143424,
+   "CostUSD": 12.87143424,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/disks/vm-synapptica-prod-datadisk",
+   "Meter": "P10 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.68303312,
+   "CostUSD": 1.68303312,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/disks/vm-synapptica-prod_osdisk_1_854ac80254cb4aa581bfce008f4486f2",
+   "Meter": "LRS Snapshots",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 24.82348032,
+   "CostUSD": 24.82348032,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/disks/vm-synapptica-prod_osdisk_1_854ac80254cb4aa581bfce008f4486f2",
+   "Meter": "P15 LRS Disk",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 187.256006408,
+   "CostUSD": 187.256006408,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/virtualmachines/vm-synapptica-prod",
+   "Meter": "D4as v5",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/virtualmachines/vm-synapptica-prod",
+   "Meter": "Developer License",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/virtualmachines/vm-synapptica-prod",
+   "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00304806070402265,
+   "CostUSD": 0.00304806070402265,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/virtualmachines/vm-synapptica-prod",
+   "Meter": "Intra Continent Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.compute/virtualmachines/vm-synapptica-prod",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.network/publicipaddresses/pip-synapptica-prod",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.64,
+   "CostUSD": 2.64,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.network/publicipaddresses/vnet-synapptica-ipv4",
+   "Meter": "Standard IPv4 Static Public IP",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.08333333333135,
+   "CostUSD": 7.08333333333135,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.recoveryservices/vaults/vm-synapptica-prod",
+   "Meter": "Azure VM Protected Instance",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 19.466584116183,
+   "CostUSD": 19.466584116183,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.recoveryservices/vaults/vm-synapptica-prod",
+   "Meter": "Standard GRS Data Stored",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.24e-05,
+   "CostUSD": 1.24e-05,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "All Other Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2e-06,
+   "CostUSD": 2e-06,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Class 2 Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.2316829744,
+   "CostUSD": 0.2316829744,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Hot LRS Data Stored",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.6e-06,
+   "CostUSD": 1.6e-06,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Hot Read Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8e-07,
+   "CostUSD": 8e-07,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "LRS Class 1 Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.5e-05,
+   "CostUSD": 2.5e-05,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "LRS List and Create Container Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.5e-06,
+   "CostUSD": 1.5e-06,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "List Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.402e-06,
+   "CostUSD": 3.402e-06,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Read Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Standard Data Transfer In",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-synapptica-prod/providers/microsoft.storage/storageaccounts/stssynappticaprod",
+   "Meter": "Standard Data Transfer Out",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.097563,
+   "CostUSD": 0.097563,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-api",
+   "Meter": "Standard Memory Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.159664,
+   "CostUSD": 5.159664,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-api",
+   "Meter": "Standard Memory Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.38844,
+   "CostUSD": 0.38844,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-api",
+   "Meter": "Standard vCPU Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.578254,
+   "CostUSD": 2.578254,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-api",
+   "Meter": "Standard vCPU Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.048528,
+   "CostUSD": 0.048528,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-web",
+   "Meter": "Standard Memory Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.578443,
+   "CostUSD": 2.578443,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-web",
+   "Meter": "Standard Memory Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.19188,
+   "CostUSD": 0.19188,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-web",
+   "Meter": "Standard vCPU Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.288839,
+   "CostUSD": 1.288839,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-web",
+   "Meter": "Standard vCPU Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.097551,
+   "CostUSD": 0.097551,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-worker",
+   "Meter": "Standard Memory Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.156979,
+   "CostUSD": 5.156979,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-worker",
+   "Meter": "Standard Memory Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.388176,
+   "CostUSD": 0.388176,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-worker",
+   "Meter": "Standard vCPU Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.578236,
+   "CostUSD": 2.578236,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/containerapps/voz-bcr-worker",
+   "Meter": "Standard vCPU Idle Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000423,
+   "CostUSD": 0.000423,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/jobs/job-voz-bcr-migrate",
+   "Meter": "Standard Memory Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00168,
+   "CostUSD": 0.00168,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/jobs/job-voz-bcr-migrate",
+   "Meter": "Standard vCPU Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000114,
+   "CostUSD": 0.000114,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/jobs/job-voz-bcr-tenant",
+   "Meter": "Standard Memory Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000456,
+   "CostUSD": 0.000456,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.app/jobs/job-voz-bcr-tenant",
+   "Meter": "Standard vCPU Active Usage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.6513458772,
+   "CostUSD": 3.6513458772,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.containerregistry/registries/crvozbcrwi4xs",
+   "Meter": "Basic Registry Unit",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 10.5335053763441,
+   "CostUSD": 10.5335053763441,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.dbforpostgresql/flexibleservers/voz-bcr-pg-wi4xs",
+   "Meter": "Storage Data Stored",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 93.628,
+   "CostUSD": 93.628,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.dbforpostgresql/flexibleservers/voz-bcr-pg-wi4xs",
+   "Meter": "vCore",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.098829,
+   "CostUSD": 0.098829,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.keyvault/vaults/kv-voz-bcr-wi4xs",
+   "Meter": "Operations",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0001912,
+   "CostUSD": 0.0001912,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privatednszones/privatelink.postgres.database.azure.com",
+   "Meter": "Private Queries",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.354166666666667,
+   "CostUSD": 0.354166666666667,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privatednszones/privatelink.postgres.database.azure.com",
+   "Meter": "Private Zone",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.002956,
+   "CostUSD": 0.002956,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privatednszones/privatelink.vaultcore.azure.net",
+   "Meter": "Private Queries",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.353494623655914,
+   "CostUSD": 0.353494623655914,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privatednszones/privatelink.vaultcore.azure.net",
+   "Meter": "Private Zone",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.28,
+   "CostUSD": 5.28,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privateendpoints/pe-voz-bcr-kv",
+   "Meter": "Standard Private Endpoint",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.28,
+   "CostUSD": 5.28,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.network/privateendpoints/pe-voz-bcr-pg",
+   "Meter": "Standard Private Endpoint",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ResourceId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourcegroups/rg-voz-bcr-eus2/providers/microsoft.operationalinsights/workspaces/voz-bcr-logs",
+   "Meter": "Analytics Logs Data Ingestion",
+   "Currency": "USD"
+  }
+ ]
+}

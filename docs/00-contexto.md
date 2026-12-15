@@ -1,7 +1,7 @@
 # 00 — Contexto de Synapptica
 
 > Documento vivo. Separar siempre **hechos confirmados** de **supuestos por validar**.
-> Última actualización: 2026-12-04.
+> Última actualización: 2026-12-15.
 
 ## Objetivo del assessment
 1. Tener visibilidad completa de la infraestructura Azure actual (qué hay, dónde, cuánto cuesta, quién lo usa).
@@ -15,37 +15,46 @@
 | H1 | Sponsor: CTO de Synapptica, que también cumple el rol de arquitecto de software. | Conversación inicial |
 | H2 | La infraestructura cloud principal de Synapptica está en Microsoft Azure. | Conversación inicial |
 | H4 | 5 suscripciones Pay-As-You-Go; prácticamente todo el gasto y recursos están en `Synapptica-Qmatic`. Regiones: eastus2, westus2, brazilsouth, northcentralus. | Snapshot 2026-12-15 |
+| H5 | Run-rate ≈ 1,807 USD/mes (2026-11-23 → 2026-12-14), 100 % OnDemand; sin datos de costo del 2026-10-02 al 2026-11-22. | Snapshot 2026-12-15, ADR-0002 |
+| H6 | Qmatic BCR se migró de `brazilsouth` a `eastus2` (~nov 2026); quedaron restos en Brasil. | Inventario |
 | H3 | Organización de GitHub: `synappticacr`. Repos conocidos: `voz-en-accion`, `bcr-citas-web`, `counterCajaAnde`, `orchestra-counter` (fork). | GitHub |
 
 ## Supuestos por validar
 | # | Supuesto | Cómo validar |
 |---|---|---|
 | S1 | Synapptica opera desde Costa Rica (sufijo `cr` de la organización). | Cuestionario CTO |
-| S2 | Hay cargas para clientes del sector financiero/cooperativo (nombres de repos: `bcr-citas-web`, `counterCajaAnde`), lo que puede implicar requisitos regulatorios, de residencia de datos y de auditoría. | Cuestionario CTO + tags/RG en snapshot |
-| S3 | Existe al menos una solución de gestión de filas/turnos (`orchestra-counter`, `counterCajaAnde`, `bcr-citas-web`). | Cuestionario CTO |
+| S2 ✅ | Hay cargas para clientes del sector financiero/cooperativo (nombres de repos: `bcr-citas-web`, `counterCajaAnde`), lo que puede implicar requisitos regulatorios, de residencia de datos y de auditoría. | Cuestionario CTO + tags/RG en snapshot |
+| S3 ✅ | Existe al menos una solución de gestión de filas/turnos (`orchestra-counter`, `counterCajaAnde`, `bcr-citas-web`). | Cuestionario CTO |
 | S4 | Las cargas son mayormente web/API + bases de datos administradas. | Snapshot (inventario) |
-| S5 | No hay práctica FinOps formal (presupuestos, etiquetado, revisión mensual). | Snapshot (presupuestos, tags) |
+| S5 ✅ | No hay práctica FinOps formal (presupuestos, etiquetado, revisión mensual). | Snapshot (presupuestos, tags) |
 
 ## Mapa de cargas de trabajo
 _Se completa tras el snapshot y el cuestionario._
 
-| Carga / producto | Cliente | Ambiente | Suscripción / RG | Servicios Azure | Criticidad | Dueño |
+| Carga / producto | Cliente | Ambiente | Suscripción / RG | Servicios Azure | USD/mes | Dueño |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| Qmatic Orchestra | BCR | Prod | Synapptica-Qmatic / `rg-qmatic-bcr-eus2`, `rg-qmatic-bcr-prod` (AFD, ACS) | 4 VMs, PostgreSQL en VM, NAT GW, Front Door + WAF | 913 | ? |
+| Synappsis / Aplicantes / Kontena / Jenkins | Interno | Prod | `rg-synapptica-prod` | VM Windows + SQL Server Developer | 358 | ? |
+| Voz en Acción | BCR | Prod | `rg-voz-bcr-eus2` | Container Apps, PostgreSQL Flexible, ACR | 215 | ? |
+| Orchestra / Ticket Mobile | QA (incl. Caja de ANDE) | QA | `rg-orchestra`, `orchestra` | 2 VMs Windows con encendido/apagado programado | 172 | ? |
+| SaaS Accelerator | BCR | Prod | `rg-bcr-syn` | App Service B1, SQL DB S0 | 85 | ? |
+| Portal Synapptica | Interno | Prod | `portal-synapptica` | VM Linux | 64 | ? |
+| Citas | BCR | Cert | `rg-citas-cert` | Static Web App Free | 0 | ? |
 
 ## Línea base de costos
 _Se completa tras el snapshot._
 
 | Métrica | Valor |
 |---|---|
-| Costo mensual promedio (últimos 3 meses) | |
-| Tendencia (crecimiento mensual) | |
-| % cubierto por reservas / savings plans | |
-| % de recursos etiquetados | |
-| Top 3 servicios por costo | |
+| Costo mensual (run-rate estable) | ≈ 1,807 USD |
+| Tendencia | No calculable: hay un hueco de datos de oct a nov (P1) |
+| % cubierto por reservas / savings plans | 0 % |
+| % de recursos etiquetados | 16 % |
+| Top 3 servicios por costo | VMs 59 %, Front Door 14 %, PostgreSQL 8 % |
 
 ## Bitácora
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-15 | Diagnóstico y plan de acción publicados (ahorro neto ≈ 800 USD/mes). ADR-0002 y ADR-0003. |
 | 2026-12-15 | Primer snapshot: 5 suscripciones PAYG, 154 recursos (152 en Synapptica-Qmatic), costo solo desde 2026-08, run-rate ~55–65 USD/día. Sin lectura de reservas/savings plans. |

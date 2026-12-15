@@ -1,0 +1,262 @@
+{
+ "eastus2|Standard_D4s_v4|Windows": {
+  "payg_h": 0.376
+ },
+ "eastus2|Standard_D4s_v4|Linux": {
+  "payg_h": 0.192,
+  "sp_3Years_h": 0.09024,
+  "sp_1Year_h": 0.13248,
+  "ri_1Year": 992.0,
+  "ri_3Years": 1917.0
+ },
+ "eastus2|Standard_D2s_v3|Linux": {
+  "payg_h": 0.096,
+  "sp_3Years_h": 0.04512,
+  "sp_1Year_h": 0.06624
+ },
+ "eastus2|Standard_D2s_v3|Windows": {
+  "payg_h": 0.188
+ },
+ "eastus2|Standard_E2as_v5|Linux": {
+  "payg_h": 0.113,
+  "sp_3Years_h": 0.0534942,
+  "sp_1Year_h": 0.0766253,
+  "ri_1Year": 611.0,
+  "ri_3Years": 1173.0
+ },
+ "eastus2|Standard_E2as_v5|Windows": {
+  "payg_h": 0.205
+ },
+ "eastus2|Standard_E2as_v6|Linux": {
+  "payg_h": 0.119,
+  "sp_3Years_h": 0.05593,
+  "sp_1Year_h": 0.08092,
+  "ri_1Year": 616.0,
+  "ri_3Years": 1190.0
+ },
+ "eastus2|Standard_E2as_v6|Windows": {
+  "payg_h": 0.211
+ },
+ "eastus2|Standard_D2as_v5|Linux": {
+  "payg_h": 0.086,
+  "sp_3Years_h": 0.0394482,
+  "sp_1Year_h": 0.0587466,
+  "ri_1Year": 465.0,
+  "ri_3Years": 893.0
+ },
+ "eastus2|Standard_D2as_v5|Windows": {
+  "payg_h": 0.178
+ },
+ "eastus2|Standard_D2as_v6|Windows": {
+  "payg_h": 0.183
+ },
+ "eastus2|Standard_D2as_v6|Linux": {
+  "payg_h": 0.0908,
+  "sp_3Years_h": 0.041768,
+  "sp_1Year_h": 0.062652,
+  "ri_1Year": 469.0,
+  "ri_3Years": 907.0
+ },
+ "eastus2|Standard_B2as_v2|Linux": {
+  "payg_h": 0.0752,
+  "sp_3Years_h": 0.03384,
+  "sp_1Year_h": 0.050384,
+  "ri_1Year": 389.0,
+  "ri_3Years": 751.0
+ },
+ "eastus2|Standard_B2as_v2|Windows": {
+  "payg_h": 0.0844
+ },
+ "eastus2|Standard_B2als_v2|Linux": {
+  "payg_h": 0.0376,
+  "sp_3Years_h": 0.01692,
+  "sp_1Year_h": 0.025192,
+  "ri_1Year": 194.0,
+  "ri_3Years": 375.0
+ },
+ "eastus2|Standard_B2als_v2|Windows": {
+  "payg_h": 0.0468
+ },
+ "eastus2|Standard_B4as_v2|Windows": {
+  "payg_h": 0.169
+ },
+ "eastus2|Standard_B4as_v2|Linux": {
+  "payg_h": 0.15,
+  "sp_3Years_h": 0.0675,
+  "sp_1Year_h": 0.1005,
+  "ri_1Year": 777.0,
+  "ri_3Years": 1502.0
+ },
+ "eastus2|Standard_B4als_v2|Windows": {
+  "payg_h": 0.152
+ },
+ "eastus2|Standard_B4als_v2|Linux": {
+  "payg_h": 0.133,
+  "sp_3Years_h": 0.05985,
+  "sp_1Year_h": 0.08911,
+  "ri_1Year": 688.0,
+  "ri_3Years": 1330.0
+ },
+ "eastus2|Standard_D4as_v5|Linux": {
+  "payg_h": 0.172,
+  "sp_3Years_h": 0.0788964,
+  "sp_1Year_h": 0.1174932,
+  "ri_1Year": 930.0,
+  "ri_3Years": 1785.0
+ },
+ "eastus2|Standard_D4as_v5|Windows": {
+  "payg_h": 0.356
+ },
+ "eastus2|Standard_D4as_v6|Linux": {
+  "payg_h": 0.182,
+  "sp_3Years_h": 0.08372,
+  "sp_1Year_h": 0.12558,
+  "ri_1Year": 939.0,
+  "ri_3Years": 1814.0
+ },
+ "eastus2|Standard_D4as_v6|Windows": {
+  "payg_h": 0.366
+ },
+ "eastus2|Standard_B2s|Windows": {
+  "payg_h": 0.0496
+ },
+ "eastus2|Standard_B2s|Linux": {
+  "payg_h": 0.0416,
+  "sp_3Years_h": 0.019552,
+  "sp_1Year_h": 0.028704
+ },
+ "eastus2|Standard_B2ms|Linux": {
+  "payg_h": 0.0832,
+  "sp_3Years_h": 0.039104,
+  "sp_1Year_h": 0.057408
+ },
+ "eastus2|Standard_B2ms|Windows": {
+  "payg_h": 0.0912
+ },
+ "westus2|Standard_D4as_v5|Linux": {
+  "payg_h": 0.172,
+  "sp_3Years_h": 0.0788964,
+  "sp_1Year_h": 0.1174932,
+  "ri_1Year": 930.0,
+  "ri_3Years": 1785.0
+ },
+ "westus2|Standard_D4as_v5|Windows": {
+  "payg_h": 0.356
+ },
+ "westus2|Standard_B4as_v2|Linux": {
+  "payg_h": 0.15,
+  "sp_3Years_h": 0.0675,
+  "sp_1Year_h": 0.1005,
+  "ri_1Year": 777.0,
+  "ri_3Years": 1502.0
+ },
+ "westus2|Standard_B4as_v2|Windows": {
+  "payg_h": 0.169
+ },
+ "westus2|Standard_B4als_v2|Linux": {
+  "payg_h": 0.133,
+  "sp_3Years_h": 0.05985,
+  "sp_1Year_h": 0.08911,
+  "ri_1Year": 688.0,
+  "ri_3Years": 1330.0
+ },
+ "westus2|Standard_B4als_v2|Windows": {
+  "payg_h": 0.152
+ },
+ "westus2|Standard_E4as_v5|Linux": {
+  "payg_h": 0.41,
+  "sp_3Years_h": 0.1069884,
+  "sp_1Year_h": 0.1532506,
+  "ri_1Year": 1222.0,
+  "ri_3Years": 2346.0
+ },
+ "westus2|Standard_E4as_v5|Windows": {
+  "payg_h": 0.41
+ },
+ "westus2|Standard_E2as_v5|Linux": {
+  "payg_h": 0.205,
+  "sp_3Years_h": 0.0534942,
+  "sp_1Year_h": 0.0766253,
+  "ri_1Year": 611.0,
+  "ri_3Years": 1173.0
+ },
+ "westus2|Standard_E2as_v5|Windows": {
+  "payg_h": 0.205
+ },
+ "westus2|Standard_D2ads_v5|Linux": {
+  "payg_h": 0.103,
+  "sp_3Years_h": 0.0471431,
+  "sp_1Year_h": 0.070658,
+  "ri_1Year": 532.0,
+  "ri_3Years": 1029.0
+ },
+ "westus2|Standard_D2ads_v5|Windows": {
+  "payg_h": 0.195
+ },
+ "westus2|Standard_D4as_v4|Linux": {
+  "payg_h": 0.192,
+  "sp_3Years_h": 0.0883584,
+  "sp_1Year_h": 0.1316544,
+  "ri_1Year": 989.0,
+  "ri_3Years": 1897.0
+ },
+ "westus2|Standard_D4as_v4|Windows": {
+  "payg_h": 0.376
+ },
+ "westus2|Standard_D2as_v5|Linux": {
+  "payg_h": 0.086,
+  "sp_3Years_h": 0.0394482,
+  "sp_1Year_h": 0.0587466,
+  "ri_1Year": 465.0,
+  "ri_3Years": 893.0
+ },
+ "westus2|Standard_D2as_v5|Windows": {
+  "payg_h": 0.178
+ },
+ "northcentralus|Standard_B2as_v2|Linux": {
+  "payg_h": 0.0752,
+  "sp_3Years_h": 0.03384,
+  "sp_1Year_h": 0.050384,
+  "ri_1Year": 389.0,
+  "ri_3Years": 751.0
+ },
+ "northcentralus|Standard_B2as_v2|Windows": {
+  "payg_h": 0.0844
+ },
+ "northcentralus|Standard_B2als_v2|Linux": {
+  "payg_h": 0.0376,
+  "sp_3Years_h": 0.01692,
+  "sp_1Year_h": 0.025192,
+  "ri_1Year": 194.0,
+  "ri_3Years": 375.0
+ },
+ "northcentralus|Standard_B2als_v2|Windows": {
+  "payg_h": 0.0468
+ },
+ "northcentralus|Standard_B2ats_v2|Linux": {
+  "payg_h": 0.0094,
+  "sp_3Years_h": 0.00423,
+  "sp_1Year_h": 0.006298,
+  "ri_1Year": 49.0,
+  "ri_3Years": 94.0
+ },
+ "northcentralus|Standard_B2ats_v2|Windows": {
+  "payg_h": 0.0186
+ },
+ "northcentralus|Standard_B1ms|Windows": {
+  "payg_h": 0.0248
+ },
+ "northcentralus|Standard_B1ms|Linux": {
+  "payg_h": 0.0208,
+  "sp_3Years_h": 0.00937248,
+  "sp_1Year_h": 0.0140088
+ },
+ "northcentralus|Standard_B2s|Windows": {
+  "payg_h": 0.0496
+ },
+ "northcentralus|Standard_B2s|Linux": {
+  "payg_h": 0.0416,
+  "sp_3Years_h": 0.01874496,
+  "sp_1Year_h": 0.0280176
+ }
+}

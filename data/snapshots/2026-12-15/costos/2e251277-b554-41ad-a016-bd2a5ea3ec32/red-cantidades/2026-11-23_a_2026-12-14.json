@@ -1,0 +1,100 @@
+[
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 1.50947911478579,
+  "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+  "ResourceLocation": "us east 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 0.00572187826037407,
+  "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+  "ResourceLocation": "us north central",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 0.0436231466010213,
+  "Meter": "Inter Continent Data Transfer Out - NAM or EU To Any",
+  "ResourceLocation": "us west 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 27.502250055261,
+  "UsageQuantity": 1375.11250276305,
+  "Meter": "Intra Continent Data Transfer Out",
+  "ResourceLocation": "us east 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.000161951053887608,
+  "UsageQuantity": 0.00809755269438028,
+  "Meter": "Intra Continent Data Transfer Out",
+  "ResourceLocation": "us north central",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.00468960411846638,
+  "UsageQuantity": 0.234480205923319,
+  "Meter": "Intra Continent Data Transfer Out",
+  "ResourceLocation": "us west 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 24.8387096774194,
+  "UsageQuantity": 0.709677419354839,
+  "Meter": "Standard Base Fees",
+  "ResourceLocation": "global",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.216368505005,
+  "UsageQuantity": 10.779826262,
+  "Meter": "Standard Data Transfer In",
+  "ResourceLocation": "global",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 2e-05,
+  "Meter": "Standard Data Transfer In",
+  "ResourceLocation": "us west 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 155.095449592822,
+  "UsageQuantity": 1879.908041477,
+  "Meter": "Standard Data Transfer Out",
+  "ResourceLocation": "global",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 0.163941279985011,
+  "Meter": "Standard Data Transfer Out",
+  "ResourceLocation": "us east 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 0.589497336186469,
+  "Meter": "Standard Data Transfer Out",
+  "ResourceLocation": "us north central",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 0.0,
+  "UsageQuantity": 34.6858938086475,
+  "Meter": "Standard Data Transfer Out",
+  "ResourceLocation": "us west 2",
+  "Currency": "USD"
+ },
+ {
+  "CostUSD": 5.39379257,
+  "UsageQuantity": 598.7431,
+  "Meter": "Standard Requests",
+  "ResourceLocation": "global",
+  "Currency": "USD"
+ }
+]

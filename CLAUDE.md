@@ -44,9 +44,17 @@ SKUs o retiros de servicio, verificar contra fuentes oficiales actuales (Azure U
 | `costos/<subId>/region/<YYYY-MM>.json` | Costo por región y servicio |
 | `costos/<subId>/presupuestos.json` | Budgets configurados |
 | `compromisos/*.json` | Reservas, savings plans, cuentas de facturación (si el rol lo permite) |
+| `costos/<subId>/{top-recursos,medidores,red-cantidades}/2026-11-23_a_2026-12-14.json` | Período estable usado como línea base (ADR-0002) |
+| `precios/*.json` | Precios de lista de la Retail Prices API usados en los escenarios |
 | `metricas/utilizacion-30d.json` | CPU/memoria promedio, máx. y p95 diario por recurso |
 | `errores.log` | Lo que no se pudo leer (normalmente por falta de rol) |
 
 ## Herramientas en el entorno cloud de Claude
-El contenedor de Claude Code **no** tiene salida a `management.azure.com` por defecto y no debe recibir
-credenciales de Azure en texto plano. La recolección la ejecuta el CTO en Azure Cloud Shell (ver ADR-0001).
+Dos formas de recolectar: (a) el CTO en Azure Cloud Shell (ADR-0001), o (b) desde la sesión cloud de Claude con
+`python3 scripts/collect.py --auth proxy`, donde el proxy del entorno "Synapptica" inyecta un token de ARM de corta
+duración guardado como network secret para `management.azure.com` (ADR-0003). Nunca pedir el token en el chat.
+`prices.azure.com` está permitido en ese entorno para consultar precios oficiales.
+
+## Estado actual (2026-12-15)
+Diagnóstico y plan listos (`diagnostico/diagnostico.md`, `plan-accion/plan.md`). Próximo paso: respuestas del
+CTO a las preguntas P1–P7 y aprobación de la fase 0 (seguridad y backup).
