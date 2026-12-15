@@ -23,7 +23,7 @@
 **Lo más importante**
 
 1. **El desperdicio está en el tamaño de las máquinas, no en recursos olvidados.** 8 VMs representan
-   ≈ 1,064 USD/mes (59 %), con CPU promedio de 0.6 % a 9 % y, en varias, menos del 20 % de la memoria en uso.
+   ≈ 942 USD/mes de cómputo (52 %), con CPU promedio de 0.6 % a 9 % y, en varias, menos del 20 % de la memoria en uso.
    Ajustar tamaños (VMs, PostgreSQL, App Service y discos) ahorra ≈ 645 USD/mes, sin compromisos.
 2. **Hay riesgos que no son de costo y requieren atención inmediata:**
    - **RDP (3389) y SSH (22) abiertos a todo Internet** en 4 NSGs; Jenkins (8080) expuesto en la VM de producción.
@@ -85,14 +85,15 @@
 ### 3.2 Distribución por servicio (run-rate)
 | Servicio | USD/mes | % |
 |---|---|---|
-| Virtual Machines (cómputo) | ≈ 1,064 | 59 % |
-| Azure Front Door | ≈ 257 | 14 % |
-| PostgreSQL Flexible | ≈ 144 | 8 % |
-| Discos administrados | ≈ 159 | 9 % (incluido en "Storage") |
-| Red (NAT, IPs públicas, private endpoints, LB de Container Apps, transferencia entre regiones) | ≈ 160 | 9 % |
-| App Service + SQL Database | ≈ 69 | 4 % |
-| Container Apps + ACR | ≈ 33 | 2 % |
-| Backup | ≈ 37 | 2 % |
+| Virtual Machines (cómputo de 8 VMs) | 942 | 52.1 % |
+| Azure Front Door | 257 | 14.2 % |
+| Red (IPs públicas 47, private endpoints 29, transferencia entre regiones 38, NAT 34, LB de Container Apps 18, DNS 2) | 169 | 9.4 % |
+| Storage (discos administrados 147, snapshots 8) | 155 | 8.6 % |
+| PostgreSQL Flexible | 144 | 8.0 % |
+| App Service + SQL Database | 69 | 3.8 % |
+| Backup | 37 | 2.0 % |
+| Container Apps + ACR | 33 | 1.9 % |
+| **Total** | **1,807** | |
 
 Detalle por recurso y medidor: [`costos/<sub>/medidores/2026-11-23_a_2026-12-14.json`](../data/snapshots/2026-12-15/costos/2e251277-b554-41ad-a016-bd2a5ea3ec32/medidores/).
 

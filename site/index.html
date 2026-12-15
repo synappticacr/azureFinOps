@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico Azure Synapptica</title>
+<meta name="claude:search" content="Informe de diagnóstico y plan de acción de la infraestructura Azure de Synapptica, con foco en optimización de costos (FinOps). Muestra el costo mensual actual, el ahorro identificado por fase, los riesgos de seguridad y respaldo, el ajuste de tamaño de cada servidor y las preguntas abiertas. Estilo de gráfico periodístico con barras y tablas; también llamado assessment, auditoría cloud o reporte FinOps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f4e9e4);--soft:light-dark(#5a4a45,#c9b6ae);--teal:light-dark(#0d7680,#4fb8c0);--claret:light-dark(#990f3d,#ef6d8f);--paper:light-dark(#fff4f0,#261c18);--line:light-dark(#e9c2b8,#4a3832)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,38px);max-width:30ch}
+h3{font-size:19px;line-height:1.25}
+p{max-width:70ch;margin:0 0 1em}
+.meta{font-size:14px;color:var(--soft);margin-bottom:18px}
+.conf{display:inline-block;border:1.5px solid var(--claret);color:var(--claret);font-weight:600;font-size:13px;padding:2px 10px;border-radius:99px;margin-left:8px}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:60ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--paper);outline:2px solid var(--teal)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px 22px;margin-top:22px}
+.fig b{display:block;white-space:nowrap;font-size:clamp(28px,3.2vw,40px);font-weight:800;line-height:1}
+.fig span{font-size:14px;color:var(--soft)}
+.fig.acc b{color:var(--teal)}
+.chart{background:var(--paper);border-radius:14px;padding:clamp(16px,2.4vw,28px)}
+.chart h3{margin-bottom:4px}
+.chart .sub{font-size:14px;color:var(--soft);margin-bottom:16px}
+.step{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;margin:10px 0}
+.step .lbl{font-size:14px;font-weight:600;line-height:1.25}
+.track{position:relative;height:44px}
+.bar{height:100%;border-radius:6px;background:var(--teal);display:flex;align-items:center;justify-content:flex-end;padding:0 10px;color:#fff;font-weight:800;font-size:15px;white-space:nowrap}
+.bar.now{background:var(--ink);color:var(--bg)}
+.save{position:absolute;top:0;height:100%;border:2px dashed var(--claret);border-left:0;border-radius:0 6px 6px 0}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+.alt{background:var(--paper)}
+.risks{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.risk{border-top:4px solid var(--claret);padding-top:12px}
+.risk h3{color:var(--claret)}
+.risk p{font-size:15px;margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,4vw,48px);margin-top:12px}
+.hb{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.hb .t{height:22px;background:var(--line);border-radius:4px;overflow:hidden}
+.hb .f{height:100%;background:var(--teal)}
+.hb .f.hot{background:var(--claret)}
+.hb .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tfoot td{font-weight:800;border-bottom:0}
+.use{display:flex;align-items:center;gap:8px}
+.use i{display:block;height:8px;border-radius:4px;background:var(--teal);flex:none}
+.sev{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:99px;white-space:nowrap}
+.s-c{background:var(--claret);color:#fff}.s-a{border:1.5px solid var(--claret);color:var(--claret)}.s-m{border:1.5px solid var(--teal);color:var(--teal)}.s-b{border:1.5px solid var(--line);color:var(--soft)}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:20px}
+.ph{background:var(--bg);border-radius:12px;padding:18px}
+.ph .when{font-size:13px;color:var(--soft);font-weight:600}
+.ph .amt{font-size:30px;font-weight:800;line-height:1.1;margin:6px 0 2px}
+.ph .amt.neg{color:var(--claret)}
+.ph .amt.pos{color:var(--teal)}
+.ph ul{margin:12px 0 0;padding-left:1.1em;font-size:15px}
+.ph li{margin:5px 0}
+.qs{counter-reset:q;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 28px}
+.qs li{padding-left:2.6em;position:relative}
+.qs li::before{counter-increment:q;content:"P" counter(q);position:absolute;left:0;font-weight:800;color:var(--teal)}
+.qs small{display:block;color:var(--soft);font-size:13px}
+footer{font-size:14px;color:var(--soft)}
+footer p{max-width:90ch}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.stack tfoot td::before{content:""}.step{grid-template-columns:minmax(0,1fr)}.hb{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="meta">Synapptica · Infraestructura Azure · Datos al 15 de diciembre de 2026 <span class="conf">Confidencial: uso interno</span></div>
+      <h1>Azure de Synapptica puede costar 44 % menos: de ≈ 1,807 a ≈ 1,010 USD al mes</h1>
+      <p class="lead">Casi todo el ahorro sale de ajustar servidores que usan una fracción de lo que se paga. Antes hay que cerrar dos riesgos críticos: <strong>accesos remotos abiertos a Internet</strong> y la <strong>producción de Qmatic BCR sin backup</strong>.</p>
+      <div class="figs">
+        <div class="fig"><b>1,807</b><span>USD/mes hoy (run-rate)</span></div>
+        <div class="fig acc"><b>≈ 800</b><span>USD/mes de ahorro neto</span></div>
+        <div class="fig acc"><b>≈ 9,600</b><span>USD/año</span></div>
+        <div class="fig"><b>0 %</b><span>cubierto por reservas o savings plans</span></div>
+      </div>
+    </div>
+    <div class="chart" aria-label="Costo mensual proyectado por fase">
+      <h3>Costo mensual por fase del plan</h3>
+      <div class="sub">USD/mes, precios de lista Pay-As-You-Go</div>
+      <div id="steps"></div>
+      <div class="note">La fase 0 sube el costo ≈ 45 USD/mes porque agrega los backups que faltan. La línea punteada marca lo que se deja de pagar.</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Secciones"><div class="scroll">
+  <a href="#riesgos">Riesgos</a><a href="#gasto">Dónde se gasta</a><a href="#tamanos">Ajuste de tamaños</a><a href="#plan">Plan por fases</a><a href="#hallazgos">Otros hallazgos</a><a href="#preguntas">Preguntas</a><a href="#metodo">Método</a>
+</div></nav>
+
+<section class="band" id="riesgos">
+  <div class="wrap">
+    <h2>Cuatro riesgos no esperan al ahorro</h2>
+    <p>No cuestan dinero hoy, pero un incidente, una auditoría de licencias o una vulnerabilidad sin parche costarían mucho más que todo el ahorro del plan. Se resuelven en la fase 0, en las primeras dos semanas.</p>
+    <div class="risks">
+      <div class="risk"><h3>Escritorio remoto y SSH abiertos a Internet</h3><p>RDP (3389) abierto a cualquier origen en 4 grupos de seguridad, incluida la VM de producción con SQL Server. SSH (22) abierto en el portal. Jenkins (8080) expuesto en producción. <strong>Acción:</strong> restringir a IPs de oficina o VPN.</p></div>
+      <div class="risk"><h3>Producción de Qmatic BCR sin backup</h3><p>Ninguno de los 4 servidores de producción tiene backup, incluido el que guarda la base PostgreSQL. Solo la VM interna de Synapptica está respaldada. <strong>Acción:</strong> Azure Backup diario (+≈ 45 USD/mes) y volcados de PostgreSQL.</p></div>
+      <div class="risk"><h3>SQL Server Developer en producción</h3><p><code>vm-synapptica-prod</code> reporta SQL Server 2022 Developer, que no está licenciado para producción. <strong>Acción:</strong> confirmar el uso y regularizar con SQL Express, Azure SQL o Standard.</p></div>
+      <div class="risk"><h3>.NET 8 fuera de soporte</h3><p>El portal y el admin de <code>bcr-1-syn</code> (BCR) corren sobre .NET 8, sin parches desde el 10 de noviembre de 2026. <strong>Acción:</strong> migrar a .NET 10 LTS junto con el cambio de plan de App Service.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="gasto">
+  <div class="wrap">
+    <h2>La mitad del gasto es Qmatic BCR y las VMs se llevan el 52 %</h2>
+    <p>Todo el costo está en una sola suscripción, <em>Synapptica-Qmatic</em>, que mezcla producción de clientes, QA y uso interno en 5 regiones. Las otras 4 suscripciones están vacías.</p>
+    <div class="two">
+      <div><h3>Por carga de trabajo</h3><div id="wl"></div></div>
+      <div><h3>Por servicio</h3><div id="svc"></div></div>
+    </div>
+    <p class="note">USD/mes del período estable del 23 de noviembre al 14 de diciembre, llevado a mes. Total: 1,807.</p>
+  </div>
+</section>
+
+<section class="band" id="tamanos">
+  <div class="wrap">
+    <h2>Los servidores usan una fracción de lo que se paga: ajustarlos ahorra ≈ 645 USD/mes</h2>
+    <p>Uso de los últimos 30 días contra el tamaño contratado. Cada cambio es reversible en minutos. Se hace en ventana fuera del horario bancario, con backup previo y 14 días de monitoreo.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Recurso</th><th>Hoy → propuesto</th><th>CPU promedio</th><th>Memoria en uso</th><th class="n">Ahorro USD/mes</th></tr></thead>
+      <tbody id="rs"></tbody>
+      <tfoot><tr><td>Total ajuste de tamaños</td><td></td><td></td><td></td><td class="n">≈ 645</td></tr></tfoot>
+    </table>
+    </div>
+    <p class="note">Precios de lista oficiales (Azure Retail Prices API, 15 dic 2026), 730 h/mes. El ahorro incluye pasar el disco de sistema de Premium a Standard SSD. La serie B usa créditos de CPU: encaja porque el uso promedio es bajo y los picos son cortos. Las VMs de QA ya se encienden ≈ 8 h/día.</p>
+  </div>
+</section>
+
+<section class="band alt" id="plan">
+  <div class="wrap">
+    <h2>Cuatro fases en seis meses, primero riesgos y al final compromisos</h2>
+    <p>El orden importa: no se compran compromisos de 1 año antes de ajustar tamaños, porque se estaría reservando capacidad que sobra.</p>
+    <div class="phases" id="ph"></div>
+  </div>
+</section>
+
+<section class="band" id="hallazgos">
+  <div class="wrap">
+    <h2>Otros hallazgos de seguridad, confiabilidad y gobierno</h2>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Hallazgo</th><th>Detalle</th><th>Severidad</th></tr></thead>
+      <tbody id="fx"></tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="preguntas">
+  <div class="wrap">
+    <h2>Siete respuestas del CTO cambian el plan</h2>
+    <ol class="qs" id="qs"></ol>
+  </div>
+</section>
+
+<footer class="band" id="metodo">
+  <div class="wrap">
+    <h2>Cómo se calculó</h2>
+    <p><strong>Datos:</strong> snapshot de solo lectura del 15 de diciembre de 2026: 5 suscripciones, 154 recursos, 12 meses de costos, 206 recomendaciones de Advisor y métricas de 30 días.</p>
+    <p><strong>Línea base:</strong> no hay registros de costo entre el 2 de octubre y el 22 de noviembre, coincidiendo con la migración de Qmatic BCR de Brasil a East US 2. Por eso se usa el período estable del 23 de noviembre al 14 de diciembre (22 días), llevado a mes. Agosto y septiembre (1,229 y 1,467 USD) corresponden a la operación anterior en Brasil.</p>
+    <p><strong>Precios:</strong> lista Pay-As-You-Go en USD de la Azure Retail Prices API. Si hay descuentos de partner, el ahorro absoluto cambia pero el porcentaje se mantiene.</p>
+    <p><strong>Advisor:</strong> estima ≈ 25,000 USD/año en reservas, pero esa cifra no se puede sumar: repite el mismo escenario hasta 18 veces e incluye servidores de Brasil que ya no existen. El ahorro real por compromisos, sobre la base ajustada, es ≈ 107–117 USD/mes.</p>
+    <p>Repositorio de trabajo: synappticacr/azureFinOps (diagnostico/diagnostico.md, plan-accion/plan.md).</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:0});
+
+const steps=[["Hoy",1807,0,true],["Tras fases 0–1",1769,38],["Tras fase 2",1125,682],["Tras fase 3",1008,799]];
+const max=1852;
+$('steps').innerHTML=steps.map(([l,v,s,now])=>`<div class="step"><div class="lbl">${l}${s?`<br><span style="font-weight:400;color:var(--soft)">−${fmt(s)}</span>`:''}</div><div class="track"><div class="bar${now?' now':''}" style="width:${v/max*100}%">${fmt(v)}</div>${s?`<div class="save" style="left:${v/max*100}%;width:${(1807-v)/max*100}%"></div>`:''}</div></div>`).join('');
+
+const hb=(rows,hot)=>{const m=Math.max(...rows.map(r=>r[1]));return rows.map(([l,v])=>`<div class="hb"><span>${l}</span><div class="t"><div class="f${hot&&hot.includes(l)?' hot':''}" style="width:${v/m*100}%"></div></div><span class="v">${fmt(v)}</span></div>`).join('')};
+$('wl').innerHTML=hb([["Qmatic BCR (prod)",913],["Synapptica interna",358],["Voz en Acción BCR",215],["Orchestra QA",172],["BCR SaaS",85],["Portal Synapptica",64]]);
+$('svc').innerHTML=hb([["Máquinas virtuales",942],["Front Door",257],["Red",169],["Discos y snapshots",155],["PostgreSQL",144],["App Service + SQL DB",69],["Backup",37],["Container Apps",33]],["Máquinas virtuales"]);
+
+const rs=[
+["vm-synapptica-prod","Windows D4as_v5 → B4as_v2",9,"p95 73 % de 16 GB",136.51],
+["vm-sql-server (PostgreSQL)","D4s_v4 → B2as_v2",0.6,"1.5 de 16 GB",93.58],
+["vm-frontend","Windows D2s_v3 → B2as_v2",2.3,"2.8 de 8 GB",83.95],
+["PostgreSQL voz-bcr","General Purpose D2ds_v5 → Burstable B2s",2.5,"19 % de 8 GB",80.30],
+["QA vm-orchestra y vm-ticket-mobile","D4as_v4 y D2ads_v5 Windows → serie B",null,"QA, 8 h/día",79.50],
+["vm-orch-central","D4s_v4 → E2as_v5 (misma memoria)",3.3,"p95 50 % de 16 GB",65.99],
+["vm-api-gw","D2s_v3 → B2als_v2 (o eliminar)",1,"p95 17 % de 8 GB",45.03],
+["App Service bcr-1-syn","B1 Windows → B2 Linux (doble memoria)",20,"81 %, máx. 98 %",29.93],
+["portal-synapptica","B2as_v2 → B2als_v2",0.6,"1.1 de 8 GB",29.85]];
+$('rs').innerHTML=rs.map(([r,c,cpu,mem,s])=>`<tr><td><strong>${r}</strong></td><td>${c}</td><td>${cpu==null?'—':`<span class="use"><i style="width:${Math.max(3,cpu*3)}px"></i>${cpu} %</span>`}</td><td>${mem}</td><td class="n">${s.toFixed(0)}</td></tr>`).join('');
+
+const ph=[
+["Fase 0","Semanas 1–2","+45","neg","Riesgos críticos y gobierno",["Cerrar RDP, SSH, Jenkins y puertos abiertos a Internet","Azure Backup en la producción de Qmatic BCR y el portal","Presupuesto de 2,000 USD/mes con alertas de anomalías y de Service Health","Taxonomía de etiquetas y política de herencia","Regularizar SQL Server; plan de migración a .NET 10"]],
+["Fase 1","0–30 días","−83","pos","Limpieza (996 USD/año)",["Eliminar los restos de Brasil: 3 IPs, 10 snapshots, storage, Key Vault y red (20)","Container Apps: worker escala a cero (15)","Front Door: logs de 7 días, luego caché y compresión (25–90)","Vault de backup GRS → LRS (13)","SQL DB S0 → Basic (10)"]],
+["Fase 2","30–90 días","−645","pos","Ajuste de tamaños (7,740 USD/año)",["9 cambios de SKU en ventana nocturna","Discos de sistema Premium → Standard SSD","Sacar Jenkins de la VM de producción","App Service a Linux con .NET 10"]],
+["Fase 3","90–180 días","−117","pos","Compromisos y estructura (1,404 USD/año)",["Savings Plan for Compute 1 año ≈ 0.30 USD/h","Consolidar westus2 y northcentralus en eastus2","Suscripciones por ambiente; Dev/Test para QA","IaC (Bicep o Terraform) y Defender CSPM"]]];
+$('ph').innerHTML=ph.map(([n,w,a,k,t,items])=>`<div class="ph"><div class="when">${n} · ${w}</div><div class="amt ${k}">${a} <span style="font-size:15px;font-weight:600">USD/mes</span></div><h3>${t}</h3><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+
+const sv={c:["Crítica","s-c"],a:["Alta","s-a"],m:["Media","s-m"],b:["Baja","s-b"]};
+const fx=[
+["Front Door: 2.6 TB/mes de salida","257 USD/mes; caché estimada en ~27 % y ~300 KB por request. Probable multimedia para pantallas sin caché ni compresión.","a"],
+["Sin presupuestos ni alertas de costo","Ningún presupuesto en la suscripción que concentra el 100 % del gasto.","a"],
+["Defender for Cloud sin planes","257 evaluaciones no conformes del benchmark de seguridad (MCSB) contra 74 conformes.","a"],
+["Restos de la migración a East US 2","IPs, snapshots duplicados, storage, Key Vault, VNet y NSGs con RDP abierto en Brasil.","m"],
+["Etiquetado mínimo","24 de 154 recursos etiquetados, con dos taxonomías distintas. No se puede medir el costo por cliente.","m"],
+["Instancia única, sin zonas","Front Door con un solo origen; PostgreSQL de Voz sin alta disponibilidad. Aceptable según el SLA comprometido.","m"],
+["Cinco regiones para seis cargas","westus2 y northcentralus quedan más lejos de Costa Rica y agregan transferencia entre regiones.","m"],
+["Retiros de servicio","API de Key Vault anteriores a 2026-02-01 (retiro 2027-02-27); serie Dv3 (2029-09-14); funciones de ACS (2028-09-30).","m"],
+["Sin IaC","Infraestructura creada a mano: snapshots base/final y nombres engañosos (vm-sql-server aloja PostgreSQL).","m"],
+["Storage con red pública","3 cuentas con acceso de red público, aunque sin blobs públicos y con TLS 1.2.","b"],
+["Buena práctica existente","QA se enciende y apaga con Logic Apps. Conviene extenderlo a otros ambientes no productivos.","b"]];
+$('fx').innerHTML=fx.map(([h,d,s])=>`<tr><td><strong>${h}</strong></td><td>${d}</td><td><span class="sev ${sv[s][1]}">${sv[s][0]}</span></td></tr>`).join('');
+
+const qs=[
+["¿Qué pasó entre el 2 de octubre y el 22 de noviembre?","No hay costos registrados; ¿la carga corrió en otra suscripción o tenant?"],
+["¿vm-api-gw se usa?","Advisor la ve inactiva; eliminarla ahorra 75 USD/mes."],
+["¿Hay licencias Windows o SQL Server con Software Assurance?","Define Azure Hybrid Benefit y la regularización de SQL."],
+["¿Qué SLA, RTO y RPO hay comprometidos con BCR?","Define backup, alta disponibilidad y si PostgreSQL puede ser Burstable."],
+["¿Qué contenido sirve Front Door?","Si son videos o imágenes para pantallas, se puede cachear."],
+["¿La MCPP Subscription tiene créditos de partner?","Podrían cubrir cargas internas o de QA."],
+["¿El SaaS Accelerator corre en Linux con .NET 10?","Habilita el cambio de App Service a Linux."]];
+$('qs').innerHTML=qs.map(([q,s])=>`<li><strong>${q}</strong><small>${s}</small></li>`).join('');
+}
+</script>
+</body>
+</html>

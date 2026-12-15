@@ -50,7 +50,7 @@ _Se completa tras el snapshot._
 | Tendencia | No calculable: hay un hueco de datos de oct a nov (P1) |
 | % cubierto por reservas / savings plans | 0 % |
 | % de recursos etiquetados | 16 % |
-| Top 3 servicios por costo | VMs 59 %, Front Door 14 %, PostgreSQL 8 % |
+| Top 3 servicios por costo | VMs 52 %, Front Door 14 %, red 9 % |
 
 ## Bitácora
 | Fecha | Evento |
