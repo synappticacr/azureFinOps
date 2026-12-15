@@ -88,12 +88,17 @@ class Logger:
 class Azure:
     """Cliente REST mínimo para ARM usando el token de Azure CLI."""
 
-    def __init__(self, log: Logger):
+    def __init__(self, log: Logger, auth: str = "cli"):
         self.log = log
+        self.auth = auth
         self._token: str | None = None
         self._exp = 0.0
+        self.tenant_id: str | None = None
 
     def token(self) -> str:
+        if self.auth == "proxy":
+            # El proxy de red del entorno reemplaza este valor por la credencial guardada.
+            return "proxy-injected"
         if self._token and time.time() < self._exp - 300:
             return self._token
         out = subprocess.run(
@@ -144,6 +149,8 @@ class Azure:
                     raw = resp.read()
                     return json.loads(raw) if raw else {}
             except urllib.error.HTTPError as e:
+                if e.code == 401 and self.auth == "proxy":
+                    raise SystemExit("HTTP 401: el token inyectado por el proxy expiró o es inválido. Renueve la credencial.")
                 if e.code == 401 and attempt == 0:
                     self._token = None
                     continue
@@ -405,13 +412,15 @@ def main() -> int:
     ap.add_argument("--skip-costs", action="store_true")
     ap.add_argument("--skip-metrics", action="store_true")
     ap.add_argument("--no-tar", action="store_true", help="No generar el .tar.gz")
+    ap.add_argument("--auth", choices=["cli", "proxy"], default="cli",
+                    help="cli: token de `az login` (default). proxy: el proxy del entorno inyecta el token (sesiones cloud de Claude)")
     args = ap.parse_args()
 
     today = dt.date.today()
     out = pathlib.Path(args.out) if args.out else REPO_ROOT / "data" / "snapshots" / today.isoformat()
     out.mkdir(parents=True, exist_ok=True)
     log = Logger(out / "errores.log")
-    az = Azure(log)
+    az = Azure(log, args.auth)
     az.token()
 
     started = time.time()
@@ -446,7 +455,7 @@ def main() -> int:
     manifest = {
         "tool_version": VERSION,
         "generated_utc": f"{utcnow():%Y-%m-%dT%H:%M:%SZ}",
-        "tenant_id": getattr(az, "tenant_id", None),
+        "tenant_id": az.tenant_id,
         "subscriptions": len(subs),
         "resource_graph_rows": arg_counts,
         "metrics_resources": n_metrics,
