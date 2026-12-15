@@ -14,6 +14,7 @@
 |---|---|---|
 | H1 | Sponsor: CTO de Synapptica, que también cumple el rol de arquitecto de software. | Conversación inicial |
 | H2 | La infraestructura cloud principal de Synapptica está en Microsoft Azure. | Conversación inicial |
+| H4 | 5 suscripciones Pay-As-You-Go; prácticamente todo el gasto y recursos están en `Synapptica-Qmatic`. Regiones: eastus2, westus2, brazilsouth, northcentralus. | Snapshot 2026-12-15 |
 | H3 | Organización de GitHub: `synappticacr`. Repos conocidos: `voz-en-accion`, `bcr-citas-web`, `counterCajaAnde`, `orchestra-counter` (fork). | GitHub |
 
 ## Supuestos por validar
@@ -47,3 +48,4 @@ _Se completa tras el snapshot._
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-15 | Primer snapshot: 5 suscripciones PAYG, 154 recursos (152 en Synapptica-Qmatic), costo solo desde 2026-08, run-rate ~55–65 USD/día. Sin lectura de reservas/savings plans. |

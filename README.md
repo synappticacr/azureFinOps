@@ -11,8 +11,8 @@ Todo el contexto del análisis vive aquí: objetivos, supuestos, datos recolecta
 | Fase | Estado | Entregable |
 |---|---|---|
 | 0. Preparación (repo, metodología, recolector) | ✅ Completo | Este repositorio |
-| 1. Accesos e información de negocio | ⏳ Pendiente del CTO | [`docs/02-solicitud-de-accesos.md`](docs/02-solicitud-de-accesos.md), [`docs/03-cuestionario-cto.md`](docs/03-cuestionario-cto.md) |
-| 2. Recolección (snapshot) | ⏳ Pendiente | `data/snapshots/<fecha>/` |
+| 1. Accesos e información de negocio | 🟡 Accesos OK (sin lectura de reservas); cuestionario pendiente | [`docs/02-solicitud-de-accesos.md`](docs/02-solicitud-de-accesos.md), [`docs/03-cuestionario-cto.md`](docs/03-cuestionario-cto.md) |
+| 2. Recolección (snapshot) | ✅ 2026-12-15 | [`data/snapshots/2026-12-15/RESUMEN.md`](data/snapshots/2026-12-15/RESUMEN.md) |
 | 3. Diagnóstico | ⏳ Pendiente | [`diagnostico/`](diagnostico/) |
 | 4. Plan de acción | ⏳ Pendiente | [`plan-accion/`](plan-accion/) |
 | 5. Ejecución y seguimiento (FinOps continuo) | ⏳ Pendiente | `plan-accion/seguimiento.md` |
