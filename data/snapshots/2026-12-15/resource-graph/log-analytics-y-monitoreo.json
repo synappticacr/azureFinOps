@@ -1,0 +1,23 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.OperationalInsights/workspaces/voz-bcr-logs",
+  "name": "voz-bcr-logs",
+  "type": "microsoft.operationalinsights/workspaces",
+  "resourceGroup": "rg-voz-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2",
+  "tags": {
+   "env": "prd",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "PerGB2018",
+  "capacityReservationGB": null,
+  "retentionInDays": 30,
+  "dailyQuotaGb": 1.0,
+  "workspaceResourceId": "",
+  "ingestionMode": "",
+  "samplingPercentage": null
+ }
+]

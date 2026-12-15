@@ -1,0 +1,8 @@
+{
+ "subscriptionId": "a2ed8fe2-865f-46fb-a1e0-0ae78a477182",
+ "subscriptionName": "ISV-Synapptica-Orchestra",
+ "from": "2025-12-01",
+ "to": "2025-12-31",
+ "type": "ActualCost",
+ "rows": []
+}

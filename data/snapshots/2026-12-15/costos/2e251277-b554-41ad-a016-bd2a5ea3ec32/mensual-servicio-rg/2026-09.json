@@ -1,0 +1,233 @@
+{
+ "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+ "subscriptionName": "Synapptica-Qmatic",
+ "from": "2026-09-01",
+ "to": "2026-09-30",
+ "type": "ActualCost",
+ "rows": [
+  {
+   "Cost": 54.0050105534136,
+   "CostUSD": 54.0050105534136,
+   "ServiceName": "Azure App Service",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.03,
+   "CostUSD": 0.03,
+   "ServiceName": "Azure Bastion",
+   "ResourceGroupName": "rg-synapptica-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.97228877534829,
+   "CostUSD": 0.97228877534829,
+   "ServiceName": "Azure DNS",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.2853765746164,
+   "CostUSD": 34.2853765746164,
+   "ServiceName": "Azure Front Door Service",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000838546244618,
+   "CostUSD": 0.000838546244618,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000189377932165,
+   "CostUSD": 0.000189377932165,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "portal-synapptica",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.003231597575475,
+   "CostUSD": 0.003231597575475,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "rg-orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.003274674665147,
+   "CostUSD": 0.003274674665147,
+   "ServiceName": "Bandwidth",
+   "ResourceGroupName": "rg-synapptica-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001184787844552,
+   "CostUSD": 0.001184787844552,
+   "ServiceName": "Key Vault",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000295857988172,
+   "CostUSD": 0.000295857988172,
+   "ServiceName": "Key Vault",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.020050315671498,
+   "CostUSD": 0.020050315671498,
+   "ServiceName": "Logic Apps",
+   "ResourceGroupName": "orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.020092185938763,
+   "CostUSD": 0.020092185938763,
+   "ServiceName": "Logic Apps",
+   "ResourceGroupName": "rg-orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.5834135429928,
+   "CostUSD": 32.5834135429928,
+   "ServiceName": "NAT Gateway",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 14.5202532819258,
+   "CostUSD": 14.5202532819258,
+   "ServiceName": "SQL Database",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 17.921817036482,
+   "CostUSD": 17.921817036482,
+   "ServiceName": "Storage",
+   "ResourceGroupName": "orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.27862575185736,
+   "CostUSD": 5.27862575185736,
+   "ServiceName": "Storage",
+   "ResourceGroupName": "portal-synapptica",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.1003373372192,
+   "CostUSD": 12.1003373372192,
+   "ServiceName": "Storage",
+   "ResourceGroupName": "rg-orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 148.753737677081,
+   "CostUSD": 148.753737677081,
+   "ServiceName": "Storage",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 52.8030665437414,
+   "CostUSD": 52.8030665437414,
+   "ServiceName": "Storage",
+   "ResourceGroupName": "rg-synapptica-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 58.4762113475781,
+   "CostUSD": 58.4762113475781,
+   "ServiceName": "Virtual Machines",
+   "ResourceGroupName": "orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 54.1453064052281,
+   "CostUSD": 54.1453064052281,
+   "ServiceName": "Virtual Machines",
+   "ResourceGroupName": "portal-synapptica",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 112.827415860401,
+   "CostUSD": 112.827415860401,
+   "ServiceName": "Virtual Machines",
+   "ResourceGroupName": "rg-orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 563.213033060004,
+   "CostUSD": 563.213033060004,
+   "ServiceName": "Virtual Machines",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 256.665863867359,
+   "CostUSD": 256.665863867359,
+   "ServiceName": "Virtual Machines",
+   "ResourceGroupName": "rg-synapptica-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.59997670023421,
+   "CostUSD": 3.59997670023421,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.59997670023421,
+   "CostUSD": 3.59997670023421,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "portal-synapptica",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 14.4,
+   "CostUSD": 14.4,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "rg-bcr-syn",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.59997670023421,
+   "CostUSD": 3.59997670023421,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "rg-orchestra",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 17.6541523234512,
+   "CostUSD": 17.6541523234512,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "rg-qmatic-bcr-prod",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.19593509394634,
+   "CostUSD": 5.19593509394634,
+   "ServiceName": "Virtual Network",
+   "ResourceGroupName": "rg-synapptica-prod",
+   "Currency": "USD"
+  }
+ ]
+}

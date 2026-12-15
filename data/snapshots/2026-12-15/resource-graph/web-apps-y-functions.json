@@ -1,0 +1,34 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/sites/bcr-1-syn-admin",
+  "name": "bcr-1-syn-admin",
+  "type": "microsoft.web/sites",
+  "kind": "app",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "tags": null,
+  "state": "Running",
+  "serverFarmId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/serverfarms/bcr-1-syn-asp",
+  "httpsOnly": 0,
+  "linuxFx": "",
+  "publicNetworkAccess": "Enabled",
+  "defaultHostName": "bcr-1-syn-admin.azurewebsites.net"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/sites/bcr-1-syn-portal",
+  "name": "bcr-1-syn-portal",
+  "type": "microsoft.web/sites",
+  "kind": "app",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "tags": null,
+  "state": "Running",
+  "serverFarmId": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/serverfarms/bcr-1-syn-asp",
+  "httpsOnly": 0,
+  "linuxFx": "",
+  "publicNetworkAccess": "Enabled",
+  "defaultHostName": "bcr-1-syn-portal.azurewebsites.net"
+ }
+]

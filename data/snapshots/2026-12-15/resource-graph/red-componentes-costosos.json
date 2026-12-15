@@ -1,0 +1,186 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/ME_voz-bcr-cae_rg-voz-bcr-eus2_eastus2/providers/Microsoft.Network/loadBalancers/capp-svc-lb",
+  "name": "capp-svc-lb",
+  "type": "microsoft.network/loadbalancers",
+  "resourceGroup": "me_voz-bcr-cae_rg-voz-bcr-eus2_eastus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2",
+  "tags": {
+   "env": "prd",
+   "aca-managed-env-id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.App/managedEnvironments/voz-bcr-cae",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "Standard",
+  "skuTier": "Regional",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": 1
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net",
+  "name": "privatelink.database.windows.net",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global",
+  "tags": null,
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.windows.net",
+  "name": "privatelink.vaultcore.windows.net",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global",
+  "tags": null,
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateEndpoints/bcr-1-syn-db-pe",
+  "name": "bcr-1-syn-db-pe",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "tags": null,
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateEndpoints/bcr-1-syn-kv-pe",
+  "name": "bcr-1-syn-kv-pe",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "tags": null,
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Network/natGateways/natgw-qmatic-bcr",
+  "name": "natgw-qmatic-bcr",
+  "type": "microsoft.network/natgateways",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2",
+  "tags": {
+   "ambiente": "produccion",
+   "proyecto": "orchestra-bcr",
+   "proveedor": "synapptica"
+  },
+  "skuName": "Standard",
+  "skuTier": "Regional",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Cdn/profiles/afd-qmatic-bcr",
+  "name": "afd-qmatic-bcr",
+  "type": "microsoft.cdn/profiles",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global",
+  "tags": {},
+  "skuName": "Standard_AzureFrontDoor",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.Network/privateDnsZones/privatelink.postgres.database.azure.com",
+  "name": "privatelink.postgres.database.azure.com",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-voz-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global",
+  "tags": {
+   "env": "prd",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net",
+  "name": "privatelink.vaultcore.azure.net",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-voz-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global",
+  "tags": {
+   "env": "prd",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.Network/privateEndpoints/pe-voz-bcr-kv",
+  "name": "pe-voz-bcr-kv",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-voz-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2",
+  "tags": {
+   "env": "prd",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.Network/privateEndpoints/pe-voz-bcr-pg",
+  "name": "pe-voz-bcr-pg",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-voz-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2",
+  "tags": {
+   "env": "prd",
+   "app": "voz-en-accion",
+   "cliente": "bcr",
+   "gestion": "bicep"
+  },
+  "skuName": "",
+  "skuTier": "",
+  "capacity": null,
+  "autoscale": null,
+  "backendPools": null
+ }
+]

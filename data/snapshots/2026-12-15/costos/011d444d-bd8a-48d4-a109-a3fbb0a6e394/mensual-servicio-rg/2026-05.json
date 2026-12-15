@@ -1,0 +1,8 @@
+{
+ "subscriptionId": "011d444d-bd8a-48d4-a109-a3fbb0a6e394",
+ "subscriptionName": "MCPP Subscription",
+ "from": "2026-05-01",
+ "to": "2026-05-31",
+ "type": "ActualCost",
+ "rows": []
+}

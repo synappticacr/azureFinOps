@@ -1,0 +1,14 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.RecoveryServices/vaults/vm-synapptica-prod",
+  "name": "vm-synapptica-prod",
+  "type": "microsoft.recoveryservices/vaults",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "tags": null,
+  "sku": "RS0",
+  "redundancy": "GeoRedundant",
+  "softDelete": "Enabled"
+ }
+]

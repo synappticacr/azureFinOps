@@ -1,0 +1,52 @@
+[
+ {
+  "id": "/subscriptions/fd2a95ca-1fcd-45f7-a70a-15a01cb169b9/providers/Microsoft.Consumption/budgets/Orchestra",
+  "name": "Orchestra",
+  "type": "Microsoft.Consumption/budgets",
+  "eTag": "\"1dc4bb2fc098b79\"",
+  "properties": {
+   "timePeriod": {
+    "startDate": "2025-11-01T00:00:00Z",
+    "endDate": "2027-10-31T00:00:00Z"
+   },
+   "timeGrain": "Monthly",
+   "amount": 150.0,
+   "currentSpend": {
+    "amount": 0.0,
+    "unit": "USD"
+   },
+   "forecastSpend": {
+    "amount": 0.0,
+    "unit": null
+   },
+   "category": "Cost",
+   "notifications": {
+    "actual_GreaterThan_80_Percent": {
+     "enabled": true,
+     "operator": "GreaterThan",
+     "threshold": 80.0,
+     "locale": "es-es",
+     "contactEmails": [
+      "achaves@synapptica.net"
+     ],
+     "contactRoles": [],
+     "contactGroups": [],
+     "thresholdType": "Actual"
+    },
+    "forecasted_GreaterThan_75_Percent": {
+     "enabled": true,
+     "operator": "GreaterThan",
+     "threshold": 75.0,
+     "locale": "es-es",
+     "contactEmails": [
+      "achaves@synapptica.net"
+     ],
+     "contactRoles": [],
+     "contactGroups": [],
+     "thresholdType": "Forecasted"
+    }
+   },
+   "filter": {}
+  }
+ }
+]

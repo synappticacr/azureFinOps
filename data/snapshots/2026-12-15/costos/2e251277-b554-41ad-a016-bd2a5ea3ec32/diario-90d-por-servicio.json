@@ -1,0 +1,4230 @@
+{
+ "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+ "subscriptionName": "Synapptica-Qmatic",
+ "from": "2026-09-16",
+ "to": "2026-12-14",
+ "type": "ActualCost",
+ "rows": [
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260916,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260916,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.15952562408498,
+   "CostUSD": 1.15952562408498,
+   "UsageDate": 20260916,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000308855067748,
+   "CostUSD": 0.000308855067748,
+   "UsageDate": 20260916,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260916,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060417058,
+   "CostUSD": 0.001338060417058,
+   "UsageDate": 20260916,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.09545018226614,
+   "CostUSD": 1.09545018226614,
+   "UsageDate": 20260916,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260916,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.71753265523114,
+   "CostUSD": 7.71753265523114,
+   "UsageDate": 20260916,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5486230983874,
+   "CostUSD": 34.5486230983874,
+   "UsageDate": 20260916,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.55999252191767,
+   "CostUSD": 1.55999252191767,
+   "UsageDate": 20260916,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260917,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.03,
+   "CostUSD": 0.03,
+   "UsageDate": 20260917,
+   "ServiceName": "Azure Bastion",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260917,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.15915346471319,
+   "CostUSD": 1.15915346471319,
+   "UsageDate": 20260917,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000459805573871,
+   "CostUSD": 0.000459805573871,
+   "UsageDate": 20260917,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260917,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260917,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.09778630688014,
+   "CostUSD": 1.09778630688014,
+   "UsageDate": 20260917,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260917,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.71360092604806,
+   "CostUSD": 7.71360092604806,
+   "UsageDate": 20260917,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5341091304591,
+   "CostUSD": 34.5341091304591,
+   "UsageDate": 20260917,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.59596171730427,
+   "CostUSD": 1.59596171730427,
+   "UsageDate": 20260917,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260918,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260918,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.18609163732825,
+   "CostUSD": 1.18609163732825,
+   "UsageDate": 20260918,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000787935724194,
+   "CostUSD": 0.000787935724194,
+   "UsageDate": 20260918,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260918,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260918,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08151777048326,
+   "CostUSD": 1.08151777048326,
+   "UsageDate": 20260918,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260918,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.69900152733955,
+   "CostUSD": 7.69900152733955,
+   "UsageDate": 20260918,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5534278702788,
+   "CostUSD": 34.5534278702788,
+   "UsageDate": 20260918,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.67999169101963,
+   "CostUSD": 1.67999169101963,
+   "UsageDate": 20260918,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260919,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260919,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12957489215619,
+   "CostUSD": 1.12957489215619,
+   "UsageDate": 20260919,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000612892282305,
+   "CostUSD": 0.000612892282305,
+   "UsageDate": 20260919,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260919,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260919,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08073674994772,
+   "CostUSD": 1.08073674994772,
+   "UsageDate": 20260919,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260919,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.68349286735819,
+   "CostUSD": 7.68349286735819,
+   "UsageDate": 20260919,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5493779513922,
+   "CostUSD": 34.5493779513922,
+   "UsageDate": 20260919,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.67999169101963,
+   "CostUSD": 1.67999169101963,
+   "UsageDate": 20260919,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260920,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032411222884702,
+   "CostUSD": 0.032411222884702,
+   "UsageDate": 20260920,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12891435568179,
+   "CostUSD": 1.12891435568179,
+   "UsageDate": 20260920,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000136983419146,
+   "CostUSD": 0.000136983419146,
+   "UsageDate": 20260920,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.100591716e-05,
+   "CostUSD": 7.100591716e-05,
+   "UsageDate": 20260920,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260920,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08066223877402,
+   "CostUSD": 1.08066223877402,
+   "UsageDate": 20260920,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260920,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.67897405498959,
+   "CostUSD": 7.67897405498959,
+   "UsageDate": 20260920,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5592107168182,
+   "CostUSD": 34.5592107168182,
+   "UsageDate": 20260920,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.67999169101963,
+   "CostUSD": 1.67999169101963,
+   "UsageDate": 20260920,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260921,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260921,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13042421663453,
+   "CostUSD": 1.13042421663453,
+   "UsageDate": 20260921,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000211444078288,
+   "CostUSD": 0.000211444078288,
+   "UsageDate": 20260921,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260921,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260921,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08064634521491,
+   "CostUSD": 1.08064634521491,
+   "UsageDate": 20260921,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260921,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.69458824053179,
+   "CostUSD": 7.69458824053179,
+   "UsageDate": 20260921,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 34.5657070043665,
+   "CostUSD": 34.5657070043665,
+   "UsageDate": 20260921,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.67999169101963,
+   "CostUSD": 1.67999169101963,
+   "UsageDate": 20260921,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260922,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260922,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13232740214835,
+   "CostUSD": 1.13232740214835,
+   "UsageDate": 20260922,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000379046876944,
+   "CostUSD": 0.000379046876944,
+   "UsageDate": 20260922,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 6.8047337278e-05,
+   "CostUSD": 6.8047337278e-05,
+   "UsageDate": 20260922,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260922,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.11177121850402,
+   "CostUSD": 1.11177121850402,
+   "UsageDate": 20260922,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260922,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 7.8253475789034,
+   "CostUSD": 7.8253475789034,
+   "UsageDate": 20260922,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 35.4335282722599,
+   "CostUSD": 35.4335282722599,
+   "UsageDate": 20260922,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.69533325145829,
+   "CostUSD": 1.69533325145829,
+   "UsageDate": 20260922,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260923,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260923,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13255132028936,
+   "CostUSD": 1.13255132028936,
+   "UsageDate": 20260923,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000182578363205,
+   "CostUSD": 0.000182578363205,
+   "UsageDate": 20260923,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260923,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260923,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.0944634286441,
+   "CostUSD": 1.0944634286441,
+   "UsageDate": 20260923,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260923,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.83134929463447,
+   "CostUSD": 8.83134929463447,
+   "UsageDate": 20260923,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5725500672696,
+   "CostUSD": 40.5725500672696,
+   "UsageDate": 20260923,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260923,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260924,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260924,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.15345475262619,
+   "CostUSD": 1.15345475262619,
+   "UsageDate": 20260924,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000174705258307,
+   "CostUSD": 0.000174705258307,
+   "UsageDate": 20260924,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.2840236687e-05,
+   "CostUSD": 8.2840236687e-05,
+   "UsageDate": 20260924,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001296219658499,
+   "CostUSD": 0.001296219658499,
+   "UsageDate": 20260924,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.10100223081353,
+   "CostUSD": 1.10100223081353,
+   "UsageDate": 20260924,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260924,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.82371653099343,
+   "CostUSD": 8.82371653099343,
+   "UsageDate": 20260924,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5748774020904,
+   "CostUSD": 40.5748774020904,
+   "UsageDate": 20260924,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260924,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260925,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260925,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13683463020335,
+   "CostUSD": 1.13683463020335,
+   "UsageDate": 20260925,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000216985056312,
+   "CostUSD": 0.000216985056312,
+   "UsageDate": 20260925,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260925,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260925,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.09398389701446,
+   "CostUSD": 1.09398389701446,
+   "UsageDate": 20260925,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260925,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.83487665848846,
+   "CostUSD": 8.83487665848846,
+   "UsageDate": 20260925,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5925103788939,
+   "CostUSD": 40.5925103788939,
+   "UsageDate": 20260925,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260925,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260926,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260926,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12910223343852,
+   "CostUSD": 1.12910223343852,
+   "UsageDate": 20260926,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00022790844788,
+   "CostUSD": 0.00022790844788,
+   "UsageDate": 20260926,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260926,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260926,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08959189221174,
+   "CostUSD": 1.08959189221174,
+   "UsageDate": 20260926,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260926,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.82845398912635,
+   "CostUSD": 8.82845398912635,
+   "UsageDate": 20260926,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5714104410399,
+   "CostUSD": 40.5714104410399,
+   "UsageDate": 20260926,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260926,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260927,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260927,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12938326540641,
+   "CostUSD": 1.12938326540641,
+   "UsageDate": 20260927,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 9.362736006e-05,
+   "CostUSD": 9.362736006e-05,
+   "UsageDate": 20260927,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260927,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260927,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08234588389862,
+   "CostUSD": 1.08234588389862,
+   "UsageDate": 20260927,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260927,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.83077655075994,
+   "CostUSD": 8.83077655075994,
+   "UsageDate": 20260927,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5862573773625,
+   "CostUSD": 40.5862573773625,
+   "UsageDate": 20260927,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260927,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260928,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032411222884702,
+   "CostUSD": 0.032411222884702,
+   "UsageDate": 20260928,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13006607745287,
+   "CostUSD": 1.13006607745287,
+   "UsageDate": 20260928,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000116601263496,
+   "CostUSD": 0.000116601263496,
+   "UsageDate": 20260928,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260928,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260928,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08276880052703,
+   "CostUSD": 1.08276880052703,
+   "UsageDate": 20260928,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260928,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.81381131826455,
+   "CostUSD": 8.81381131826455,
+   "UsageDate": 20260928,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 41.9603029920372,
+   "CostUSD": 41.9603029920372,
+   "UsageDate": 20260928,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260928,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260929,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260929,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.1839243588923,
+   "CostUSD": 1.1839243588923,
+   "UsageDate": 20260929,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000401737960527,
+   "CostUSD": 0.000401737960527,
+   "UsageDate": 20260929,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260929,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260929,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.08439405112277,
+   "CostUSD": 1.08439405112277,
+   "UsageDate": 20260929,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260929,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.83258717084597,
+   "CostUSD": 8.83258717084597,
+   "UsageDate": 20260929,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5773375114032,
+   "CostUSD": 40.5773375114032,
+   "UsageDate": 20260929,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260929,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20260930,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20260930,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.2144976942427,
+   "CostUSD": 1.2144976942427,
+   "UsageDate": 20260930,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000183377733691,
+   "CostUSD": 0.000183377733691,
+   "UsageDate": 20260930,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20260930,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20260930,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.09894282437628,
+   "CostUSD": 1.09894282437628,
+   "UsageDate": 20260930,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20260930,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.84739942475965,
+   "CostUSD": 8.84739942475965,
+   "UsageDate": 20260930,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 40.5815229384796,
+   "CostUSD": 40.5815229384796,
+   "UsageDate": 20260930,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20260930,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8001668984701,
+   "CostUSD": 1.8001668984701,
+   "UsageDate": 20261001,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.032410807372237,
+   "CostUSD": 0.032410807372237,
+   "UsageDate": 20261001,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.1306819447406,
+   "CostUSD": 1.1306819447406,
+   "UsageDate": 20261001,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00022544567585,
+   "CostUSD": 0.00022544567585,
+   "UsageDate": 20261001,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.7337278107e-05,
+   "CostUSD": 4.7337278107e-05,
+   "UsageDate": 20261001,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338060662683,
+   "CostUSD": 0.001338060662683,
+   "UsageDate": 20261001,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.11291991995232,
+   "CostUSD": 1.11291991995232,
+   "UsageDate": 20261001,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.484005563282337,
+   "CostUSD": 0.484005563282337,
+   "UsageDate": 20261001,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.65504783940182,
+   "CostUSD": 8.65504783940182,
+   "UsageDate": 20261001,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 45.665077837648,
+   "CostUSD": 45.665077837648,
+   "UsageDate": 20261001,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.79999086012159,
+   "CostUSD": 1.79999086012159,
+   "UsageDate": 20261001,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.69014603616134,
+   "CostUSD": 1.69014603616134,
+   "UsageDate": 20261002,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.030609906757884,
+   "CostUSD": 0.030609906757884,
+   "UsageDate": 20261002,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13856384555677,
+   "CostUSD": 1.13856384555677,
+   "UsageDate": 20261002,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.002780424404779,
+   "CostUSD": 0.002780424404779,
+   "UsageDate": 20261002,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.4378698225e-05,
+   "CostUSD": 4.4378698225e-05,
+   "UsageDate": 20261002,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.001338082031989,
+   "CostUSD": 0.001338082031989,
+   "UsageDate": 20261002,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.02260928291521,
+   "CostUSD": 1.02260928291521,
+   "UsageDate": 20261002,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.453504867872045,
+   "CostUSD": 0.453504867872045,
+   "UsageDate": 20261002,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.15035312423186,
+   "CostUSD": 8.15035312423186,
+   "UsageDate": 20261002,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 41.6921635779063,
+   "CostUSD": 41.6921635779063,
+   "UsageDate": 20261002,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.69999162177812,
+   "CostUSD": 1.69999162177812,
+   "UsageDate": 20261002,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261123,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.066323,
+   "CostUSD": 1.066323,
+   "UsageDate": 20261123,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646921290322581,
+   "CostUSD": 0.0646921290322581,
+   "UsageDate": 20261123,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261123,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 8.85860801022702,
+   "CostUSD": 8.85860801022702,
+   "UsageDate": 20261123,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.15264583937113,
+   "CostUSD": 1.15264583937113,
+   "UsageDate": 20261123,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.36706431733444,
+   "CostUSD": 1.36706431733444,
+   "UsageDate": 20261123,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261123,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000751160430908202,
+   "CostUSD": 0.000751160430908202,
+   "UsageDate": 20261123,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004947,
+   "CostUSD": 0.004947,
+   "UsageDate": 20261123,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601218761405908,
+   "CostUSD": 0.601218761405908,
+   "UsageDate": 20261123,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261123,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261123,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.136748375264,
+   "CostUSD": 1.136748375264,
+   "UsageDate": 20261123,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261123,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2892836256,
+   "CostUSD": 5.2892836256,
+   "UsageDate": 20261123,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 37.182748199,
+   "CostUSD": 37.182748199,
+   "UsageDate": 20261123,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261123,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261123,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261124,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.978633,
+   "CostUSD": 0.978633,
+   "UsageDate": 20261124,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0647077290322581,
+   "CostUSD": 0.0647077290322581,
+   "UsageDate": 20261124,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261124,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.3628142969945,
+   "CostUSD": 12.3628142969945,
+   "UsageDate": 20261124,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.1669987170803,
+   "CostUSD": 1.1669987170803,
+   "UsageDate": 20261124,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.95173682147637,
+   "CostUSD": 1.95173682147637,
+   "UsageDate": 20261124,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261124,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00926716259002686,
+   "CostUSD": 0.00926716259002686,
+   "UsageDate": 20261124,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004818,
+   "CostUSD": 0.004818,
+   "UsageDate": 20261124,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601293737660162,
+   "CostUSD": 0.601293737660162,
+   "UsageDate": 20261124,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261124,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090367328524584,
+   "CostUSD": 0.00090367328524584,
+   "UsageDate": 20261124,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13699483058415,
+   "CostUSD": 1.13699483058415,
+   "UsageDate": 20261124,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261124,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2259198856,
+   "CostUSD": 5.2259198856,
+   "UsageDate": 20261124,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.652421377,
+   "CostUSD": 32.652421377,
+   "UsageDate": 20261124,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261124,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261124,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261125,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261125,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646849290322581,
+   "CostUSD": 0.0646849290322581,
+   "UsageDate": 20261125,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261125,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 11.8342189001825,
+   "CostUSD": 11.8342189001825,
+   "UsageDate": 20261125,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.18575788757971,
+   "CostUSD": 1.18575788757971,
+   "UsageDate": 20261125,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.71346009656787,
+   "CostUSD": 1.71346009656787,
+   "UsageDate": 20261125,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261125,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0145268660354614,
+   "CostUSD": 0.0145268660354614,
+   "UsageDate": 20261125,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004476,
+   "CostUSD": 0.004476,
+   "UsageDate": 20261125,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.60133235340938,
+   "CostUSD": 0.60133235340938,
+   "UsageDate": 20261125,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261125,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090367328524584,
+   "CostUSD": 0.00090367328524584,
+   "UsageDate": 20261125,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13433241120074,
+   "CostUSD": 1.13433241120074,
+   "UsageDate": 20261125,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261125,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2740843056,
+   "CostUSD": 5.2740843056,
+   "UsageDate": 20261125,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.646034344,
+   "CostUSD": 32.646034344,
+   "UsageDate": 20261125,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261125,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261125,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261126,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.977052,
+   "CostUSD": 0.977052,
+   "UsageDate": 20261126,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646709290322581,
+   "CostUSD": 0.0646709290322581,
+   "UsageDate": 20261126,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261126,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.1514595958745,
+   "CostUSD": 12.1514595958745,
+   "UsageDate": 20261126,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.22561212355082,
+   "CostUSD": 1.22561212355082,
+   "UsageDate": 20261126,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.48288211483508,
+   "CostUSD": 1.48288211483508,
+   "UsageDate": 20261126,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261126,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00926692260742188,
+   "CostUSD": 0.00926692260742188,
+   "UsageDate": 20261126,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004806,
+   "CostUSD": 0.004806,
+   "UsageDate": 20261126,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601221622796729,
+   "CostUSD": 0.601221622796729,
+   "UsageDate": 20261126,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261126,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261126,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12636082813144,
+   "CostUSD": 1.12636082813144,
+   "UsageDate": 20261126,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261126,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2922685656,
+   "CostUSD": 5.2922685656,
+   "UsageDate": 20261126,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.658560784,
+   "CostUSD": 32.658560784,
+   "UsageDate": 20261126,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261126,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261126,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261127,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261127,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646685290322581,
+   "CostUSD": 0.0646685290322581,
+   "UsageDate": 20261127,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261127,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 14.726004104027,
+   "CostUSD": 14.726004104027,
+   "UsageDate": 20261127,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.25071423814006,
+   "CostUSD": 1.25071423814006,
+   "UsageDate": 20261127,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.90177001383156,
+   "CostUSD": 1.90177001383156,
+   "UsageDate": 20261127,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261127,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00400740650177002,
+   "CostUSD": 0.00400740650177002,
+   "UsageDate": 20261127,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004521,
+   "CostUSD": 0.004521,
+   "UsageDate": 20261127,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601198728457093,
+   "CostUSD": 0.601198728457093,
+   "UsageDate": 20261127,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261127,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261127,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12885431645904,
+   "CostUSD": 1.12885431645904,
+   "UsageDate": 20261127,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261127,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2155195256,
+   "CostUSD": 5.2155195256,
+   "UsageDate": 20261127,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.655314424,
+   "CostUSD": 32.655314424,
+   "UsageDate": 20261127,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261127,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261127,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261128,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261128,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646769290322581,
+   "CostUSD": 0.0646769290322581,
+   "UsageDate": 20261128,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261128,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.94600338821452,
+   "CostUSD": 1.94600338821452,
+   "UsageDate": 20261128,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.24672470473414,
+   "CostUSD": 1.24672470473414,
+   "UsageDate": 20261128,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0830196051113308,
+   "CostUSD": 0.0830196051113308,
+   "UsageDate": 20261128,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261128,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0122727341461182,
+   "CostUSD": 0.0122727341461182,
+   "UsageDate": 20261128,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004434,
+   "CostUSD": 0.004434,
+   "UsageDate": 20261128,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601450312710367,
+   "CostUSD": 0.601450312710367,
+   "UsageDate": 20261128,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261128,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0004518389895558,
+   "CostUSD": 0.0004518389895558,
+   "UsageDate": 20261128,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12317022969946,
+   "CostUSD": 1.12317022969946,
+   "UsageDate": 20261128,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261128,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0877048456,
+   "CostUSD": 5.0877048456,
+   "UsageDate": 20261128,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.3808,
+   "CostUSD": 26.3808,
+   "UsageDate": 20261128,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261128,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261128,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261129,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.149876,
+   "CostUSD": 1.149876,
+   "UsageDate": 20261129,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646649290322581,
+   "CostUSD": 0.0646649290322581,
+   "UsageDate": 20261129,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261129,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.19091417198952,
+   "CostUSD": 1.19091417198952,
+   "UsageDate": 20261129,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.24514263174397,
+   "CostUSD": 1.24514263174397,
+   "UsageDate": 20261129,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00299346702173352,
+   "CostUSD": 0.00299346702173352,
+   "UsageDate": 20261129,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261129,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00576065273284912,
+   "CostUSD": 0.00576065273284912,
+   "UsageDate": 20261129,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004404,
+   "CostUSD": 0.004404,
+   "UsageDate": 20261129,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601515963007696,
+   "CostUSD": 0.601515963007696,
+   "UsageDate": 20261129,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261129,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0004518389895558,
+   "CostUSD": 0.0004518389895558,
+   "UsageDate": 20261129,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13273065863177,
+   "CostUSD": 1.13273065863177,
+   "UsageDate": 20261129,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261129,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0779180056,
+   "CostUSD": 5.0779180056,
+   "UsageDate": 20261129,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.3808,
+   "CostUSD": 26.3808,
+   "UsageDate": 20261129,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261129,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261129,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261130,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.299366,
+   "CostUSD": 1.299366,
+   "UsageDate": 20261130,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646649290322581,
+   "CostUSD": 0.0646649290322581,
+   "UsageDate": 20261130,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.76266666666667,
+   "CostUSD": 4.76266666666667,
+   "UsageDate": 20261130,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.0651458107995,
+   "CostUSD": 12.0651458107995,
+   "UsageDate": 20261130,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.24408869924229,
+   "CostUSD": 1.24408869924229,
+   "UsageDate": 20261130,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.04060450514778,
+   "CostUSD": 2.04060450514778,
+   "UsageDate": 20261130,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261130,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00601112903594971,
+   "CostUSD": 0.00601112903594971,
+   "UsageDate": 20261130,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004695,
+   "CostUSD": 0.004695,
+   "UsageDate": 20261130,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601159573975019,
+   "CostUSD": 0.601159573975019,
+   "UsageDate": 20261130,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261130,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261130,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12700193572324,
+   "CostUSD": 1.12700193572324,
+   "UsageDate": 20261130,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261130,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.1751489256,
+   "CostUSD": 5.1751489256,
+   "UsageDate": 20261130,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.6460272,
+   "CostUSD": 32.6460272,
+   "UsageDate": 20261130,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261130,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261130,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261201,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646481290322581,
+   "CostUSD": 0.0646481290322581,
+   "UsageDate": 20261201,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261201,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 3.84699883107952,
+   "CostUSD": 3.84699883107952,
+   "UsageDate": 20261201,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.24027400171414,
+   "CostUSD": 1.24027400171414,
+   "UsageDate": 20261201,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.423086857236922,
+   "CostUSD": 0.423086857236922,
+   "UsageDate": 20261201,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261201,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000751389999389649,
+   "CostUSD": 0.000751389999389649,
+   "UsageDate": 20261201,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004347,
+   "CostUSD": 0.004347,
+   "UsageDate": 20261201,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601082202889956,
+   "CostUSD": 0.601082202889956,
+   "UsageDate": 20261201,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261201,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261201,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12646917080972,
+   "CostUSD": 1.12646917080972,
+   "UsageDate": 20261201,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261201,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0082774448,
+   "CostUSD": 5.0082774448,
+   "UsageDate": 20261201,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.658560784,
+   "CostUSD": 32.658560784,
+   "UsageDate": 20261201,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261201,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261201,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261202,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.323997,
+   "CostUSD": 0.323997,
+   "UsageDate": 20261202,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646729290322581,
+   "CostUSD": 0.0646729290322581,
+   "UsageDate": 20261202,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261202,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.583171739631,
+   "CostUSD": 12.583171739631,
+   "UsageDate": 20261202,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.23682269858074,
+   "CostUSD": 1.23682269858074,
+   "UsageDate": 20261202,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.07083911651745,
+   "CostUSD": 2.07083911651745,
+   "UsageDate": 20261202,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261202,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00525973480224609,
+   "CostUSD": 0.00525973480224609,
+   "UsageDate": 20261202,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004782,
+   "CostUSD": 0.004782,
+   "UsageDate": 20261202,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601307309032418,
+   "CostUSD": 0.601307309032418,
+   "UsageDate": 20261202,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261202,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261202,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.125499138101,
+   "CostUSD": 1.125499138101,
+   "UsageDate": 20261202,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261202,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0301715248,
+   "CostUSD": 5.0301715248,
+   "UsageDate": 20261202,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.655310719,
+   "CostUSD": 32.655310719,
+   "UsageDate": 20261202,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261202,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261202,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261203,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.977421,
+   "CostUSD": 0.977421,
+   "UsageDate": 20261203,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646581290322581,
+   "CostUSD": 0.0646581290322581,
+   "UsageDate": 20261203,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261203,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.6697879638195,
+   "CostUSD": 12.6697879638195,
+   "UsageDate": 20261203,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.23458070954345,
+   "CostUSD": 1.23458070954345,
+   "UsageDate": 20261203,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.12676958421245,
+   "CostUSD": 2.12676958421245,
+   "UsageDate": 20261203,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261203,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0050092724609375,
+   "CostUSD": 0.0050092724609375,
+   "UsageDate": 20261203,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004641,
+   "CostUSD": 0.004641,
+   "UsageDate": 20261203,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601140840714797,
+   "CostUSD": 0.601140840714797,
+   "UsageDate": 20261203,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261203,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.000903673620522,
+   "CostUSD": 0.000903673620522,
+   "UsageDate": 20261203,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12599639530294,
+   "CostUSD": 1.12599639530294,
+   "UsageDate": 20261203,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261203,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0173864448,
+   "CostUSD": 5.0173864448,
+   "UsageDate": 20261203,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.652293992,
+   "CostUSD": 32.652293992,
+   "UsageDate": 20261203,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261203,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261203,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261204,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261204,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646593290322581,
+   "CostUSD": 0.0646593290322581,
+   "UsageDate": 20261204,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261204,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 12.9154239563895,
+   "CostUSD": 12.9154239563895,
+   "UsageDate": 20261204,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.19851465611603,
+   "CostUSD": 1.19851465611603,
+   "UsageDate": 20261204,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.99948355659842,
+   "CostUSD": 1.99948355659842,
+   "UsageDate": 20261204,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261204,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0117717849731445,
+   "CostUSD": 0.0117717849731445,
+   "UsageDate": 20261204,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004521,
+   "CostUSD": 0.004521,
+   "UsageDate": 20261204,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601118475212716,
+   "CostUSD": 0.601118475212716,
+   "UsageDate": 20261204,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261204,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090367328524584,
+   "CostUSD": 0.00090367328524584,
+   "UsageDate": 20261204,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.13230186556932,
+   "CostUSD": 1.13230186556932,
+   "UsageDate": 20261204,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261204,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0307898048,
+   "CostUSD": 5.0307898048,
+   "UsageDate": 20261204,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.658567192,
+   "CostUSD": 32.658567192,
+   "UsageDate": 20261204,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261204,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261204,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261205,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261205,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646545290322581,
+   "CostUSD": 0.0646545290322581,
+   "UsageDate": 20261205,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261205,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.55386651580952,
+   "CostUSD": 1.55386651580952,
+   "UsageDate": 20261205,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.18041519585057,
+   "CostUSD": 1.18041519585057,
+   "UsageDate": 20261205,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0462663688324392,
+   "CostUSD": 0.0462663688324392,
+   "UsageDate": 20261205,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261205,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00250463691711426,
+   "CostUSD": 0.00250463691711426,
+   "UsageDate": 20261205,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004434,
+   "CostUSD": 0.004434,
+   "UsageDate": 20261205,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.60153093656525,
+   "CostUSD": 0.60153093656525,
+   "UsageDate": 20261205,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261205,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00045183865427976,
+   "CostUSD": 0.00045183865427976,
+   "UsageDate": 20261205,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12666887568776,
+   "CostUSD": 1.12666887568776,
+   "UsageDate": 20261205,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261205,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.9260290048,
+   "CostUSD": 4.9260290048,
+   "UsageDate": 20261205,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.3808,
+   "CostUSD": 26.3808,
+   "UsageDate": 20261205,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261205,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261205,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261206,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261206,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646617290322581,
+   "CostUSD": 0.0646617290322581,
+   "UsageDate": 20261206,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261206,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.20541329408702,
+   "CostUSD": 1.20541329408702,
+   "UsageDate": 20261206,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.17412493522389,
+   "CostUSD": 1.17412493522389,
+   "UsageDate": 20261206,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00358998307958245,
+   "CostUSD": 0.00358998307958245,
+   "UsageDate": 20261206,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261206,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004515,
+   "CostUSD": 0.004515,
+   "UsageDate": 20261206,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601496831015684,
+   "CostUSD": 0.601496831015684,
+   "UsageDate": 20261206,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261206,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0004518389895558,
+   "CostUSD": 0.0004518389895558,
+   "UsageDate": 20261206,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.1272290100297,
+   "CostUSD": 1.1272290100297,
+   "UsageDate": 20261206,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261206,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.9097622048,
+   "CostUSD": 4.9097622048,
+   "UsageDate": 20261206,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.3808,
+   "CostUSD": 26.3808,
+   "UsageDate": 20261206,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261206,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261206,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261207,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.97347,
+   "CostUSD": 0.97347,
+   "UsageDate": 20261207,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646557290322581,
+   "CostUSD": 0.0646557290322581,
+   "UsageDate": 20261207,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261207,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 9.76154218413452,
+   "CostUSD": 9.76154218413452,
+   "UsageDate": 20261207,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.1615733408281,
+   "CostUSD": 1.1615733408281,
+   "UsageDate": 20261207,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.60035984070972,
+   "CostUSD": 1.60035984070972,
+   "UsageDate": 20261207,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261207,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0105194693756104,
+   "CostUSD": 0.0105194693756104,
+   "UsageDate": 20261207,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004608,
+   "CostUSD": 0.004608,
+   "UsageDate": 20261207,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.60113061808981,
+   "CostUSD": 0.60113061808981,
+   "UsageDate": 20261207,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261207,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090367831438776,
+   "CostUSD": 0.00090367831438776,
+   "UsageDate": 20261207,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12725198126398,
+   "CostUSD": 1.12725198126398,
+   "UsageDate": 20261207,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261207,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0185407248,
+   "CostUSD": 5.0185407248,
+   "UsageDate": 20261207,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.652293992,
+   "CostUSD": 32.652293992,
+   "UsageDate": 20261207,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261207,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261207,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261208,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.972,
+   "CostUSD": 0.972,
+   "UsageDate": 20261208,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646617290322581,
+   "CostUSD": 0.0646617290322581,
+   "UsageDate": 20261208,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261208,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 11.1396696707095,
+   "CostUSD": 11.1396696707095,
+   "UsageDate": 20261208,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.15675941759326,
+   "CostUSD": 1.15675941759326,
+   "UsageDate": 20261208,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.61919816080481,
+   "CostUSD": 1.61919816080481,
+   "UsageDate": 20261208,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261208,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00525973388671875,
+   "CostUSD": 0.00525973388671875,
+   "UsageDate": 20261208,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004521,
+   "CostUSD": 0.004521,
+   "UsageDate": 20261208,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.60106432562694,
+   "CostUSD": 0.60106432562694,
+   "UsageDate": 20261208,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261208,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0009036823377012,
+   "CostUSD": 0.0009036823377012,
+   "UsageDate": 20261208,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.16491131523624,
+   "CostUSD": 1.16491131523624,
+   "UsageDate": 20261208,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261208,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0990134048,
+   "CostUSD": 5.0990134048,
+   "UsageDate": 20261208,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.639767552,
+   "CostUSD": 32.639767552,
+   "UsageDate": 20261208,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261208,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261208,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261209,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.017426,
+   "CostUSD": 1.017426,
+   "UsageDate": 20261209,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646553290322581,
+   "CostUSD": 0.0646553290322581,
+   "UsageDate": 20261209,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261209,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 10.561631301817,
+   "CostUSD": 10.561631301817,
+   "UsageDate": 20261209,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.16447513198023,
+   "CostUSD": 1.16447513198023,
+   "UsageDate": 20261209,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.74661836322397,
+   "CostUSD": 1.74661836322397,
+   "UsageDate": 20261209,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261209,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0057606583404541,
+   "CostUSD": 0.0057606583404541,
+   "UsageDate": 20261209,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004434,
+   "CostUSD": 0.004434,
+   "UsageDate": 20261209,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601209022607654,
+   "CostUSD": 0.601209022607654,
+   "UsageDate": 20261209,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261209,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090368267297736,
+   "CostUSD": 0.00090368267297736,
+   "UsageDate": 20261209,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12928673188668,
+   "CostUSD": 1.12928673188668,
+   "UsageDate": 20261209,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261209,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.1947307248,
+   "CostUSD": 5.1947307248,
+   "UsageDate": 20261209,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.634980072,
+   "CostUSD": 32.634980072,
+   "UsageDate": 20261209,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261209,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261209,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261210,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.071843,
+   "CostUSD": 1.071843,
+   "UsageDate": 20261210,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646657290322581,
+   "CostUSD": 0.0646657290322581,
+   "UsageDate": 20261210,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261210,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 11.2226702077365,
+   "CostUSD": 11.2226702077365,
+   "UsageDate": 20261210,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.20063418264072,
+   "CostUSD": 1.20063418264072,
+   "UsageDate": 20261210,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.93512940024957,
+   "CostUSD": 1.93512940024957,
+   "UsageDate": 20261210,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261210,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00826488624572754,
+   "CostUSD": 0.00826488624572754,
+   "UsageDate": 20261210,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004644,
+   "CostUSD": 0.004644,
+   "UsageDate": 20261210,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601141506284475,
+   "CostUSD": 0.601141506284475,
+   "UsageDate": 20261210,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261210,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090368267297736,
+   "CostUSD": 0.00090368267297736,
+   "UsageDate": 20261210,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.16193708746228,
+   "CostUSD": 1.16193708746228,
+   "UsageDate": 20261210,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261210,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.2543031468,
+   "CostUSD": 5.2543031468,
+   "UsageDate": 20261210,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.645847511,
+   "CostUSD": 32.645847511,
+   "UsageDate": 20261210,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261210,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261210,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261211,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.053624,
+   "CostUSD": 1.053624,
+   "UsageDate": 20261211,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646865290322581,
+   "CostUSD": 0.0646865290322581,
+   "UsageDate": 20261211,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261211,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 10.6138599213695,
+   "CostUSD": 10.6138599213695,
+   "UsageDate": 20261211,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.23486532894659,
+   "CostUSD": 1.23486532894659,
+   "UsageDate": 20261211,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.65421870740131,
+   "CostUSD": 1.65421870740131,
+   "UsageDate": 20261211,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261211,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00901486095428467,
+   "CostUSD": 0.00901486095428467,
+   "UsageDate": 20261211,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004923,
+   "CostUSD": 0.004923,
+   "UsageDate": 20261211,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601004880191758,
+   "CostUSD": 0.601004880191758,
+   "UsageDate": 20261211,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261211,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090368233770144,
+   "CostUSD": 0.00090368233770144,
+   "UsageDate": 20261211,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12637390851043,
+   "CostUSD": 1.12637390851043,
+   "UsageDate": 20261211,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261211,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.1414087248,
+   "CostUSD": 5.1414087248,
+   "UsageDate": 20261211,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 32.65543096,
+   "CostUSD": 32.65543096,
+   "UsageDate": 20261211,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261211,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261211,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261212,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.983601,
+   "CostUSD": 0.983601,
+   "UsageDate": 20261212,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646765290322581,
+   "CostUSD": 0.0646765290322581,
+   "UsageDate": 20261212,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261212,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.61905914093952,
+   "CostUSD": 1.61905914093952,
+   "UsageDate": 20261212,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.2329081651256,
+   "CostUSD": 1.2329081651256,
+   "UsageDate": 20261212,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0596327637508512,
+   "CostUSD": 0.0596327637508512,
+   "UsageDate": 20261212,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261212,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00400659854888916,
+   "CostUSD": 0.00400659854888916,
+   "UsageDate": 20261212,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004455,
+   "CostUSD": 0.004455,
+   "UsageDate": 20261212,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601411217749119,
+   "CostUSD": 0.601411217749119,
+   "UsageDate": 20261212,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261212,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00045184368342156,
+   "CostUSD": 0.00045184368342156,
+   "UsageDate": 20261212,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12799246109556,
+   "CostUSD": 1.12799246109556,
+   "UsageDate": 20261212,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261212,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.9629434848,
+   "CostUSD": 4.9629434848,
+   "UsageDate": 20261212,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.390316857,
+   "CostUSD": 26.390316857,
+   "UsageDate": 20261212,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261212,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261212,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.8,
+   "CostUSD": 1.8,
+   "UsageDate": 20261213,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.974769,
+   "CostUSD": 0.974769,
+   "UsageDate": 20261213,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0646685290322581,
+   "CostUSD": 0.0646685290322581,
+   "UsageDate": 20261213,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.74683870967742,
+   "CostUSD": 4.74683870967742,
+   "UsageDate": 20261213,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.20483465875702,
+   "CostUSD": 1.20483465875702,
+   "UsageDate": 20261213,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.23475398585813,
+   "CostUSD": 1.23475398585813,
+   "UsageDate": 20261213,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00343258656561375,
+   "CostUSD": 0.00343258656561375,
+   "UsageDate": 20261213,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1666013328,
+   "CostUSD": 0.1666013328,
+   "UsageDate": 20261213,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004581,
+   "CostUSD": 0.004581,
+   "UsageDate": 20261213,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.60153196235653,
+   "CostUSD": 0.60153196235653,
+   "UsageDate": 20261213,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261213,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00045184368342156,
+   "CostUSD": 0.00045184368342156,
+   "UsageDate": 20261213,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12598971077707,
+   "CostUSD": 1.12598971077707,
+   "UsageDate": 20261213,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.4839,
+   "CostUSD": 0.4839,
+   "UsageDate": 20261213,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.9314006048,
+   "CostUSD": 4.9314006048,
+   "UsageDate": 20261213,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 26.3808,
+   "CostUSD": 26.3808,
+   "UsageDate": 20261213,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261213,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261213,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.65,
+   "CostUSD": 1.65,
+   "UsageDate": 20261214,
+   "ServiceName": "Azure App Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.903825,
+   "CostUSD": 0.903825,
+   "UsageDate": 20261214,
+   "ServiceName": "Azure Container Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0619707569892473,
+   "CostUSD": 0.0619707569892473,
+   "UsageDate": 20261214,
+   "ServiceName": "Azure DNS",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 4.3512688172043,
+   "CostUSD": 4.3512688172043,
+   "UsageDate": 20261214,
+   "ServiceName": "Azure Database for PostgreSQL",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 9.51122268065702,
+   "CostUSD": 9.51122268065702,
+   "UsageDate": 20261214,
+   "ServiceName": "Azure Front Door Service",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.18153085807053,
+   "CostUSD": 1.18153085807053,
+   "UsageDate": 20261214,
+   "ServiceName": "Backup",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.67494537992403,
+   "CostUSD": 1.67494537992403,
+   "UsageDate": 20261214,
+   "ServiceName": "Bandwidth",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.1527178884,
+   "CostUSD": 0.1527178884,
+   "UsageDate": 20261214,
+   "ServiceName": "Container Registry",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00475880130767822,
+   "CostUSD": 0.00475880130767822,
+   "UsageDate": 20261214,
+   "ServiceName": "Email",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.004272,
+   "CostUSD": 0.004272,
+   "UsageDate": 20261214,
+   "ServiceName": "Key Vault",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.601189884333871,
+   "CostUSD": 0.601189884333871,
+   "UsageDate": 20261214,
+   "ServiceName": "Load Balancer",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261214,
+   "ServiceName": "Log Analytics",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.00090368267297736,
+   "CostUSD": 0.00090368267297736,
+   "UsageDate": 20261214,
+   "ServiceName": "Logic Apps",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 1.12456331575289,
+   "CostUSD": 1.12456331575289,
+   "UsageDate": 20261214,
+   "ServiceName": "NAT Gateway",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.443575,
+   "CostUSD": 0.443575,
+   "UsageDate": 20261214,
+   "ServiceName": "SQL Database",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 5.0609372054,
+   "CostUSD": 5.0609372054,
+   "UsageDate": 20261214,
+   "ServiceName": "Storage",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 28.555893992,
+   "CostUSD": 28.555893992,
+   "UsageDate": 20261214,
+   "ServiceName": "Virtual Machines",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 0.0,
+   "CostUSD": 0.0,
+   "UsageDate": 20261214,
+   "ServiceName": "Virtual Machines Licenses",
+   "Currency": "USD"
+  },
+  {
+   "Cost": 2.52,
+   "CostUSD": 2.52,
+   "UsageDate": 20261214,
+   "ServiceName": "Virtual Network",
+   "Currency": "USD"
+  }
+ ]
+}

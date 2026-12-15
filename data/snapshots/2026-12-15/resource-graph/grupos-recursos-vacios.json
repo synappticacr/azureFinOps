@@ -1,0 +1,23 @@
+[
+ {
+  "id": "/subscriptions/011d444d-bd8a-48d4-a109-a3fbb0a6e394/resourceGroups/mcpp-purchase",
+  "subscriptionId": "011d444d-bd8a-48d4-a109-a3fbb0a6e394",
+  "resourceGroup": "mcpp-purchase",
+  "location": "eastus",
+  "tags": null
+ },
+ {
+  "id": "/subscriptions/a2ed8fe2-865f-46fb-a1e0-0ae78a477182/resourceGroups/NetworkWatcherRG",
+  "subscriptionId": "a2ed8fe2-865f-46fb-a1e0-0ae78a477182",
+  "resourceGroup": "NetworkWatcherRG",
+  "location": "eastus2",
+  "tags": null
+ },
+ {
+  "id": "/subscriptions/a2ed8fe2-865f-46fb-a1e0-0ae78a477182/resourceGroups/RG-ORCHESTRA",
+  "subscriptionId": "a2ed8fe2-865f-46fb-a1e0-0ae78a477182",
+  "resourceGroup": "RG-ORCHESTRA",
+  "location": "eastus",
+  "tags": null
+ }
+]

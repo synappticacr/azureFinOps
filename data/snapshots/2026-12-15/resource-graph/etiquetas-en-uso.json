@@ -1,0 +1,42 @@
+[
+ {
+  "tagKey": "app",
+  "recursos": 24
+ },
+ {
+  "tagKey": "gestion",
+  "recursos": 24
+ },
+ {
+  "tagKey": "env",
+  "recursos": 24
+ },
+ {
+  "tagKey": "cliente",
+  "recursos": 24
+ },
+ {
+  "tagKey": "ambiente",
+  "recursos": 16
+ },
+ {
+  "tagKey": "proveedor",
+  "recursos": 16
+ },
+ {
+  "tagKey": "proyecto",
+  "recursos": 16
+ },
+ {
+  "tagKey": "aca-managed-env-id",
+  "recursos": 2
+ },
+ {
+  "tagKey": "componente",
+  "recursos": 2
+ },
+ {
+  "tagKey": "rol",
+  "recursos": 2
+ }
+]

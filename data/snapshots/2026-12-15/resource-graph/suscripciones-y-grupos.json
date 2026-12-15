@@ -1,0 +1,90 @@
+[
+ {
+  "id": "/subscriptions/011d444d-bd8a-48d4-a109-a3fbb0a6e394",
+  "name": "MCPP Subscription",
+  "type": "microsoft.resources/subscriptions",
+  "subscriptionId": "011d444d-bd8a-48d4-a109-a3fbb0a6e394",
+  "tags": null,
+  "state": "Enabled",
+  "quotaId": "PayAsYouGo_2014-09-01",
+  "spendingLimit": "Off",
+  "displayName": "",
+  "managementGroupAncestors": [
+   {
+    "displayName": "Tenant Root Group",
+    "name": "4f09a393-6569-4eb1-87b2-26094799eab6"
+   }
+  ]
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "name": "Synapptica-Qmatic",
+  "type": "microsoft.resources/subscriptions",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "tags": null,
+  "state": "Enabled",
+  "quotaId": "PayAsYouGo_2014-09-01",
+  "spendingLimit": "Off",
+  "displayName": "",
+  "managementGroupAncestors": [
+   {
+    "displayName": "Tenant Root Group",
+    "name": "4f09a393-6569-4eb1-87b2-26094799eab6"
+   }
+  ]
+ },
+ {
+  "id": "/subscriptions/8b91b43a-4469-4e6c-8a2a-ab9d89cb09c0",
+  "name": "Synapptica-Kontena-Synappsis",
+  "type": "microsoft.resources/subscriptions",
+  "subscriptionId": "8b91b43a-4469-4e6c-8a2a-ab9d89cb09c0",
+  "tags": {
+   "Kontena": "Kontena",
+   "Synappsis": "Synappsis"
+  },
+  "state": "Enabled",
+  "quotaId": "PayAsYouGo_2014-09-01",
+  "spendingLimit": "Off",
+  "displayName": "",
+  "managementGroupAncestors": [
+   {
+    "displayName": "Tenant Root Group",
+    "name": "4f09a393-6569-4eb1-87b2-26094799eab6"
+   }
+  ]
+ },
+ {
+  "id": "/subscriptions/a2ed8fe2-865f-46fb-a1e0-0ae78a477182",
+  "name": "ISV-Synapptica-Orchestra",
+  "type": "microsoft.resources/subscriptions",
+  "subscriptionId": "a2ed8fe2-865f-46fb-a1e0-0ae78a477182",
+  "tags": null,
+  "state": "Enabled",
+  "quotaId": "PayAsYouGo_2014-09-01",
+  "spendingLimit": "Off",
+  "displayName": "",
+  "managementGroupAncestors": [
+   {
+    "displayName": "Tenant Root Group",
+    "name": "4f09a393-6569-4eb1-87b2-26094799eab6"
+   }
+  ]
+ },
+ {
+  "id": "/subscriptions/fd2a95ca-1fcd-45f7-a70a-15a01cb169b9",
+  "name": "Suscripción de Azure 1",
+  "type": "microsoft.resources/subscriptions",
+  "subscriptionId": "fd2a95ca-1fcd-45f7-a70a-15a01cb169b9",
+  "tags": null,
+  "state": "Enabled",
+  "quotaId": "PayAsYouGo_2014-09-01",
+  "spendingLimit": "Off",
+  "displayName": "",
+  "managementGroupAncestors": [
+   {
+    "displayName": "Tenant Root Group",
+    "name": "4f09a393-6569-4eb1-87b2-26094799eab6"
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-api-gw",
+  "name": "pip-api-gw",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth",
+  "sku": "Standard",
+  "allocation": "Static",
+  "ipAddress": "20.195.181.196",
+  "tags": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-frontend",
+  "name": "pip-frontend",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth",
+  "sku": "Standard",
+  "allocation": "Static",
+  "ipAddress": "20.226.121.1",
+  "tags": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-orch-afd",
+  "name": "pip-orch-afd",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth",
+  "sku": "Standard",
+  "allocation": "Static",
+  "ipAddress": "4.228.99.77",
+  "tags": null
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/publicIPAddresses/vnet-synapptica-IPv4",
+  "name": "vnet-synapptica-IPv4",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2",
+  "sku": "Standard",
+  "allocation": "Static",
+  "ipAddress": "20.3.3.173",
+  "tags": {}
+ }
+]

@@ -1,0 +1,898 @@
+[
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/AzureBackupRG_westus2_1/providers/Microsoft.Compute/restorePointCollections/AzureBackup_vm-synapptica-prod_967570396444218",
+  "name": "AzureBackup_vm-synapptica-prod_967570396444218",
+  "type": "microsoft.compute/restorepointcollections",
+  "resourceGroup": "azurebackuprg_westus2_1",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_brazilsouth",
+  "name": "NetworkWatcher_brazilsouth",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_eastus2",
+  "name": "NetworkWatcher_eastus2",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_northcentralus",
+  "name": "NetworkWatcher_northcentralus",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_westus",
+  "name": "NetworkWatcher_westus",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_westus2",
+  "name": "NetworkWatcher_westus2",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/ORCHESTRA/providers/Microsoft.Compute/disks/vm-ticket-mobile_OsDisk_1_29590c098b244b9eb243d086cde0222a",
+  "name": "vm-ticket-mobile_OsDisk_1_29590c098b244b9eb243d086cde0222a",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/ORCHESTRA/providers/Microsoft.Compute/virtualMachines/vm-ticket-mobile",
+  "name": "vm-ticket-mobile",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Logic/workflows/Apagar_noche",
+  "name": "Apagar_noche",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Logic/workflows/Encender_QA_MV",
+  "name": "Encender_QA_MV",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Network/networkInterfaces/vm-ticket-mobile916",
+  "name": "vm-ticket-mobile916",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Network/networkSecurityGroups/vm-ticket-mobile-nsg",
+  "name": "vm-ticket-mobile-nsg",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Network/publicIPAddresses/vm-ticket-mobile-ip",
+  "name": "vm-ticket-mobile-ip",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Network/virtualNetworks/vm-ticket-mobile-vnet",
+  "name": "vm-ticket-mobile-vnet",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Web/connections/azurevm",
+  "name": "azurevm",
+  "type": "microsoft.web/connections",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Web/connections/azurevm-2",
+  "name": "azurevm-2",
+  "type": "microsoft.web/connections",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/Orchestra/providers/Microsoft.Web/connections/office365",
+  "name": "office365",
+  "type": "microsoft.web/connections",
+  "resourceGroup": "orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/PORTAL-SYNAPPTICA/providers/Microsoft.Compute/disks/portal-synapptica_OsDisk_1_97579f6c3e1a43068677ce694a42b0ca",
+  "name": "portal-synapptica_OsDisk_1_97579f6c3e1a43068677ce694a42b0ca",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Compute/sshPublicKeys/portal_synapptica",
+  "name": "portal_synapptica",
+  "type": "microsoft.compute/sshpublickeys",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Compute/virtualMachines/portal-synapptica",
+  "name": "portal-synapptica",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Network/networkInterfaces/portal-synapptica977",
+  "name": "portal-synapptica977",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Network/networkSecurityGroups/portal-synapptica-nsg",
+  "name": "portal-synapptica-nsg",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Network/publicIPAddresses/portal-synapptica-ip",
+  "name": "portal-synapptica-ip",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Network/virtualNetworks/portal-synapptica-vnet",
+  "name": "portal-synapptica-vnet",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "portal-synapptica",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "northcentralus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.KeyVault/vaults/bcr-1-syn-kv",
+  "name": "bcr-1-syn-kv",
+  "type": "microsoft.keyvault/vaults",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/networkInterfaces/bcr-1-syn-db-pe.nic.dd803d42-826c-4417-9f98-8bb4e72117e4",
+  "name": "bcr-1-syn-db-pe.nic.dd803d42-826c-4417-9f98-8bb4e72117e4",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/networkInterfaces/bcr-1-syn-kv-pe.nic.e53ef898-216b-4a93-b391-901e5c11cc95",
+  "name": "bcr-1-syn-kv-pe.nic.e53ef898-216b-4a93-b391-901e5c11cc95",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net",
+  "name": "privatelink.database.windows.net",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net/virtualNetworkLinks/bcr-1-syn-db-link",
+  "name": "bcr-1-syn-db-link",
+  "type": "microsoft.network/privatednszones/virtualnetworklinks",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.windows.net",
+  "name": "privatelink.vaultcore.windows.net",
+  "type": "microsoft.network/privatednszones",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.windows.net/virtualNetworkLinks/bcr-1-syn-kv-link",
+  "name": "bcr-1-syn-kv-link",
+  "type": "microsoft.network/privatednszones/virtualnetworklinks",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateEndpoints/bcr-1-syn-db-pe",
+  "name": "bcr-1-syn-db-pe",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/privateEndpoints/bcr-1-syn-kv-pe",
+  "name": "bcr-1-syn-kv-pe",
+  "type": "microsoft.network/privateendpoints",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Network/virtualNetworks/bcr-1-syn-vnet",
+  "name": "bcr-1-syn-vnet",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Sql/servers/bcr-1-syn-sql",
+  "name": "bcr-1-syn-sql",
+  "type": "microsoft.sql/servers",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Sql/servers/bcr-1-syn-sql/databases/bcr-1-synAMPSaaSDB",
+  "name": "bcr-1-synAMPSaaSDB",
+  "type": "microsoft.sql/servers/databases",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Sql/servers/bcr-1-syn-sql/databases/master",
+  "name": "master",
+  "type": "microsoft.sql/servers/databases",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/serverFarms/bcr-1-syn-asp",
+  "name": "bcr-1-syn-asp",
+  "type": "microsoft.web/serverfarms",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/sites/bcr-1-syn-admin",
+  "name": "bcr-1-syn-admin",
+  "type": "microsoft.web/sites",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/sites/bcr-1-syn-portal",
+  "name": "bcr-1-syn-portal",
+  "type": "microsoft.web/sites",
+  "resourceGroup": "rg-bcr-syn",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-citas-cert/providers/Microsoft.Web/staticSites/swa-citas-cert",
+  "name": "swa-citas-cert",
+  "type": "microsoft.web/staticsites",
+  "resourceGroup": "rg-citas-cert",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/RG-ORCHESTRA/providers/Microsoft.Compute/disks/vm-orchestra_OsDisk_1_ded53d53ca374dfab391083d4dd52ce8",
+  "name": "vm-orchestra_OsDisk_1_ded53d53ca374dfab391083d4dd52ce8",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/RG-ORCHESTRA/providers/Microsoft.Compute/virtualMachines/vm-orchestra",
+  "name": "vm-orchestra",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Logic/workflows/Apagar_VM_noche",
+  "name": "Apagar_VM_noche",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Logic/workflows/Apagar_VMs_noche",
+  "name": "Apagar_VMs_noche",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Logic/workflows/Encender_VM",
+  "name": "Encender_VM",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Logic/workflows/Encender_VMs",
+  "name": "Encender_VMs",
+  "type": "microsoft.logic/workflows",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Network/networkInterfaces/vm-orchestra433_z1",
+  "name": "vm-orchestra433_z1",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Network/networkSecurityGroups/nsg-orchestra",
+  "name": "nsg-orchestra",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Network/publicIPAddresses/vm-orchestra",
+  "name": "vm-orchestra",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Network/virtualNetworks/vnet-orchestra",
+  "name": "vnet-orchestra",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Network/virtualNetworks/vnet-orchestra-2",
+  "name": "vnet-orchestra-2",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Web/connections/azurevm",
+  "name": "azurevm",
+  "type": "microsoft.web/connections",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-orchestra/providers/Microsoft.Web/connections/office365",
+  "name": "office365",
+  "type": "microsoft.web/connections",
+  "resourceGroup": "rg-orchestra",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/disks/disk-pg-data",
+  "name": "disk-pg-data",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/disks/vm-api-gw_OsDisk_1_67f78e2b66424ebe890d5715a20380b3",
+  "name": "vm-api-gw_OsDisk_1_67f78e2b66424ebe890d5715a20380b3",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/disks/vm-frontend_OsDisk_1_4023946c21934a6bbdc87e1484614c48",
+  "name": "vm-frontend_OsDisk_1_4023946c21934a6bbdc87e1484614c48",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/disks/vm-orch-central_OsDisk_1_485675a03be645d58d9295ed436e3021",
+  "name": "vm-orch-central_OsDisk_1_485675a03be645d58d9295ed436e3021",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/disks/vm-sql-server_OsDisk_1_c385710d3f4a4048997e2fd58e4bcc62",
+  "name": "vm-sql-server_OsDisk_1_c385710d3f4a4048997e2fd58e4bcc62",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-api-gw-os-base",
+  "name": "snap-api-gw-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-api-gw-os-final",
+  "name": "snap-api-gw-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-frontend-os-base",
+  "name": "snap-frontend-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-frontend-os-final",
+  "name": "snap-frontend-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-orch-central-os-base",
+  "name": "snap-orch-central-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-orch-central-os-final",
+  "name": "snap-orch-central-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-pg-data-base",
+  "name": "snap-pg-data-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-pg-data-final",
+  "name": "snap-pg-data-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-sql-server-os-base",
+  "name": "snap-sql-server-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/snapshots/snap-sql-server-os-final",
+  "name": "snap-sql-server-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-api-gw",
+  "name": "vm-api-gw",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-frontend",
+  "name": "vm-frontend",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "rg-qmatic-bcr-eus2",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "eastus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Cdn/profiles/afd-qmatic-bcr",
+  "name": "afd-qmatic-bcr",
+  "type": "microsoft.cdn/profiles",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Cdn/profiles/afd-qmatic-bcr/afdendpoints/ep-qmatic-bcr",
+  "name": "ep-qmatic-bcr",
+  "type": "microsoft.cdn/profiles/afdendpoints",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Communication/CommunicationServices/acs-bcr-orchestra",
+  "name": "acs-bcr-orchestra",
+  "type": "microsoft.communication/communicationservices",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Communication/EmailServices/acs-email-bcr",
+  "name": "acs-email-bcr",
+  "type": "microsoft.communication/emailservices",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Communication/EmailServices/acs-email-bcr/Domains/bancobcr.com",
+  "name": "bancobcr.com",
+  "type": "microsoft.communication/emailservices/domains",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-api-gw-os-base",
+  "name": "snap-api-gw-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-api-gw-os-final",
+  "name": "snap-api-gw-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-frontend-os-base",
+  "name": "snap-frontend-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-frontend-os-final",
+  "name": "snap-frontend-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-orch-central-os-base",
+  "name": "snap-orch-central-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-orch-central-os-final",
+  "name": "snap-orch-central-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-pg-data-base",
+  "name": "snap-pg-data-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-pg-data-final",
+  "name": "snap-pg-data-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-sql-server-os-base",
+  "name": "snap-sql-server-os-base",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Compute/snapshots/snap-sql-server-os-final",
+  "name": "snap-sql-server-os-final",
+  "type": "microsoft.compute/snapshots",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.KeyVault/vaults/kv-qmatic-bcr",
+  "name": "kv-qmatic-bcr",
+  "type": "microsoft.keyvault/vaults",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/frontdoorWebApplicationFirewallPolicies/wafQmaticBcr",
+  "name": "wafQmaticBcr",
+  "type": "microsoft.network/frontdoorwebapplicationfirewallpolicies",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "global"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-app",
+  "name": "nsg-app",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-data",
+  "name": "nsg-data",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-perimetro",
+  "name": "nsg-perimetro",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-servicios",
+  "name": "nsg-servicios",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-api-gw",
+  "name": "pip-api-gw",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-frontend",
+  "name": "pip-frontend",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/publicIPAddresses/pip-orch-afd",
+  "name": "pip-orch-afd",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Network/virtualNetworks/vnet-qmatic-bcr",
+  "name": "vnet-qmatic-bcr",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-prod/providers/Microsoft.Storage/storageAccounts/stqmaticbcrsetup",
+  "name": "stqmaticbcrsetup",
+  "type": "microsoft.storage/storageaccounts",
+  "resourceGroup": "rg-qmatic-bcr-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "brazilsouth"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Compute/disks/vm-synapptica-prod-datadisk",
+  "name": "vm-synapptica-prod-datadisk",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/RG-SYNAPPTICA-PROD/providers/Microsoft.Compute/disks/vm-synapptica-prod_OsDisk_1_854ac80254cb4aa581bfce008f4486f2",
+  "name": "vm-synapptica-prod_OsDisk_1_854ac80254cb4aa581bfce008f4486f2",
+  "type": "microsoft.compute/disks",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Compute/virtualMachines/vm-synapptica-prod",
+  "name": "vm-synapptica-prod",
+  "type": "microsoft.compute/virtualmachines",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Compute/virtualMachines/vm-synapptica-prod/extensions/enablevmAccess",
+  "name": "enablevmAccess",
+  "type": "microsoft.compute/virtualmachines/extensions",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Compute/virtualMachines/vm-synapptica-prod/extensions/SqlIaasExtension",
+  "name": "SqlIaasExtension",
+  "type": "microsoft.compute/virtualmachines/extensions",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/networkInterfaces/vm-synapptica-prod307",
+  "name": "vm-synapptica-prod307",
+  "type": "microsoft.network/networkinterfaces",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-synapptica-prod",
+  "name": "nsg-synapptica-prod",
+  "type": "microsoft.network/networksecuritygroups",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/publicIPAddresses/pip-synapptica-prod",
+  "name": "pip-synapptica-prod",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/publicIPAddresses/vnet-synapptica-IPv4",
+  "name": "vnet-synapptica-IPv4",
+  "type": "microsoft.network/publicipaddresses",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Network/virtualNetworks/vnet-synapptica",
+  "name": "vnet-synapptica",
+  "type": "microsoft.network/virtualnetworks",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.RecoveryServices/vaults/vm-synapptica-prod",
+  "name": "vm-synapptica-prod",
+  "type": "microsoft.recoveryservices/vaults",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.SqlVirtualMachine/SqlVirtualMachines/vm-synapptica-prod",
+  "name": "vm-synapptica-prod",
+  "type": "microsoft.sqlvirtualmachine/sqlvirtualmachines",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Storage/storageAccounts/stssynappticaprod",
+  "name": "stssynappticaprod",
+  "type": "microsoft.storage/storageaccounts",
+  "resourceGroup": "rg-synapptica-prod",
+  "subscriptionId": "2e251277-b554-41ad-a016-bd2a5ea3ec32",
+  "location": "westus2"
+ },
+ {
+  "id": "/subscriptions/fd2a95ca-1fcd-45f7-a70a-15a01cb169b9/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_eastus",
+  "name": "NetworkWatcher_eastus",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "fd2a95ca-1fcd-45f7-a70a-15a01cb169b9",
+  "location": "eastus"
+ },
+ {
+  "id": "/subscriptions/fd2a95ca-1fcd-45f7-a70a-15a01cb169b9/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_westus2",
+  "name": "NetworkWatcher_westus2",
+  "type": "microsoft.network/networkwatchers",
+  "resourceGroup": "networkwatcherrg",
+  "subscriptionId": "fd2a95ca-1fcd-45f7-a70a-15a01cb169b9",
+  "location": "westus2"
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "/providers/Microsoft.Billing/billingAccounts/1d043d2c-5ab6-53a2-398b-9fd3efb90be5:8085ccce-ea8e-4aab-9cab-7d4b459e312e_2019-05-31",
+  "name": "1d043d2c-5ab6-53a2-398b-9fd3efb90be5:8085ccce-ea8e-4aab-9cab-7d4b459e312e_2019-05-31",
+  "properties": {
+   "accountStatus": "Active",
+   "accountType": "Individual",
+   "accountSubType": "Individual",
+   "agreementType": "MicrosoftCustomerAgreement",
+   "displayName": "Adonay Chaves",
+   "hasReadAccess": true,
+   "primaryBillingTenantId": "4f09a393-6569-4eb1-87b2-26094799eab6",
+   "billingRelationshipTypes": [
+    "Direct"
+   ],
+   "qualifications": [
+    "Commercial"
+   ]
+  },
+  "type": "Microsoft.Billing/billingAccounts",
+  "systemData": {
+   "createdAt": "2025-11-02T02:04:03.0603061Z",
+   "lastModifiedAt": "2026-10-30T23:05:42.0000000Z"
+  }
+ },
+ {
+  "id": "/providers/Microsoft.Billing/billingAccounts/1d043d2c-5ab6-53a2-398b-9fd3efb90be5:a9b0e976-237d-4ef8-a6a1-b38685bb39ad_2019-05-31",
+  "name": "1d043d2c-5ab6-53a2-398b-9fd3efb90be5:a9b0e976-237d-4ef8-a6a1-b38685bb39ad_2019-05-31",
+  "properties": {
+   "accountStatus": "Disabled",
+   "accountType": "Business",
+   "accountSubType": "Professional",
+   "accountStatusReasonCode": "UnusualActivity",
+   "agreementType": "MicrosoftCustomerAgreement",
+   "displayName": "JJYA Synapptica Sociedad Anonima",
+   "hasReadAccess": true,
+   "primaryBillingTenantId": "4f09a393-6569-4eb1-87b2-26094799eab6",
+   "billingRelationshipTypes": [
+    "Direct"
+   ],
+   "qualifications": [
+    "Commercial"
+   ]
+  },
+  "type": "Microsoft.Billing/billingAccounts",
+  "systemData": {
+   "createdAt": "2026-04-10T10:33:28.7237376Z",
+   "lastModifiedAt": "2026-10-30T23:05:43.0000000Z"
+  }
+ },
+ {
+  "id": "/providers/Microsoft.Billing/billingAccounts/1d043d2c-5ab6-53a2-398b-9fd3efb90be5:ed98659b-2011-4ce2-b0d9-d23733e47fb3_2019-05-31",
+  "name": "1d043d2c-5ab6-53a2-398b-9fd3efb90be5:ed98659b-2011-4ce2-b0d9-d23733e47fb3_2019-05-31",
+  "properties": {
+   "accountStatus": "Disabled",
+   "accountType": "Business",
+   "accountSubType": "Professional",
+   "accountStatusReasonCode": "UnusualActivity",
+   "agreementType": "MicrosoftCustomerAgreement",
+   "displayName": "JJYA Synapptica Sociedad Anonima",
+   "hasReadAccess": true,
+   "primaryBillingTenantId": "4f09a393-6569-4eb1-87b2-26094799eab6",
+   "billingRelationshipTypes": [
+    "Direct"
+   ],
+   "qualifications": [
+    "Commercial"
+   ]
+  },
+  "type": "Microsoft.Billing/billingAccounts",
+  "systemData": {
+   "createdAt": "2026-06-22T21:02:38.5785645Z",
+   "lastModifiedAt": "2026-10-30T23:05:43.0000000Z"
+  }
+ }
+]

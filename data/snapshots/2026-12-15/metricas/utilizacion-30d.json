@@ -1,0 +1,187 @@
+{
+ "timespan": "2026-11-15T04:03:17Z/2026-12-15T04:03:17Z",
+ "resources": [
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/portal-synapptica/providers/Microsoft.Compute/virtualMachines/portal-synapptica",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "portal-synapptica",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 0.6439354120077466,
+     "max": 50.04,
+     "p95_daily_avg": 0.6665300451545676,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 7375014278.631333,
+     "max": 7433355264,
+     "p95_daily_avg": 7406782840.30844,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Sql/servers/bcr-1-syn-sql/databases/bcr-1-synAMPSaaSDB",
+   "type": "microsoft.sql/servers/databases",
+   "name": "bcr-1-synAMPSaaSDB",
+   "metrics": {
+    "cpu_percent": {
+     "unit": "Percent",
+     "avg": 4.6374796263055126e-05,
+     "max": 1,
+     "p95_daily_avg": 0.00017394329448599757,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-bcr-syn/providers/Microsoft.Web/serverFarms/bcr-1-syn-asp",
+   "type": "microsoft.web/serverfarms",
+   "name": "bcr-1-syn-asp",
+   "metrics": {
+    "CpuPercentage": {
+     "unit": "Percent",
+     "avg": 20.315179307375786,
+     "max": 100,
+     "p95_daily_avg": 21.52709130989674,
+     "days_with_data": 30
+    },
+    "MemoryPercentage": {
+     "unit": "Percent",
+     "avg": 80.65486197334941,
+     "max": 98,
+     "p95_daily_avg": 81.98453548759377,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-api-gw",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "vm-api-gw",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 0.9962371956045671,
+     "max": 51.73,
+     "p95_daily_avg": 1.084236311239193,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 6768734844.583576,
+     "max": 6943670272,
+     "p95_daily_avg": 6909281552.65846,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-frontend",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "vm-frontend",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 2.2536313957660643,
+     "max": 99.39,
+     "p95_daily_avg": 3.622666666666667,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 5616447998.144623,
+     "max": 7607418880,
+     "p95_daily_avg": 6595869955.529162,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-orch-central",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "vm-orch-central",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 3.287595184988025,
+     "max": 93.62,
+     "p95_daily_avg": 4.326151441472733,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 8957061860.822618,
+     "max": 12200181760,
+     "p95_daily_avg": 9503517085.299063,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-qmatic-bcr-eus2/providers/Microsoft.Compute/virtualMachines/vm-sql-server",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "vm-sql-server",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 0.570746537591732,
+     "max": 38.73,
+     "p95_daily_avg": 0.7358512856150105,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 15616820703.342665,
+     "max": 15867052032,
+     "p95_daily_avg": 15736751440.116707,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-synapptica-prod/providers/Microsoft.Compute/virtualMachines/vm-synapptica-prod",
+   "type": "microsoft.compute/virtualmachines",
+   "name": "vm-synapptica-prod",
+   "metrics": {
+    "Percentage CPU": {
+     "unit": "Percent",
+     "avg": 9.145110462721913,
+     "max": 95.94,
+     "p95_daily_avg": 20.076002084056963,
+     "days_with_data": 30
+    },
+    "Available Memory Bytes": {
+     "unit": "Bytes",
+     "avg": 4339644165.142987,
+     "max": 15744368640,
+     "p95_daily_avg": 8918212087.285864,
+     "days_with_data": 30
+    }
+   }
+  },
+  {
+   "id": "/subscriptions/2e251277-b554-41ad-a016-bd2a5ea3ec32/resourceGroups/rg-voz-bcr-eus2/providers/Microsoft.DBforPostgreSQL/flexibleServers/voz-bcr-pg-wi4xs",
+   "type": "microsoft.dbforpostgresql/flexibleservers",
+   "name": "voz-bcr-pg-wi4xs",
+   "metrics": {
+    "cpu_percent": {
+     "unit": "Percent",
+     "avg": 2.5343998410192654,
+     "max": 57.52688172043011,
+     "p95_daily_avg": 2.6405905959041975,
+     "days_with_data": 30
+    },
+    "memory_percent": {
+     "unit": "Percent",
+     "avg": 18.794899904010297,
+     "max": 33.92761576555107,
+     "p95_daily_avg": 19.846571186590122,
+     "days_with_data": 30
+    }
+   }
+  }
+ ]
+}
