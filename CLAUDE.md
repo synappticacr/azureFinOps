@@ -55,6 +55,7 @@ Dos formas de recolectar: (a) el CTO en Azure Cloud Shell (ADR-0001), o (b) desd
 duración guardado como network secret para `management.azure.com` (ADR-0003). Nunca pedir el token en el chat.
 `prices.azure.com` está permitido en ese entorno para consultar precios oficiales.
 
-## Estado actual (2026-12-15)
-Diagnóstico y plan listos (`diagnostico/diagnostico.md`, `plan-accion/plan.md`). Próximo paso: respuestas del
+## Estado actual (2026-12-16)
+Diagnóstico, plan y detalle de la fase 0 listos (`diagnostico/diagnostico.md`, `plan-accion/plan.md`,
+`plan-accion/fase-0.md`). Ahorro neto ≈ 763 USD/mes; las bases de datos de clientes no usan serie B. Próximo paso: respuestas del
 CTO a las preguntas P1–P7 y aprobación de la fase 0 (seguridad y backup).

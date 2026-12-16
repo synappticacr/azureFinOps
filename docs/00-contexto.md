@@ -56,5 +56,6 @@ _Se completa tras el snapshot._
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-16 | Detalle de la fase 0 (`plan-accion/fase-0.md`). Bases de datos de clientes fuera de la serie B (A-20 → D2as_v5; A-26 → General Purpose + reserva). Ahorro neto ajustado a ≈ 763 USD/mes. |
 | 2026-12-15 | Diagnóstico y plan de acción publicados (ahorro neto ≈ 800 USD/mes). ADR-0002 y ADR-0003. |
 | 2026-12-15 | Primer snapshot: 5 suscripciones PAYG, 154 recursos (152 en Synapptica-Qmatic), costo solo desde 2026-08, run-rate ~55–65 USD/día. Sin lectura de reservas/savings plans. |
