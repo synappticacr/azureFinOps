@@ -17,6 +17,8 @@
 | H4 | 5 suscripciones Pay-As-You-Go; prácticamente todo el gasto y recursos están en `Synapptica-Qmatic`. Regiones: eastus2, westus2, brazilsouth, northcentralus. | Snapshot 2026-12-15 |
 | H5 | Run-rate ≈ 1,807 USD/mes (2026-11-23 → 2026-12-14), 100 % OnDemand; sin datos de costo del 2026-10-02 al 2026-11-22. | Snapshot 2026-12-15, ADR-0002 |
 | H6 | Qmatic BCR se migró de `brazilsouth` a `eastus2` (~nov 2026); quedaron restos en Brasil. | Inventario |
+| H7 | `vm-synapptica-prod` aloja la base de datos SQL Server, con días pico (p. ej., los martes). | CTO, 2026-12-16 |
+| H8 | **Punto País** sale en enero 2027: más de 3,000 citas/día en Qmatic BCR; meta en unos meses de más de 8,000 tiquetes móviles/día con 110 sucursales. `vm-frontend` es parte de ese flujo. | CTO, 2026-12-16 |
 | H3 | Organización de GitHub: `synappticacr`. Repos conocidos: `voz-en-accion`, `bcr-citas-web`, `counterCajaAnde`, `orchestra-counter` (fork). | GitHub |
 
 ## Supuestos por validar
@@ -56,6 +58,7 @@ _Se completa tras el snapshot._
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-16 | Por H7 y H8: `vm-synapptica-prod` y toda la cadena de Qmatic BCR quedan sin serie B y sin reducción hasta medir Punto País (ADR-0004). Ahorro neto ≈ 394 USD/mes + palancas condicionadas. |
 | 2026-12-16 | Detalle de la fase 0 (`plan-accion/fase-0.md`). Bases de datos de clientes fuera de la serie B (A-20 → D2as_v5; A-26 → General Purpose + reserva). Ahorro neto ajustado a ≈ 763 USD/mes. |
 | 2026-12-15 | Diagnóstico y plan de acción publicados (ahorro neto ≈ 800 USD/mes). ADR-0002 y ADR-0003. |
 | 2026-12-15 | Primer snapshot: 5 suscripciones PAYG, 154 recursos (152 en Synapptica-Qmatic), costo solo desde 2026-08, run-rate ~55–65 USD/día. Sin lectura de reservas/savings plans. |

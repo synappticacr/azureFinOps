@@ -13,9 +13,9 @@
 | Indicador | Valor |
 |---|---|
 | Costo actual (run-rate) | **≈ 1,807 USD/mes** (≈ 21,700 USD/año) |
-| Ahorro identificado (neto, tras sumar backups faltantes) | **≈ 763 USD/mes (≈ 42 %)** → ≈ 9,160 USD/año |
-| — sin cambio de arquitectura ni compromisos (limpieza + ajuste de tamaños) | ≈ 595 USD/mes |
-| — con compromiso de 1 año (Savings Plan for Compute + reserva de PostgreSQL) | ≈ 168 USD/mes adicionales |
+| Ahorro identificado (neto, tras sumar backups faltantes) | **≈ 394 USD/mes (≈ 22 %)** → ≈ 4,730 USD/año, más ≈ 200–480 condicionados (licencias y carga real de Punto País) |
+| — sin cambio de arquitectura ni compromisos (limpieza + ajuste de tamaños) | ≈ 177 USD/mes |
+| — con compromiso de 1 año (Savings Plan for Compute + reserva de PostgreSQL) | ≈ 217 USD/mes adicionales |
 | Cobertura de reservas / savings plans | **0 %**: todo se cobra a tarifa OnDemand |
 | Recursos con etiquetas de asignación | 24 de 154 (16 %) |
 | Presupuestos y alertas de costo | Ninguno en la suscripción que concentra el gasto |
@@ -24,7 +24,9 @@
 
 1. **El desperdicio está en el tamaño de las máquinas, no en recursos olvidados.** 8 VMs representan
    ≈ 942 USD/mes de cómputo (52 %), con CPU promedio de 0.6 % a 9 % y, en varias, menos del 20 % de la memoria en uso.
-   Ajustar tamaños (VMs, App Service y discos) ahorra ≈ 557 USD/mes, sin compromisos y sin usar serie B en las bases de datos de clientes.
+   Pero Qmatic BCR va a crecer con Punto País (enero 2027: más de 3,000 citas/día; meta de más de 8,000 tiquetes
+   móviles/día en 110 sucursales) y `vm-synapptica-prod` aloja SQL Server con picos semanales. Por eso solo se
+   ajustan tamaños fuera de esa ruta crítica (≈ 139 USD/mes); BCR se dimensiona con carga real en febrero.
 2. **Hay riesgos que no son de costo y requieren atención inmediata:**
    - **RDP (3389) y SSH (22) abiertos a todo Internet** en 4 NSGs; Jenkins (8080) expuesto en la VM de producción.
    - **Los servidores de producción de Qmatic BCR no tienen backup**, incluida la base de datos PostgreSQL
@@ -114,11 +116,11 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 
 | ID | Hallazgo | Evidencia | Ahorro est. | Sev. |
 |---|---|---|---|---|
-| F-01 | **`vm-sql-server` (D4s_v4, 16 GB) sobredimensionada.** Aloja PostgreSQL: CPU promedio 0.6 % (p95 5 %), usa ≈ 1.5 GB de 16 GB. Advisor coincide. | `metricas/utilizacion-30d.json`, Advisor | 86 (→ D2as_v5, no burstable; B2as_v2 ahorraría 94) | 🟠 |
-| F-02 | **`vm-synapptica-prod` (D4as_v5 Windows, 260 USD/mes).** CPU promedio 9 % (p95 39 %), memoria p95 73 %. Además paga licencia Windows a tarifa D-series. | ídem, Advisor | 137 (→ B4as_v2) | 🟠 |
-| F-03 | **`vm-frontend` (D2s_v3 Windows).** CPU promedio 2.3 % con picos, ≈ 2.8 GB usados de 8. Serie Dv3 en retiro (2029-09-14). | ídem | 76 (→ B2as_v2) | 🟠 |
-| F-04 | **`vm-orch-central` (D4s_v4).** CPU promedio 3.3 % (p95 18 %), memoria p95 50 % de 16 GB. Necesita memoria, no CPU. | ídem, Advisor | 58 (→ E2as_v5, 16 GB) | 🟠 |
-| F-05 | **`vm-api-gw` (D2s_v3).** CPU p95 1 %, memoria p95 17 %. Advisor recomienda **apagarla** por inactividad. Serie Dv3 en retiro. | ídem, Advisor | 43 (→ B2als_v2) o 70 si se elimina | 🟠 |
+| F-01 | **`vm-sql-server` (D4s_v4, 16 GB) sobredimensionada.** Aloja PostgreSQL: CPU promedio 0.6 % (p95 5 %), usa ≈ 1.5 GB de 16 GB. Advisor coincide. | `metricas/utilizacion-30d.json`, Advisor | 0 por ahora: se mantiene por el crecimiento de Punto País (D2as_v5 ahorraría 86) | 🟡 |
+| F-02 | **`vm-synapptica-prod` (D4as_v5 Windows, 260 USD/mes).** CPU promedio 9 % (p95 de los máximos 39 %, máx. 96 %), memoria p95 73 %. **Aloja la base SQL Server, con picos los martes:** no se pasa a serie B. Paga licencia Windows a tarifa D-series. | ídem, Advisor | 0 en tamaño; 134 con AHB si hay licencias (P3) | 🟡 |
+| F-03 | **`vm-frontend` (D2s_v3 Windows).** CPU promedio 2.3 % con picos, ≈ 2.8 GB usados de 8. Serie Dv3 en retiro (2029-09-14). **Atenderá citas y tiquete móvil de Punto País:** el uso actual no representa la carga de 2027. | ídem | 0 por ahora; 67 con AHB (P3) | 🟡 |
+| F-04 | **`vm-orch-central` (D4s_v4).** CPU promedio 3.3 % (p95 18 %), memoria p95 50 % de 16 GB. Necesita memoria, no CPU. | ídem, Advisor | 0 por ahora: Punto País (E2as_v5 ahorraría 66) | 🟡 |
+| F-05 | **`vm-api-gw` (D2s_v3).** CPU p95 1 %, memoria p95 17 %. Advisor recomienda **apagarla** por inactividad, pero en la arquitectura Qmatic el tiquete móvil y las citas suelen pasar por el API Gateway: probablemente está ociosa porque esos canales aún no tienen volumen. **No eliminar** sin confirmar (P2). Serie Dv3 en retiro. | ídem, Advisor | 0 por ahora | 🟡 |
 | F-06 | **PostgreSQL `voz-bcr-pg` en General Purpose D2ds_v5.** CPU promedio 2.5 % (máx. 57 %), memoria 19 %. | métricas | 51 (reserva de 1 año, manteniendo General Purpose). Burstable B2s ahorraría 80, pero no admite HA | 🟡 |
 | F-07 | **QA Orchestra en D-series Windows.** Ya se apagan de noche, pero `vm-orchestra` es D4as_v4 (274 USD/mes si estuviera 24×7). | costos | 80 (→ B4as_v2 / B2as_v2) | 🟡 |
 | F-08 | **App Service `bcr-1-syn-asp` B1 Windows** con memoria promedio 81 % (máx. 98 %). B2 Linux cuesta menos y tiene el doble de memoria. | métricas, precios | 30 y mejora el rendimiento | 🟡 |
@@ -129,11 +131,11 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 | F-13 | **Container Apps con `minReplicas: 1`** (api, web, worker). El worker no tiene regla de escalado: paga inactividad 24×7. | inventario | 15 | ⚪ |
 | F-14 | **Backup de `vm-synapptica-prod` en GRS** (27 USD/mes solo de almacenamiento). | medidores | 13 (→ LRS, si no se requiere DR geográfico) | ⚪ |
 | F-15 | **SQL Database S0** con 0 % de CPU (`bcr-1-synAMPSaaSDB`). | métricas | ≈ 10 (→ Basic) | ⚪ |
-| F-16 | **Sin compromisos:** cómputo estable 24×7 a tarifa OnDemand. | modelo de precio | 168 (Savings Plan 1 año 117 + reserva de PostgreSQL 51, tras F-01…F-09) | 🟡 |
+| F-16 | **Sin compromisos:** cómputo estable 24×7 a tarifa OnDemand. | modelo de precio | 217 (Savings Plan 1 año 166 + reserva de PostgreSQL 51) | 🟡 |
 
 > Advisor reporta **≈ 25,000 USD/año** en reservas de VM. **No es sumable:** muestra 18 variantes por SKU
 > (3 períodos de análisis × 2 plazos × alcance) e incluye SKUs de `brazilsouth` que ya no existen. El ahorro
-> real por compromisos, sobre la base ya ajustada, es ≈ 168 USD/mes con 1 año (cómputo 117 + PostgreSQL 51) ([§F-16](#41-optimización-de-costos)).
+> real por compromisos, sobre la base ya ajustada, es ≈ 217 USD/mes con 1 año (cómputo 166 + PostgreSQL 51) ([§F-16](#41-optimización-de-costos)).
 
 ### 4.2 Seguridad
 
@@ -185,7 +187,7 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 | # | Pregunta | Impacta |
 |---|---|---|
 | P1 | ¿Qué pasó entre el 2 de octubre y el 22 de noviembre? ¿La carga corrió en otra suscripción o tenant? | Línea base, alcance |
-| P2 | ¿`vm-api-gw` se usa? Advisor la ve inactiva (p95 CPU 1 %). | F-05 |
+| P2 | ¿`vm-api-gw` es la ruta del tiquete móvil y las citas de Punto País? Advisor la ve inactiva (p95 CPU 1 %). | F-05 |
 | P3 | ¿Tienen licencias Windows Server / SQL Server con Software Assurance? ¿La base de `vm-synapptica-prod` es productiva? | F-02, F-32 |
 | P4 | SLA, RTO y RPO comprometidos con BCR (Qmatic y Voz en Acción). | F-06, F-30, F-31 |
 | P5 | ¿Qué contenido sirve Front Door (videos o imágenes para pantallas)? ¿Se puede activar caché y compresión? | F-11 |

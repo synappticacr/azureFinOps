@@ -88,12 +88,12 @@ footer p{max-width:90ch}
   <div class="wrap hero">
     <div>
       <div class="meta">Synapptica · Infraestructura Azure · Datos al 15 de diciembre de 2026 <span class="conf">Confidencial: uso interno</span></div>
-      <h1>Azure de Synapptica puede costar 42 % menos: de ≈ 1,807 a ≈ 1,045 USD al mes</h1>
-      <p class="lead">Casi todo el ahorro sale de ajustar servidores que usan una fracción de lo que se paga. Antes hay que cerrar dos riesgos críticos: <strong>accesos remotos abiertos a Internet</strong> y la <strong>producción de Qmatic BCR sin backup</strong>.</p>
+      <h1>Azure de Synapptica puede ahorrar ≈ 22 % sin frenar Punto País: de ≈ 1,807 a ≈ 1,413 USD al mes</h1>
+      <p class="lead">El ahorro sale de limpieza, compromisos de 1 año y ajustes fuera de la ruta crítica. Qmatic BCR no se reduce: con Punto País crecerá a más de 8,000 tiquetes móviles al día. Antes hay que cerrar dos riesgos críticos: <strong>accesos remotos abiertos a Internet</strong> y la <strong>producción de Qmatic BCR sin backup</strong>.</p>
       <div class="figs">
         <div class="fig"><b>1,807</b><span>USD/mes hoy (run-rate)</span></div>
-        <div class="fig acc"><b>≈ 763</b><span>USD/mes de ahorro neto</span></div>
-        <div class="fig acc"><b>≈ 9,160</b><span>USD/año</span></div>
+        <div class="fig acc"><b>≈ 394</b><span>USD/mes de ahorro neto confirmado</span></div>
+        <div class="fig acc"><b>+ 200–480</b><span>USD/mes condicionados (licencias, carga real)</span></div>
         <div class="fig"><b>0 %</b><span>cubierto por reservas o savings plans</span></div>
       </div>
     </div>
@@ -101,7 +101,7 @@ footer p{max-width:90ch}
       <h3>Costo mensual por fase del plan</h3>
       <div class="sub">USD/mes, precios de lista Pay-As-You-Go</div>
       <div id="steps"></div>
-      <div class="note">La fase 0 sube el costo ≈ 45 USD/mes porque agrega los backups que faltan. La línea punteada marca lo que se deja de pagar.</div>
+      <div class="note">La fase 0 sube el costo ≈ 45 USD/mes porque agrega los backups que faltan. La línea punteada marca lo que se deja de pagar. No incluye el crecimiento de Punto País.</div>
     </div>
   </div>
 </header>
@@ -137,16 +137,16 @@ footer p{max-width:90ch}
 
 <section class="band" id="tamanos">
   <div class="wrap">
-    <h2>Los servidores usan una fracción de lo que se paga: ajustarlos ahorra ≈ 557 USD/mes</h2>
-    <p>Uso de los últimos 30 días contra el tamaño contratado. Cada cambio es reversible en minutos. Se hace en ventana fuera del horario bancario, con backup previo y 14 días de monitoreo.</p>
+    <h2>Se ajusta lo que no va a crecer (≈ 139 USD/mes). Qmatic BCR y las bases de datos se mantienen</h2>
+    <p>Los 30 días medidos son de baja carga. Punto País (enero 2027) llevará Qmatic BCR a más de 3,000 citas y, en unos meses, a más de 8,000 tiquetes móviles al día en 110 sucursales. Por eso esas VMs no se reducen hasta medir 4 semanas de carga real, y antes del lanzamiento se hace una prueba de carga al 150 % de la meta.</p>
     <div class="scroll">
     <table class="stack">
       <thead><tr><th>Recurso</th><th>Hoy → propuesto</th><th>CPU promedio</th><th>Memoria en uso</th><th class="n">Ahorro USD/mes</th></tr></thead>
       <tbody id="rs"></tbody>
-      <tfoot><tr><td>Total ajuste de tamaños</td><td></td><td></td><td></td><td class="n">≈ 557</td></tr></tfoot>
+      <tfoot><tr><td>Total ajuste de tamaños</td><td></td><td></td><td></td><td class="n">≈ 139</td></tr></tfoot>
     </table>
     </div>
-    <p class="note">Precios de lista oficiales (Azure Retail Prices API, 15 dic 2026), 730 h/mes. El ahorro incluye pasar el disco de sistema de Premium a Standard SSD. La serie B usa créditos de CPU: acumula créditos mientras la VM está por debajo de su línea base (30–40 % de CPU) y los gasta en picos, con hasta ≈ 16 h de ráfaga al 100 % con el banco lleno. Ninguna VM propuesta superó su línea base en promedio diario en 30 días (peor día: 20 % en vm-synapptica-prod contra 40 % de línea base). Las bases de datos de clientes no van a serie B. Se instala una alerta de créditos restantes por debajo del 30 % y, si se activa, se vuelve al tamaño anterior. Las VMs de QA ya se encienden ≈ 8 h/día.</p>
+    <p class="note">Precios de lista oficiales (Azure Retail Prices API, 15–16 dic 2026), 730 h/mes. La serie B usa créditos de CPU: acumula créditos mientras la VM está por debajo de su línea base (30–40 % de CPU) y los gasta en picos, con hasta ≈ 16 h de ráfaga al 100 % con el banco lleno. Si la carga se sostiene por encima de esa línea durante horas, se agotan los créditos y la CPU queda limitada: por eso no se usa en bases de datos ni en la cadena de Qmatic BCR. Se instala una alerta de créditos restantes por debajo del 30 % y, si se activa, se vuelve al tamaño anterior. Las VMs de QA ya se encienden ≈ 8 h/día.</p>
   </div>
 </section>
 
@@ -183,7 +183,7 @@ footer p{max-width:90ch}
     <p><strong>Datos:</strong> snapshot de solo lectura del 15 de diciembre de 2026: 5 suscripciones, 154 recursos, 12 meses de costos, 206 recomendaciones de Advisor y métricas de 30 días.</p>
     <p><strong>Línea base:</strong> no hay registros de costo entre el 2 de octubre y el 22 de noviembre, coincidiendo con la migración de Qmatic BCR de Brasil a East US 2. Por eso se usa el período estable del 23 de noviembre al 14 de diciembre (22 días), llevado a mes. Agosto y septiembre (1,229 y 1,467 USD) corresponden a la operación anterior en Brasil.</p>
     <p><strong>Precios:</strong> lista Pay-As-You-Go en USD de la Azure Retail Prices API. Si hay descuentos de partner, el ahorro absoluto cambia pero el porcentaje se mantiene.</p>
-    <p><strong>Advisor:</strong> estima ≈ 25,000 USD/año en reservas, pero esa cifra no se puede sumar: repite el mismo escenario hasta 18 veces e incluye servidores de Brasil que ya no existen. El ahorro real por compromisos, sobre la base ajustada, es ≈ 168 USD/mes: Savings Plan de cómputo (117) más una reserva de 1 año para PostgreSQL (51).</p>
+    <p><strong>Advisor:</strong> estima ≈ 25,000 USD/año en reservas, pero esa cifra no se puede sumar: repite el mismo escenario hasta 18 veces e incluye servidores de Brasil que ya no existen. El ahorro real por compromisos, sobre la base ajustada, es ≈ 217 USD/mes: Savings Plan de cómputo (166) más una reserva de 1 año para PostgreSQL (51).</p>
     <p>Repositorio de trabajo: synappticacr/azureFinOps (diagnostico/diagnostico.md, plan-accion/plan.md).</p>
   </div>
 </footer>
@@ -193,7 +193,7 @@ footer p{max-width:90ch}
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:0});
 
-const steps=[["Hoy",1807,0,true],["Tras fases 0–1",1769,38],["Tras fase 2",1212,595],["Tras fase 3",1045,763]];
+const steps=[["Hoy",1807,0,true],["Tras fases 0–1",1769,38],["Tras fase 2",1630,177],["Tras fase 3",1413,394]];
 const max=1852;
 $('steps').innerHTML=steps.map(([l,v,s,now])=>`<div class="step"><div class="lbl">${l}${s?`<br><span style="font-weight:400;color:var(--soft)">−${fmt(s)}</span>`:''}</div><div class="track"><div class="bar${now?' now':''}" style="width:${v/max*100}%">${fmt(v)}</div>${s?`<div class="save" style="left:${v/max*100}%;width:${(1807-v)/max*100}%"></div>`:''}</div></div>`).join('');
 
@@ -202,21 +202,21 @@ $('wl').innerHTML=hb([["Qmatic BCR (prod)",913],["Synapptica interna",358],["Voz
 $('svc').innerHTML=hb([["Máquinas virtuales",942],["Front Door",257],["Red",169],["Discos y snapshots",155],["PostgreSQL",144],["App Service + SQL DB",69],["Backup",37],["Container Apps",33]],["Máquinas virtuales"]);
 
 const rs=[
-["vm-synapptica-prod","Windows D4as_v5 → B4as_v2",9,"p95 73 % de 16 GB",136.51],
-["vm-sql-server (PostgreSQL)","D4s_v4 → D2as_v5 (sin créditos)",0.6,"1.5 de 16 GB",85.70],
-["vm-frontend","Windows D2s_v3 → B2as_v2",2.3,"2.8 de 8 GB",83.95],
 ["QA vm-orchestra y vm-ticket-mobile","D4as_v4 y D2ads_v5 Windows → serie B",null,"QA, 8 h/día",79.50],
-["vm-orch-central","D4s_v4 → E2as_v5 (misma memoria)",3.3,"p95 50 % de 16 GB",65.99],
-["vm-api-gw","D2s_v3 → B2als_v2 (o eliminar)",1,"p95 17 % de 8 GB",45.03],
 ["App Service bcr-1-syn","B1 Windows → B2 Linux (doble memoria)",20,"81 %, máx. 98 %",29.93],
-["portal-synapptica","B2as_v2 → B2als_v2",0.6,"1.1 de 8 GB",29.85]];
-$('rs').innerHTML=rs.map(([r,c,cpu,mem,s])=>`<tr><td><strong>${r}</strong></td><td>${c}</td><td>${cpu==null?'—':`<span class="use"><i style="width:${Math.max(3,cpu*3)}px"></i>${cpu} %</span>`}</td><td>${mem}</td><td class="n">${s.toFixed(0)}</td></tr>`).join('');
+["portal-synapptica","B2as_v2 → B2als_v2",0.6,"1.1 de 8 GB",29.85],
+["vm-synapptica-prod","Se mantiene D4as_v5: SQL Server con picos los martes",9,"p95 73 % de 16 GB",0],
+["vm-frontend","Se mantiene D2s_v3: citas y tiquete móvil de Punto País",2.3,"2.8 de 8 GB",0],
+["vm-orch-central","Se mantiene D4s_v4: Orchestra de 110 sucursales",3.3,"p95 50 % de 16 GB",0],
+["vm-sql-server (PostgreSQL)","Se mantiene D4s_v4: base de datos de BCR",0.6,"1.5 de 16 GB",0],
+["vm-api-gw","Se mantiene D2s_v3: probable ruta del tiquete móvil",1,"p95 17 % de 8 GB",0]];
+$('rs').innerHTML=rs.map(([r,c,cpu,mem,s])=>`<tr><td><strong>${r}</strong></td><td>${c}</td><td>${cpu==null?'—':`<span class="use"><i style="width:${Math.max(3,cpu*3)}px"></i>${cpu} %</span>`}</td><td>${mem}</td><td class="n">${s?s.toFixed(0):'—'}</td></tr>`).join('');
 
 const ph=[
 ["Fase 0","Semanas 1–2","+45","neg","Riesgos críticos y gobierno",["Cerrar RDP, SSH, Jenkins y puertos abiertos a Internet","Azure Backup en la producción de Qmatic BCR y el portal","Presupuesto de 2,000 USD/mes con alertas de anomalías y de Service Health","Taxonomía de etiquetas y política de herencia","Regularizar SQL Server; plan de migración a .NET 10"]],
 ["Fase 1","0–30 días","−83","pos","Limpieza (996 USD/año)",["Eliminar los restos de Brasil: 3 IPs, 10 snapshots, storage, Key Vault y red (20)","Container Apps: worker escala a cero (15)","Front Door: logs de 7 días, luego caché y compresión (25–90)","Vault de backup GRS → LRS (13)","SQL DB S0 → Basic (10)"]],
-["Fase 2","30–90 días","−557","pos","Ajuste de tamaños (6,684 USD/año)",["8 cambios de SKU en ventana nocturna; bases de datos sin serie B","Discos de sistema Premium → Standard SSD","Sacar Jenkins de la VM de producción","App Service a Linux con .NET 10"]],
-["Fase 3","90–180 días","−168","pos","Compromisos y estructura (2,016 USD/año)",["Savings Plan for Compute 1 año ≈ 0.30 USD/h (117)","Reserva de 1 año de PostgreSQL voz-bcr (51)","Consolidar westus2 y northcentralus en eastus2","Suscripciones por ambiente; Dev/Test para QA","IaC (Bicep o Terraform) y Defender CSPM"]]];
+["Fase 2","30–90 días","−139","pos","Ajuste de tamaños (1,671 USD/año)",["QA, App Service y portal; BCR y bases de datos se mantienen","Prueba de carga de Punto País antes de enero","Alertas de capacidad y VM Insights en BCR","Sacar Jenkins de la VM de producción","App Service a Linux con .NET 10"]],
+["Fase 3","60–180 días","−217","pos","Compromisos y estructura (2,604 USD/año)",["Savings Plan for Compute 1 año ≈ 0.50 USD/h (166), desde febrero","Reserva de 1 año de PostgreSQL voz-bcr (51)","Consolidar westus2 y northcentralus en eastus2","Suscripciones por ambiente; Dev/Test para QA","IaC (Bicep o Terraform) y Defender CSPM"]]];
 $('ph').innerHTML=ph.map(([n,w,a,k,t,items])=>`<div class="ph"><div class="when">${n} · ${w}</div><div class="amt ${k}">${a} <span style="font-size:15px;font-weight:600">USD/mes</span></div><h3>${t}</h3><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
 
 const sv={c:["Crítica","s-c"],a:["Alta","s-a"],m:["Media","s-m"],b:["Baja","s-b"]};
@@ -236,8 +236,8 @@ $('fx').innerHTML=fx.map(([h,d,s])=>`<tr><td><strong>${h}</strong></td><td>${d}<
 
 const qs=[
 ["¿Qué pasó entre el 2 de octubre y el 22 de noviembre?","No hay costos registrados; ¿la carga corrió en otra suscripción o tenant?"],
-["¿vm-api-gw se usa?","Advisor la ve inactiva; eliminarla ahorra 75 USD/mes."],
-["¿Hay licencias Windows o SQL Server con Software Assurance?","Define Azure Hybrid Benefit y la regularización de SQL."],
+["¿vm-api-gw es la ruta del tiquete móvil y las citas?","Advisor la ve inactiva, pero con Punto País probablemente tendrá carga. No se elimina sin confirmar."],
+["¿Hay licencias Windows o SQL Server con Software Assurance?","Azure Hybrid Benefit ahorraría ≈ 201 USD/mes en las dos VMs Windows de producción y define la regularización de SQL."],
 ["¿Qué SLA, RTO y RPO hay comprometidos con BCR?","Define backup, alta disponibilidad y si PostgreSQL necesita HA con zona redundante."],
 ["¿Qué contenido sirve Front Door?","Si son videos o imágenes para pantallas, se puede cachear."],
 ["¿La MCPP Subscription tiene créditos de partner?","Podrían cubrir cargas internas o de QA."],
