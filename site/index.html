@@ -209,7 +209,7 @@ const rs=[
 ["vm-frontend","Se mantiene D2s_v3: citas y tiquete móvil de Punto País",2.3,"2.8 de 8 GB",0],
 ["vm-orch-central","Se mantiene D4s_v4: Orchestra de 110 sucursales",3.3,"p95 50 % de 16 GB",0],
 ["vm-sql-server (PostgreSQL)","Se mantiene D4s_v4: base de datos de BCR",0.6,"1.5 de 16 GB",0],
-["vm-api-gw","Se mantiene D2s_v3: probable ruta del tiquete móvil",1,"p95 17 % de 8 GB",0]];
+["vm-api-gw","Se mantiene: ruta del tiquete móvil y las citas; se agrega 2.ª instancia",1,"p95 17 % de 8 GB",0]];
 $('rs').innerHTML=rs.map(([r,c,cpu,mem,s])=>`<tr><td><strong>${r}</strong></td><td>${c}</td><td>${cpu==null?'—':`<span class="use"><i style="width:${Math.max(3,cpu*3)}px"></i>${cpu} %</span>`}</td><td>${mem}</td><td class="n">${s?s.toFixed(0):'—'}</td></tr>`).join('');
 
 const ph=[
@@ -236,7 +236,7 @@ $('fx').innerHTML=fx.map(([h,d,s])=>`<tr><td><strong>${h}</strong></td><td>${d}<
 
 const qs=[
 ["¿Qué pasó entre el 2 de octubre y el 22 de noviembre?","No hay costos registrados; ¿la carga corrió en otra suscripción o tenant?"],
-["¿vm-api-gw es la ruta del tiquete móvil y las citas?","Advisor la ve inactiva, pero con Punto País probablemente tendrá carga. No se elimina sin confirmar."],
+["¿Cuántos tiquetes y citas atiende BCR hoy por día y en la hora pico?","Con eso se calcula cuánto crece la carga de cada VM con Punto País."],
 ["¿Hay licencias Windows o SQL Server con Software Assurance?","Azure Hybrid Benefit ahorraría ≈ 201 USD/mes en las dos VMs Windows de producción y define la regularización de SQL."],
 ["¿Qué SLA, RTO y RPO hay comprometidos con BCR?","Define backup, alta disponibilidad y si PostgreSQL necesita HA con zona redundante."],
 ["¿Qué contenido sirve Front Door?","Si son videos o imágenes para pantallas, se puede cachear."],

@@ -120,7 +120,7 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 | F-02 | **`vm-synapptica-prod` (D4as_v5 Windows, 260 USD/mes).** CPU promedio 9 % (p95 de los máximos 39 %, máx. 96 %), memoria p95 73 %. **Aloja la base SQL Server, con picos los martes:** no se pasa a serie B. Paga licencia Windows a tarifa D-series. | ídem, Advisor | 0 en tamaño; 134 con AHB si hay licencias (P3) | 🟡 |
 | F-03 | **`vm-frontend` (D2s_v3 Windows).** CPU promedio 2.3 % con picos, ≈ 2.8 GB usados de 8. Serie Dv3 en retiro (2029-09-14). **Atenderá citas y tiquete móvil de Punto País:** el uso actual no representa la carga de 2027. | ídem | 0 por ahora; 67 con AHB (P3) | 🟡 |
 | F-04 | **`vm-orch-central` (D4s_v4).** CPU promedio 3.3 % (p95 18 %), memoria p95 50 % de 16 GB. Necesita memoria, no CPU. | ídem, Advisor | 0 por ahora: Punto País (E2as_v5 ahorraría 66) | 🟡 |
-| F-05 | **`vm-api-gw` (D2s_v3).** CPU p95 1 %, memoria p95 17 %. Advisor recomienda **apagarla** por inactividad, pero en la arquitectura Qmatic el tiquete móvil y las citas suelen pasar por el API Gateway: probablemente está ociosa porque esos canales aún no tienen volumen. **No eliminar** sin confirmar (P2). Serie Dv3 en retiro. | ídem, Advisor | 0 por ahora | 🟡 |
+| F-05 | **`vm-api-gw` (D2s_v3).** CPU p95 1 %, memoria p95 17 %. Advisor recomienda **apagarla** por inactividad, pero **el tiquete móvil y las citas pasan por ella** (confirmado por el CTO): está ociosa porque esos canales aún no tienen volumen. Con Punto País será el componente más cargado del canal móvil y hoy es una sola VM (punto único de falla). Serie Dv3 en retiro. | ídem, Advisor | 0 por ahora | 🟡 |
 | F-06 | **PostgreSQL `voz-bcr-pg` en General Purpose D2ds_v5.** CPU promedio 2.5 % (máx. 57 %), memoria 19 %. | métricas | 51 (reserva de 1 año, manteniendo General Purpose). Burstable B2s ahorraría 80, pero no admite HA | 🟡 |
 | F-07 | **QA Orchestra en D-series Windows.** Ya se apagan de noche, pero `vm-orchestra` es D4as_v4 (274 USD/mes si estuviera 24×7). | costos | 80 (→ B4as_v2 / B2as_v2) | 🟡 |
 | F-08 | **App Service `bcr-1-syn-asp` B1 Windows** con memoria promedio 81 % (máx. 98 %). B2 Linux cuesta menos y tiene el doble de memoria. | métricas, precios | 30 y mejora el rendimiento | 🟡 |
@@ -147,6 +147,7 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 | F-23 | **Apps de `bcr-1-syn` en .NET 8:** su soporte en App Service terminó el 2026-11-10. Ya no reciben parches de seguridad. | Advisor | 🟠 |
 | F-24 | Storage accounts con acceso de red público (`defaultAction: Allow`), aunque sin blobs públicos y con TLS 1.2. | `storage-accounts` | 🟡 |
 | F-25 | VMs sin Trusted Launch (11 recomendaciones). | Advisor | ⚪ |
+| F-26 | `nsg-perimetro` (`vm-api-gw`) acepta 9090 y 3002 desde la etiqueta `AzureFrontDoor.Backend`, que cubre los Front Door de cualquier cliente de Azure. Falta validar el encabezado `X-Azure-FDID` en el origen para aceptar solo `afd-qmatic-bcr`. SSH sí está restringido a IPs conocidas. | `inventario-recursos.json` (nsg-perimetro) | 🟡 |
 
 ### 4.3 Confiabilidad
 
@@ -187,7 +188,7 @@ Severidad: 🔴 Crítica · 🟠 Alta · 🟡 Media · ⚪ Baja. Ahorro en USD/m
 | # | Pregunta | Impacta |
 |---|---|---|
 | P1 | ¿Qué pasó entre el 2 de octubre y el 22 de noviembre? ¿La carga corrió en otra suscripción o tenant? | Línea base, alcance |
-| P2 | ¿`vm-api-gw` es la ruta del tiquete móvil y las citas de Punto País? Advisor la ve inactiva (p95 CPU 1 %). | F-05 |
+| P2 | ~~¿`vm-api-gw` es la ruta del tiquete móvil y las citas?~~ **Sí** (CTO, 2026-12-16). Nueva: volumen actual de tiquetes y citas por día y hora pico en BCR. | F-05, Punto País |
 | P3 | ¿Tienen licencias Windows Server / SQL Server con Software Assurance? ¿La base de `vm-synapptica-prod` es productiva? | F-02, F-32 |
 | P4 | SLA, RTO y RPO comprometidos con BCR (Qmatic y Voz en Acción). | F-06, F-30, F-31 |
 | P5 | ¿Qué contenido sirve Front Door (videos o imágenes para pantallas)? ¿Se puede activar caché y compresión? | F-11 |
