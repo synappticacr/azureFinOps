@@ -55,8 +55,8 @@ Dos formas de recolectar: (a) el CTO en Azure Cloud Shell (ADR-0001), o (b) desd
 duración guardado como network secret para `management.azure.com` (ADR-0003). Nunca pedir el token en el chat.
 `prices.azure.com` está permitido en ese entorno para consultar precios oficiales.
 
-## Estado actual (2026-12-16)
+## Estado actual (2026-12-22)
 Diagnóstico, plan y detalle de la fase 0 listos (`diagnostico/diagnostico.md`, `plan-accion/plan.md`,
-`plan-accion/fase-0.md`). Ahorro neto ≈ 394 USD/mes (+ palancas condicionadas). Bases de datos y
+`plan-accion/fase-0.md`). Ahorro neto ≈ 385 USD/mes (+ palancas condicionadas). Bases de datos y
 Qmatic BCR sin serie B ni reducción: Punto País (ene 2027) hará crecer BCR (ADR-0004). Próximo paso: respuestas del
 CTO a las preguntas P1–P7 y aprobación de la fase 0 (seguridad y backup).

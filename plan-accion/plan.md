@@ -2,18 +2,18 @@
 
 - **Base:** [`diagnostico/diagnostico.md`](../diagnostico/diagnostico.md) (snapshot 2026-12-15)
 - **Moneda:** USD, precio de lista Pay-As-You-Go vigente (Retail Prices API, 2026-12-15). 730 h/mes.
-- **Run-rate actual:** ≈ 1,807 USD/mes · **Objetivo:** ≈ 1,413 USD/mes (−22 %) sin degradar el servicio ni frenar el crecimiento de Punto País,
+- **Run-rate actual:** ≈ 1,807 USD/mes · **Objetivo:** ≈ 1,422 USD/mes (−21 %) sin degradar el servicio ni frenar el crecimiento de Punto País,
   corrigiendo de paso los riesgos críticos de seguridad y backup.
 
 ## Resumen
 
 | Fase | Plazo | Tipo de ahorro | Ahorro USD/mes | Ahorro USD/año |
 |---|---|---|---|---|
-| 0. Riesgos críticos y gobierno | Semana 1–2 | — (agrega ≈ 45 USD/mes de backup) | −45 | −540 |
+| 0. Riesgos críticos y gobierno | Semana 1–2 | — (agrega ≈ 54 USD/mes de backup) | −54 | −648 |
 | 1. Limpieza y quick wins | 0–30 días | Seguro (desperdicio) | 83 | 996 |
 | 2. Ajuste de tamaños (rightsizing) | 30–90 días | Seguro, requiere ventana | 139 | 1,671 |
 | 3. Compromisos y estructura | 60–180 días | Con compromiso de 1 año | 217 | 2,604 |
-| **Total neto** | | | **≈ 394** | **≈ 4,730** |
+| **Total neto** | | | **≈ 385** | **≈ 4,620** |
 
 **Palancas condicionadas (no incluidas en el total):**
 
@@ -24,7 +24,7 @@
 | Sacar SQL Server de `vm-synapptica-prod` a Azure SQL Database y pasar la VM a serie B | Cambio de arquitectura (A-05) | hasta ≈ 136, menos el costo de Azure SQL |
 | Front Door: caché y compresión por encima de lo estimado | Logs de acceso (A-14) | 25–65 adicionales |
 
-> **Por qué bajó de ≈ 763 a ≈ 394 USD/mes (2026-12-16):** dos hechos de negocio que no se ven en las métricas.
+> **Por qué bajó de ≈ 763 a ≈ 385 USD/mes (2026-12-16 y 2026-12-22):** el backup se recalculó con precios vigentes (≈ 54 en vez de 45) y hubo dos hechos de negocio que no se ven en las métricas.
 > (1) `vm-synapptica-prod` aloja la base de datos SQL Server con días pico (p. ej., los martes): no se pasa a
 > serie B. (2) **Punto País** (enero 2027) llevará Qmatic BCR a más de 3,000 citas/día y, en unos meses, a
 > más de 8,000 tiquetes móviles/día en 110 sucursales: no se reduce capacidad de BCR con datos de un período de
@@ -44,7 +44,7 @@ Detalle operativo (insumos, pasos, comandos, validación y rollback): [`fase-0.m
 | ID | Acción | Hallazgo | Costo / ahorro | Esfuerzo | Riesgo |
 |---|---|---|---|---|---|
 | A-01 | **Cerrar RDP 3389, SSH 22, Jenkins 8080 y los puertos de aplicación abiertos a `*`/Internet.** Restringir el origen a las IPs de la oficina o de una VPN. Evaluar Azure Bastion (SKU Developer sin costo, si está disponible en la región). Eliminar los NSGs huérfanos de Brasil. | F-20, F-21 | 0 | S | Bajo |
-| A-02 | **Habilitar Azure Backup** (política diaria, retención de 30 días, almacenamiento LRS) en `vm-sql-server`, `vm-orch-central`, `vm-frontend`, `vm-api-gw` y `portal-synapptica`. Para PostgreSQL, sumar además `pg_dump` programado a Storage. | F-30 | **+≈ 45/mes** (estimado: instancia protegida + almacenamiento) | S | Bajo |
+| A-02 | **Habilitar Azure Backup** (política diaria, 30 diarias + 8 semanales, LRS, vault inmutable) en `vm-sql-server`, `vm-orch-central`, `vm-frontend`, `vm-api-gw` y `portal-synapptica`. Para PostgreSQL: `pg_dump` diario y, antes de Punto País, archivado continuo de WAL (restauración a un punto en el tiempo, RPO ≈ 5 min). | F-30 | **+≈ 54/mes** (rango 40–91; detalle en `fase-0.md`) | S | Bajo |
 | A-03 | Crear **presupuesto** en `Synapptica-Qmatic` (2,000 USD/mes, alertas al 80/100/120 %), **alertas de anomalías** de Cost Management y **alertas de Service Health**. | F-43, F-34 | 0 | S | Bajo |
 | A-04 | Definir la **taxonomía de etiquetas** (`cliente`, `producto`, `ambiente`, `owner`, `centro-costo`), etiquetar los RGs y aplicar Azure Policy *Inherit a tag from the resource group*. | F-42 | 0 | S | Bajo |
 | A-05 | **Regularizar la licencia de SQL Server** en `vm-synapptica-prod` (pregunta P3). Opciones: SQL Express si cumple los límites (10 GB por base), Azure SQL Database o licencia Standard. | F-32 | Puede **subir** el costo si se requiere Standard | M | Cumplimiento |
@@ -177,9 +177,9 @@ Assurance (P3), AHB ahorra ≈ 201 USD/mes sin tocar el rendimiento. Es la palan
 | Hito | Run-rate estimado (USD/mes) |
 |---|---|
 | Hoy | ≈ 1,807 |
-| Tras fases 0–1 | ≈ 1,769 |
-| Tras fase 2 | ≈ 1,630 |
-| Tras fase 3 | **≈ 1,413** |
+| Tras fases 0–1 | ≈ 1,778 |
+| Tras fase 2 | ≈ 1,639 |
+| Tras fase 3 | **≈ 1,422** |
 
 Esta proyección **no incluye el crecimiento de Punto País** (más cómputo, más salida de Front Door y una posible
 segunda instancia, A-43). Es ahorro sobre la base actual, no el costo final.

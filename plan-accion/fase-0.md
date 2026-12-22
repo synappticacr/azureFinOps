@@ -2,7 +2,7 @@
 
 - **Objetivo:** cerrar las exposiciones de seguridad, garantizar que la producción se pueda recuperar y
   poner las bases de control de costos **antes** de tocar tamaños.
-- **Costo:** ≈ +45 USD/mes (backups). Todo lo demás es configuración sin costo.
+- **Costo:** ≈ +54 USD/mes esperado (rango 40–91) por los backups de A-02. Todo lo demás es configuración sin costo.
 - **Quién ejecuta:** el equipo de Synapptica desde Cloud Shell/portal, o Claude con un token nuevo y
   **aprobación explícita por acción** (regla 1 de `CLAUDE.md`).
 - Precios: Azure Retail Prices API, 2026-12-16.
@@ -79,44 +79,117 @@ pasar a HTTPS o poner detrás de Front Door.
 
 ## A-02 · Backup de producción 🔴
 
-**Situación:** solo `vm-synapptica-prod` tiene backup. Sin backup: `vm-sql-server` (PostgreSQL de Qmatic BCR en
-`disk-pg-data`), `vm-orch-central`, `vm-frontend`, `vm-api-gw` y `portal-synapptica`.
+**Situación:** de las cargas de producción, solo `vm-synapptica-prod` tiene backup (vault GRS en westus2).
+Qmatic BCR no tiene **ningún** respaldo: si se borra o corrompe `vm-sql-server`, se pierden las citas, los
+tiquetes y la configuración de Orchestra de BCR. `portal-synapptica` tampoco tiene.
+Evidencia: `resource-graph/backup-y-recuperacion.json`, Advisor.
 
-**Diseño**
-- Un Recovery Services vault **por región** (el vault debe estar en la misma región que la VM):
-  `rsv-prod-eus2` (eastus2) y `rsv-portal-ncus` (northcentralus).
-- Redundancia **LRS**, configurada **antes** de proteger la primera VM (después no se puede cambiar).
-- Política: diaria a las 02:00 hora de Costa Rica, retención de 30 diarias + 8 semanales, instant restore de 2 días.
-- PostgreSQL: el backup de VM es consistente a nivel de sistema de archivos, no de base de datos. Por eso
-  se agrega `pg_dump` diario (cron en `vm-sql-server`) a un contenedor de `stqmaticbcreus2` con regla de
-  ciclo de vida de 30 días. Con eso hay una copia lógica restaurable en minutos.
+### Qué se protege
 
-```bash
-az backup vault create -g rg-qmatic-bcr-eus2 -n rsv-prod-eus2 -l eastus2
-```
-```bash
-az backup vault backup-properties set -g rg-qmatic-bcr-eus2 -n rsv-prod-eus2 --backup-storage-redundancy LocallyRedundant
-```
-```bash
-for vm in vm-sql-server vm-orch-central vm-frontend vm-api-gw; do az backup protection enable-for-vm -g rg-qmatic-bcr-eus2 --vault-name rsv-prod-eus2 --vm $vm --policy-name <POLITICA>; done
-```
+| VM | Rol | Discos (aprovisionado) | Qué se pierde hoy si falla |
+|---|---|---|---|
+| `vm-sql-server` | PostgreSQL de BCR | SO 128 GB + `disk-pg-data` 64 GB, Premium | **Datos**: citas, tiquetes, configuración |
+| `vm-orch-central` | Orchestra central | SO 128 GB | Instalación y configuración de Orchestra |
+| `vm-api-gw` | API Gateway + tiquete móvil (Front Door → 9090, 3002) | SO 30 GB | Canal móvil y citas |
+| `vm-frontend` | Frontend Windows | SO 127 GB | Frontend de citas |
+| `portal-synapptica` | Portal (northcentralus) | SO 30 GB | Portal |
 
-**Costo estimado** (lista, eastus2): instancia protegida de 10 USD/mes por VM de 50–500 GB (5 USD por VM de
-hasta 50 GB) + almacenamiento LRS a 0.0224 USD/GB-mes.
+### Diseño: dos capas
 
-| VM | Disco | USD/mes |
+| Capa | Para qué | Cómo | RPO (pérdida máx.) | RTO (tiempo de vuelta) |
+|---|---|---|---|---|
+| **1. Backup de VM** (Azure Backup) | Perder o dañar un servidor completo | Snapshot diario + copia en el vault | 24 h | ≈ 30–60 min desde el snapshot (últimos 2 días); horas desde el vault |
+| **2. Backup de la base de datos** (PostgreSQL) | Error humano, borrado o corrupción de datos | **2a:** `pg_dump` diario. **2b:** archivado continuo de WAL con pgBackRest o WAL-G (restauración a un punto en el tiempo) | 2a: 24 h · 2b: **≈ 5 min** | 30–60 min (según tamaño) |
+
+La capa 1 sola no basta para BCR: el snapshot de VM es consistente a nivel de sistema de archivos, no de
+transacción, y con un respaldo diario se podría perder un día de citas. Con Punto País (más de 3,000 citas/día)
+la capa **2b** debe estar lista **antes del lanzamiento**.
+
+### Pasos
+
+**Día 1 — Vault y política (sin impacto en el servicio)**
+1. Verificar que el agente de VM esté activo en las 4 VMs y que la salida a Azure esté permitida (NAT Gateway
+   existente; si se restringe la salida, abrir las etiquetas `AzureBackup`, `Storage` y `AzureActiveDirectory`).
+   ```bash
+   for vm in vm-sql-server vm-orch-central vm-frontend vm-api-gw; do az vm get-instance-view -g rg-qmatic-bcr-eus2 -n $vm --query "{vm:name, agente:instanceView.vmAgent.statuses[0].displayStatus}" -o tsv; done
+   ```
+2. Crear el vault `rsv-prod-eus2` en eastus2 y fijar **LRS antes de proteger la primera VM** (después no se puede cambiar).
+   ```bash
+   az backup vault create -g rg-qmatic-bcr-eus2 -n rsv-prod-eus2 -l eastus2
+   ```
+   ```bash
+   az backup vault backup-properties set -g rg-qmatic-bcr-eus2 -n rsv-prod-eus2 --backup-storage-redundancy LocallyRedundant --soft-delete-feature-state Enable
+   ```
+3. Seguridad del vault: soft delete activo (14 días, sin costo) e **inmutabilidad** en modo desbloqueado, para que
+   nadie (ni un atacante con credenciales) pueda borrar los puntos de recuperación antes de tiempo.
+4. Política `pol-diaria-bcr` (Standard): diaria a las **02:00 hora de Costa Rica** (08:00 UTC), restauración
+   instantánea de 2 días, retención de **30 diarias + 8 semanales** (domingo). Opcional: 12 mensuales si BCR o
+   el regulador exigen retención anual (P4).
+5. Proteger las 4 VMs y lanzar el **primer backup a demanda** para no esperar a la noche.
+   ```bash
+   for vm in vm-sql-server vm-orch-central vm-frontend vm-api-gw; do az backup protection enable-for-vm -g rg-qmatic-bcr-eus2 --vault-name rsv-prod-eus2 --vm $vm --policy-name pol-diaria-bcr; done
+   ```
+6. Portal: vault `rsv-portal-ncus` en northcentralus con la misma política (el vault debe estar en la región de la VM).
+7. Alertas: alertas de Azure Monitor para trabajos de backup fallidos, enviadas al grupo de I-3.
+
+**Día 2 — Capa 2a: `pg_dump` diario**
+8. En `stqmaticbcreus2`: contenedor privado `pg-backups`, regla de ciclo de vida que borra a los 30 días, soft
+   delete de blobs, y firewall de la cuenta limitado a la subred de `vm-sql-server` (hoy la cuenta tiene red
+   pública abierta, F-24).
+9. Identidad administrada en `vm-sql-server` con rol *Storage Blob Data Contributor* solo sobre ese contenedor
+   (sin llaves ni SAS guardados en la VM).
+10. `cron` a las 01:30: `pg_dump -Fc` de cada base y subida con `azcopy --identity`. Verificar el tamaño y la
+    duración del primer dump.
+
+**Antes de Punto País — Capa 2b: restauración a un punto en el tiempo**
+11. pgBackRest o WAL-G con repositorio en blob: respaldo completo semanal, diferencial diario y archivado
+    continuo de WAL (retención de 14 días).
+12. Requiere cambiar `archive_mode = on` en PostgreSQL, y **ese cambio exige reiniciar PostgreSQL**: hacerlo en
+    la ventana de mantenimiento de I-6 (≈ 5 min de corte).
+
+**Día 10 — Prueba de restauración (cierra A-02)**
+13. Restaurar `vm-sql-server` desde un punto de recuperación como VM nueva, en una VNet aislada (sin peering ni
+    IP pública). Verificar que PostgreSQL levanta y que los conteos de citas y tiquetes coinciden.
+14. Restaurar el último `pg_dump` en esa VM y medir el tiempo. Documentar el RTO real en un runbook.
+15. Borrar los recursos de la prueba.
+
+### Costos (precio de lista, Retail Prices API, 22 dic 2026)
+
+**Precios unitarios**
+
+| Concepto | Precio |
+|---|---|
+| Instancia protegida de VM ≤ 50 GB de datos usados | 5 USD/mes |
+| Instancia protegida de VM de 50 a 500 GB | 10 USD/mes |
+| Almacenamiento del vault LRS | 0.0224 USD/GB-mes (GRS: 0.0448 · ZRS: 0.028) |
+| Snapshots de restauración instantánea (incrementales) | 0.05 USD/GB-mes |
+| Blob Hot LRS (WAL) / Cool LRS (dumps) | 0.0184 / 0.01 USD/GB-mes |
+
+Azure Backup cobra por los **datos usados**, no por el disco aprovisionado. Esos datos no se pueden leer desde
+la API de Azure, así que se usa un rango: 50 % de lo aprovisionado (esperado) y 100 % (peor caso).
+
+| Concepto | Esperado (≈ 255 GB usados) | Peor caso (507 GB) |
 |---|---|---|
-| vm-sql-server | 128 + 64 GB | 10 |
-| vm-orch-central | 128 GB | 10 |
-| vm-frontend | 128 GB | 10 |
-| vm-api-gw | 32 GB | 5 |
-| portal-synapptica | 32 GB | 5 |
-| Almacenamiento y snapshots (estimado) | | ≈ 5 |
-| **Total** | | **≈ 45** |
+| Instancias protegidas: 3 × 10 + 2 × 5 | 40 | 40 |
+| Vault LRS (30 diarias + 8 semanales ≈ 1.5–2 × los datos) | 9 | 23 |
+| Snapshots de restauración instantánea (2 días) | 3 | 25 |
+| Blob para `pg_dump` y WAL | 2 | 3 |
+| **Total mensual** | **≈ 54** | **≈ 91** |
+| **Total anual** | **≈ 650** | **≈ 1,090** |
 
-- **Validación:** primer backup completo de cada VM y una **restauración de prueba** de `vm-sql-server` en una
-  VNet aislada, verificando que PostgreSQL levanta y que el `pg_dump` restaura.
-- **Riesgo:** nulo para el servicio (el snapshot no detiene la VM).
+- Si alguna VM usa menos de 50 GB, su instancia baja a 5 USD (mínimo: 25 USD en instancias protegidas).
+- Prueba de restauración: ≈ 2 USD por prueba (VM y discos temporales durante unas horas).
+- **Opciones:** GRS en vez de LRS (+4 a +23 USD/mes, permite restaurar en otra región); retención de 12
+  mensuales (+2 a +10 USD/mes).
+- **El costo real se ve a las 48 h:** el vault muestra el tamaño de cada instancia protegida y el almacenamiento usado.
+
+**Validación:** primer backup completo de las 5 VMs, `pg_dump` del día en el contenedor, alerta de prueba
+recibida y restauración de `vm-sql-server` exitosa.
+**Riesgo para el servicio:** nulo en las capas 1 y 2a (el snapshot no detiene la VM; el respaldo corre a las
+02:00). La capa 2b requiere un reinicio de PostgreSQL de ≈ 5 min en ventana.
+**Permisos para ejecutar:** *Backup Contributor* y *Virtual Machine Contributor* sobre `rg-qmatic-bcr-eus2` y
+`portal-synapptica`, y *Storage Account Contributor* sobre `stqmaticbcreus2`. El token actual de esta sesión es
+de solo lectura: lo ejecuta el equipo desde Cloud Shell, o Claude con un token con esos roles y tu aprobación.
 
 ## A-03 · Presupuesto y alertas 🟠
 

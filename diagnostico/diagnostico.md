@@ -13,8 +13,8 @@
 | Indicador | Valor |
 |---|---|
 | Costo actual (run-rate) | **≈ 1,807 USD/mes** (≈ 21,700 USD/año) |
-| Ahorro identificado (neto, tras sumar backups faltantes) | **≈ 394 USD/mes (≈ 22 %)** → ≈ 4,730 USD/año, más ≈ 200–480 condicionados (licencias y carga real de Punto País) |
-| — sin cambio de arquitectura ni compromisos (limpieza + ajuste de tamaños) | ≈ 177 USD/mes |
+| Ahorro identificado (neto, tras sumar backups faltantes) | **≈ 385 USD/mes (≈ 21 %)** → ≈ 4,620 USD/año, más ≈ 200–480 condicionados (licencias y carga real de Punto País) |
+| — sin cambio de arquitectura ni compromisos (limpieza + ajuste de tamaños) | ≈ 168 USD/mes |
 | — con compromiso de 1 año (Savings Plan for Compute + reserva de PostgreSQL) | ≈ 217 USD/mes adicionales |
 | Cobertura de reservas / savings plans | **0 %**: todo se cobra a tarifa OnDemand |
 | Recursos con etiquetas de asignación | 24 de 154 (16 %) |

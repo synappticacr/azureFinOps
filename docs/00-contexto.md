@@ -59,6 +59,7 @@ _Se completa tras el snapshot._
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-22 | Backup de BCR detallado (A-02 en `fase-0.md`): dos capas (VM + PostgreSQL con WAL), costo recalculado con precios vigentes ≈ 54 USD/mes (rango 40–91). Ahorro neto ≈ 385 USD/mes. |
 | 2026-12-16 | P2 respondida (H9): `vm-api-gw` es crítica para Punto País. Nuevas A-45 (segunda instancia D2as_v5 y salida de Dv3) y A-46 (validar `X-Azure-FDID`). |
 | 2026-12-16 | Por H7 y H8: `vm-synapptica-prod` y toda la cadena de Qmatic BCR quedan sin serie B y sin reducción hasta medir Punto País (ADR-0004). Ahorro neto ≈ 394 USD/mes + palancas condicionadas. |
 | 2026-12-16 | Detalle de la fase 0 (`plan-accion/fase-0.md`). Bases de datos de clientes fuera de la serie B (A-20 → D2as_v5; A-26 → General Purpose + reserva). Ahorro neto ajustado a ≈ 763 USD/mes. |

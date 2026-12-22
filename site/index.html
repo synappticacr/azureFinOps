@@ -88,11 +88,11 @@ footer p{max-width:90ch}
   <div class="wrap hero">
     <div>
       <div class="meta">Synapptica · Infraestructura Azure · Datos al 15 de diciembre de 2026 <span class="conf">Confidencial: uso interno</span></div>
-      <h1>Azure de Synapptica puede ahorrar ≈ 22 % sin frenar Punto País: de ≈ 1,807 a ≈ 1,413 USD al mes</h1>
+      <h1>Azure de Synapptica puede ahorrar ≈ 21 % sin frenar Punto País: de ≈ 1,807 a ≈ 1,422 USD al mes</h1>
       <p class="lead">El ahorro sale de limpieza, compromisos de 1 año y ajustes fuera de la ruta crítica. Qmatic BCR no se reduce: con Punto País crecerá a más de 8,000 tiquetes móviles al día. Antes hay que cerrar dos riesgos críticos: <strong>accesos remotos abiertos a Internet</strong> y la <strong>producción de Qmatic BCR sin backup</strong>.</p>
       <div class="figs">
         <div class="fig"><b>1,807</b><span>USD/mes hoy (run-rate)</span></div>
-        <div class="fig acc"><b>≈ 394</b><span>USD/mes de ahorro neto confirmado</span></div>
+        <div class="fig acc"><b>≈ 385</b><span>USD/mes de ahorro neto confirmado</span></div>
         <div class="fig acc"><b>+ 200–480</b><span>USD/mes condicionados (licencias, carga real)</span></div>
         <div class="fig"><b>0 %</b><span>cubierto por reservas o savings plans</span></div>
       </div>
@@ -101,7 +101,7 @@ footer p{max-width:90ch}
       <h3>Costo mensual por fase del plan</h3>
       <div class="sub">USD/mes, precios de lista Pay-As-You-Go</div>
       <div id="steps"></div>
-      <div class="note">La fase 0 sube el costo ≈ 45 USD/mes porque agrega los backups que faltan. La línea punteada marca lo que se deja de pagar. No incluye el crecimiento de Punto País.</div>
+      <div class="note">La fase 0 sube el costo ≈ 54 USD/mes porque agrega los backups que faltan. La línea punteada marca lo que se deja de pagar. No incluye el crecimiento de Punto País.</div>
     </div>
   </div>
 </header>
@@ -193,7 +193,7 @@ footer p{max-width:90ch}
 const $=id=>document.getElementById(id);
 const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:0});
 
-const steps=[["Hoy",1807,0,true],["Tras fases 0–1",1769,38],["Tras fase 2",1630,177],["Tras fase 3",1413,394]];
+const steps=[["Hoy",1807,0,true],["Tras fases 0–1",1778,29],["Tras fase 2",1639,168],["Tras fase 3",1422,385]];
 const max=1852;
 $('steps').innerHTML=steps.map(([l,v,s,now])=>`<div class="step"><div class="lbl">${l}${s?`<br><span style="font-weight:400;color:var(--soft)">−${fmt(s)}</span>`:''}</div><div class="track"><div class="bar${now?' now':''}" style="width:${v/max*100}%">${fmt(v)}</div>${s?`<div class="save" style="left:${v/max*100}%;width:${(1807-v)/max*100}%"></div>`:''}</div></div>`).join('');
 
@@ -213,7 +213,7 @@ const rs=[
 $('rs').innerHTML=rs.map(([r,c,cpu,mem,s])=>`<tr><td><strong>${r}</strong></td><td>${c}</td><td>${cpu==null?'—':`<span class="use"><i style="width:${Math.max(3,cpu*3)}px"></i>${cpu} %</span>`}</td><td>${mem}</td><td class="n">${s?s.toFixed(0):'—'}</td></tr>`).join('');
 
 const ph=[
-["Fase 0","Semanas 1–2","+45","neg","Riesgos críticos y gobierno",["Cerrar RDP, SSH, Jenkins y puertos abiertos a Internet","Azure Backup en la producción de Qmatic BCR y el portal","Presupuesto de 2,000 USD/mes con alertas de anomalías y de Service Health","Taxonomía de etiquetas y política de herencia","Regularizar SQL Server; plan de migración a .NET 10"]],
+["Fase 0","Semanas 1–2","+54","neg","Riesgos críticos y gobierno",["Cerrar RDP, SSH, Jenkins y puertos abiertos a Internet","Azure Backup en la producción de Qmatic BCR y el portal","Presupuesto de 2,000 USD/mes con alertas de anomalías y de Service Health","Taxonomía de etiquetas y política de herencia","Regularizar SQL Server; plan de migración a .NET 10"]],
 ["Fase 1","0–30 días","−83","pos","Limpieza (996 USD/año)",["Eliminar los restos de Brasil: 3 IPs, 10 snapshots, storage, Key Vault y red (20)","Container Apps: worker escala a cero (15)","Front Door: logs de 7 días, luego caché y compresión (25–90)","Vault de backup GRS → LRS (13)","SQL DB S0 → Basic (10)"]],
 ["Fase 2","30–90 días","−139","pos","Ajuste de tamaños (1,671 USD/año)",["QA, App Service y portal; BCR y bases de datos se mantienen","Prueba de carga de Punto País antes de enero","Alertas de capacidad y VM Insights en BCR","Sacar Jenkins de la VM de producción","App Service a Linux con .NET 10"]],
 ["Fase 3","60–180 días","−217","pos","Compromisos y estructura (2,604 USD/año)",["Savings Plan for Compute 1 año ≈ 0.50 USD/h (166), desde febrero","Reserva de 1 año de PostgreSQL voz-bcr (51)","Consolidar westus2 y northcentralus en eastus2","Suscripciones por ambiente; Dev/Test para QA","IaC (Bicep o Terraform) y Defender CSPM"]]];
