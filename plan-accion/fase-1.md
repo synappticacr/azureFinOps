@@ -19,15 +19,20 @@ Inventario de solo lectura hecho antes de cada cambio (2026-12-29, 23:00 UTC).
 | Fecha (UTC) | Acción | Cambio | Resultado |
 |---|---|---|---|
 | 2026-12-29 23:10 | A-14 | Workspace temporal `law-finops-afd` (`rg-monitoreo`, eastus2, tope 1 GB/día, retención 30 días) y diagnóstico `finops-a14-accesslog` de `afd-qmatic-bcr` (solo `FrontDoorAccessLog`, tabla dedicada) | ✅ |
+| 2026-12-29 23:20 | A-10 | Borrados 15 snapshots: los 10 de `brazilsouth` y los 5 `*-base` de `eastus2` | ✅ |
+| 2026-12-29 23:20 | A-10 | Borrados `vnet-qmatic-bcr` y los NSGs `nsg-app`, `nsg-data`, `nsg-perimetro`, `nsg-servicios` (Brasil) | ✅ |
+| 2026-12-29 23:20 | A-10 | Borrada la IP sin asociar `vnet-synapptica-IPv4` (westus2) | ✅ |
+| 2026-12-29 23:20 | A-13 | `bcr-1-synAMPSaaSDB` de S0 a Basic (5 DTU, 2 GB). Estado Online | ✅ |
 
 **Costo de A-14:** ≈ 260 mil solicitudes/día → ≈ 0.5 GB/día a 2.76 USD/GB ≈ 10 USD por 7 días (máximo ≈ 19 por el tope).
 **Retiro:** 2027-01-06: analizar top de URLs por bytes, borrar el diagnóstico y el workspace.
 
+**Quedan en Brasil (a propósito):** `pip-api-gw`, `pip-frontend`, `pip-orch-afd` (orígenes de Front Door),
+`kv-qmatic-bcr` y `stqmaticbcrsetup`. Ahorro aplicado hoy ≈ 20 USD/mes (snapshots, IP y SQL); faltan ≈ 11 USD/mes
+de las 3 IPs de Brasil.
+
 ## Pendiente
 
-- A-10, borrados aprobados (en espera de permiso de ejecución): 10 snapshots de Brasil, 5 snapshots `*-base` de
-  eastus2, `vnet-qmatic-bcr` y sus 4 NSGs, IP `vnet-synapptica-IPv4`. Los `*-final` de eastus2 se conservan hasta
-  la prueba de restauración.
-- A-13: `bcr-1-synAMPSaaSDB` de S0 a Basic (2 GB) (en espera de permiso de ejecución).
+- Snapshots `*-final` de eastus2: borrar después de la prueba de restauración de `vm-sql-server`.
 - Quitar los orígenes de Brasil en Front Door y luego borrar las 3 IPs.
 - A-11 y A-12: decisiones arriba.
