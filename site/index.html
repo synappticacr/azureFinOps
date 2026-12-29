@@ -72,6 +72,7 @@ tfoot td{font-weight:800;border-bottom:0}
 .ph .amt.pos{color:var(--teal)}
 .ph ul{margin:12px 0 0;padding-left:1.1em;font-size:15px}
 .ph li{margin:5px 0}
+#fase0 .ph{background:var(--paper)}
 .qs{counter-reset:q;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 28px}
 .qs li{padding-left:2.6em;position:relative}
 .qs li::before{counter-increment:q;content:"P" counter(q);position:absolute;left:0;font-weight:800;color:var(--teal)}
@@ -107,7 +108,7 @@ footer p{max-width:90ch}
 </header>
 
 <nav aria-label="Secciones"><div class="scroll">
-  <a href="#riesgos">Riesgos</a><a href="#gasto">Dónde se gasta</a><a href="#tamanos">Ajuste de tamaños</a><a href="#plan">Plan por fases</a><a href="#hallazgos">Otros hallazgos</a><a href="#preguntas">Preguntas</a><a href="#metodo">Método</a>
+  <a href="#riesgos">Riesgos</a><a href="#gasto">Dónde se gasta</a><a href="#tamanos">Ajuste de tamaños</a><a href="#plan">Plan por fases</a><a href="#fase0">Fase 0</a><a href="#hallazgos">Otros hallazgos</a><a href="#preguntas">Preguntas</a><a href="#metodo">Método</a>
 </div></nav>
 
 <section class="band" id="riesgos">
@@ -155,6 +156,96 @@ footer p{max-width:90ch}
     <h2>Cuatro fases en seis meses, primero riesgos y al final compromisos</h2>
     <p>El orden importa: no se compran compromisos de 1 año antes de ajustar tamaños, porque se estaría reservando capacidad que sobra.</p>
     <div class="phases" id="ph"></div>
+  </div>
+</section>
+
+<section class="band" id="fase0">
+  <div class="wrap">
+    <h2>Fase 0 en detalle: diez días para cerrar los riesgos antes de Punto País</h2>
+    <p>Se cierran los accesos abiertos, se respalda la producción de BCR y se ponen alertas de costo. Solo el backup tiene costo, ≈ 54 USD/mes. Cada acción se ejecuta con aprobación explícita y tiene vuelta atrás.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Día</th><th>Acción</th><th>Impacto en el servicio</th><th class="n">USD/mes</th><th>Necesita</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>A-01a</strong> Cerrar RDP 3389, SSH 22 y Jenkins 8080 a Internet: solo se aceptan las IPs de administración</td><td>Ninguno (solo afecta a administradores)</td><td class="n">0</td><td>I-1</td></tr>
+        <tr><td>1–2</td><td><strong>A-02</strong> Vault de backup, política diaria y primer respaldo de las 4 VMs de BCR y el portal</td><td>Ninguno</td><td class="n">≈ 54</td><td>I-3</td></tr>
+        <tr><td>2</td><td><strong>A-02</strong> <code>pg_dump</code> diario de PostgreSQL a un contenedor privado</td><td>Ninguno</td><td class="n">incl.</td><td>—</td></tr>
+        <tr><td>2</td><td><strong>A-03</strong> Presupuesto de 2,000 USD/mes, alertas de anomalías, Service Health y Resource Health</td><td>Ninguno</td><td class="n">0</td><td>I-3</td></tr>
+        <tr><td>3–5</td><td><strong>A-01b</strong> Restringir los puertos de aplicación a quien los consume</td><td>Medio: puede haber integraciones sin documentar</td><td class="n">0</td><td>I-2</td></tr>
+        <tr><td>5–8</td><td><strong>A-04</strong> Etiquetas (cliente, producto, ambiente, owner, centro-costo) y políticas de herencia</td><td>Ninguno</td><td class="n">0</td><td>I-4</td></tr>
+        <tr><td>8–10</td><td><strong>A-05</strong> Decisión sobre la licencia SQL Server Developer · <strong>A-06</strong> plan a .NET 10</td><td>Ninguno (es decisión)</td><td class="n">0 a 292</td><td>I-5</td></tr>
+        <tr><td>Ventana</td><td><strong>A-02</strong> Archivado continuo de WAL de PostgreSQL (restauración a cualquier minuto)</td><td>Reinicio de PostgreSQL ≈ 5 min</td><td class="n">incl.</td><td>I-6</td></tr>
+        <tr><td>10</td><td><strong>Prueba de restauración</strong> de <code>vm-sql-server</code> en una red aislada</td><td>Ninguno</td><td class="n">≈ 2 una vez</td><td>—</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="phases">
+      <div class="ph"><div class="when">A-01 · Crítica</div><h3>Accesos expuestos</h3><ul>
+        <li>RDP abierto en <code>nsg-synapptica-prod</code>, <code>nsg-orchestra</code> y <code>vm-ticket-mobile-nsg</code>; SSH en el portal</li>
+        <li>Jenkins 8080 expuesto en la VM de producción</li>
+        <li>Los NSGs de producción de BCR en East US 2 ya están cerrados a Internet</li>
+        <li>Validación: desde una IP no autorizada el puerto no responde</li>
+        <li>Vuelta atrás: restaurar el origen de la regla, en segundos</li></ul></div>
+      <div class="ph"><div class="when">A-02 · Crítica</div><h3>Backup de BCR en dos capas</h3><ul>
+        <li><strong>VM:</strong> diario a las 02:00, 30 diarias + 8 semanales, vault LRS inmutable</li>
+        <li><strong>PostgreSQL:</strong> <code>pg_dump</code> diario y, antes de Punto País, WAL continuo</li>
+        <li>Pérdida máxima de datos: 24 h con la VM; ≈ 5 min con WAL</li>
+        <li>Recuperación de un servidor: ≈ 30–60 min</li>
+        <li>Se cierra con una restauración probada</li></ul></div>
+      <div class="ph"><div class="when">A-03 · Alta</div><h3>Control de costos</h3><ul>
+        <li>Presupuesto: avisos al 80 % y 100 % del gasto y al 120 % del pronóstico</li>
+        <li>Alerta diaria de anomalías de costo</li>
+        <li>Service Health en las 3 regiones y Resource Health de las VMs de producción</li>
+        <li>Costo 0</li></ul></div>
+      <div class="ph"><div class="when">A-04 · Media</div><h3>Etiquetas</h3><ul>
+        <li>Una sola taxonomía en lugar de las dos actuales</li>
+        <li>Herencia automática desde el grupo de recursos</li>
+        <li>Resultado: costo por cliente y ambiente en ~48 h</li></ul></div>
+      <div class="ph"><div class="when">A-05 · Alta</div><h3>Licencia SQL Server</h3><ul>
+        <li><code>vm-synapptica-prod</code> usa SQL Server 2022 Developer, que no se puede usar en producción</li>
+        <li>Express (0 si cada base pesa ≤ 10 GB), Azure SQL (desde ≈ 5 por base), Standard (292) o licencia propia</li></ul></div>
+      <div class="ph"><div class="when">A-06 · Alta</div><h3>Salida de .NET 8</h3><ul>
+        <li>Sin soporte en App Service desde el 10 nov 2026</li>
+        <li>Migrar a .NET 10 junto con el paso a App Service Linux (fase 2)</li></ul></div>
+    </div>
+
+    <h3 style="margin-top:32px">Costo del backup (USD/mes, precio de lista del 22 dic 2026)</h3>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Concepto</th><th>Precio unitario</th><th class="n">Esperado</th><th class="n">Peor caso</th></tr></thead>
+      <tbody>
+        <tr><td>Instancias protegidas: 3 VMs de 50–500 GB y 2 de hasta 50 GB</td><td>10 y 5 USD por VM</td><td class="n">40</td><td class="n">40</td></tr>
+        <tr><td>Almacenamiento del vault LRS</td><td>0.0224 USD/GB</td><td class="n">9</td><td class="n">23</td></tr>
+        <tr><td>Snapshots de restauración rápida (2 días)</td><td>0.05 USD/GB</td><td class="n">3</td><td class="n">25</td></tr>
+        <tr><td>Blob para <code>pg_dump</code> y WAL</td><td>0.01–0.0184 USD/GB</td><td class="n">2</td><td class="n">3</td></tr>
+      </tbody>
+      <tfoot><tr><td>Total</td><td>Anual: ≈ 650 esperado · ≈ 1,090 peor caso</td><td class="n">≈ 54</td><td class="n">≈ 91</td></tr></tfoot>
+    </table>
+    </div>
+    <p class="note">Azure cobra por los datos usados, no por el disco aprovisionado: el esperado supone discos a la mitad y el peor caso, llenos. El costo real se ve en el vault 48 h después del primer backup. Opcionales: copia en otra región (GRS) +4 a +23 USD/mes; 12 respaldos mensuales +2 a +10 USD/mes.</p>
+
+    <div class="phases">
+      <div class="ph"><div class="when">Para empezar se necesita</div><h3>Insumos del CTO</h3><ul>
+        <li><strong>I-1</strong> IPs fijas de administración (oficina, VPN)</li>
+        <li><strong>I-2</strong> Puertos de aplicación que deben ser públicos y para quién</li>
+        <li><strong>I-3</strong> Correo o grupo para las alertas</li>
+        <li><strong>I-4</strong> Dueño de cada carga</li>
+        <li><strong>I-5</strong> Si la base SQL de <code>vm-synapptica-prod</code> es productiva y cuánto pesa</li>
+        <li><strong>I-6</strong> Ventana para cambios en la producción de BCR</li></ul></div>
+      <div class="ph"><div class="when">La fase se cierra cuando</div><h3>Criterio de cierre</h3><ul>
+        <li>Ningún NSG con RDP, SSH o Jenkins abierto a Internet</li>
+        <li>Puertos públicos justificados y documentados</li>
+        <li>5 VMs con backup y una restauración probada</li>
+        <li><code>pg_dump</code> diario funcionando</li>
+        <li>Alertas de costo y salud llegando al grupo de I-3</li>
+        <li>Grupos de recursos etiquetados</li>
+        <li>Decisión sobre la licencia SQL documentada</li></ul></div>
+      <div class="ph"><div class="when">Ejecución</div><h3>Quién y con qué permisos</h3><ul>
+        <li>El equipo desde Cloud Shell, con los comandos de <code>plan-accion/fase-0.md</code></li>
+        <li>O Claude, con un token con permisos de escritura y aprobación de cada paso</li>
+        <li>Backup: Backup Contributor y Virtual Machine Contributor en los grupos de recursos</li></ul></div>
+    </div>
   </div>
 </section>
 

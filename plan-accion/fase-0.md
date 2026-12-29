@@ -5,7 +5,7 @@
 - **Costo:** ≈ +54 USD/mes esperado (rango 40–91) por los backups de A-02. Todo lo demás es configuración sin costo.
 - **Quién ejecuta:** el equipo de Synapptica desde Cloud Shell/portal, o Claude con un token nuevo y
   **aprobación explícita por acción** (regla 1 de `CLAUDE.md`).
-- Precios: Azure Retail Prices API, 2026-12-16.
+- Precios: Azure Retail Prices API, 2026-12-16 (backup: 2026-12-22).
 
 ## Insumos que necesito del CTO antes de empezar
 
