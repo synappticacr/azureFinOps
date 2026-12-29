@@ -289,9 +289,21 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-29 21:54 | A-02 | Política `pol-diaria-bcr` en ambos vaults: 02:00 hora de Costa Rica, restauración instantánea 2 días, 30 diarias + 8 semanales | ✅ |
 | 2026-12-29 21:55–22:05 | A-02 | Protección y primer backup a demanda de `vm-sql-server`, `vm-orch-central`, `vm-frontend`, `vm-api-gw` y `portal-synapptica` | ✅ protegidas; primer backup completo en curso |
 
+| 2026-12-29 22:31 | A-02 2a | Contenedor privado `pg-backups` en `stqmaticbcreus2` y regla de ciclo de vida `borrar-pg-backups-30d` (solo ese contenedor) | ✅ |
+| 2026-12-29 22:43 | A-02 2a | Inspección de solo lectura de `vm-sql-server`: Ubuntu 22.04, PostgreSQL 15.18, datos en `/data/postgresql`, 10 bases que suman ≈ 1.3 GB (`qmatic_local` 879 MB, `statdb` 263 MB), `archive_mode = off`, `wal_level = replica`, sin respaldos programados | ✅ |
+| 2026-12-29 22:44 | A-02 2a | Identidad administrada en `vm-sql-server` con rol *Storage Blob Data Contributor* solo sobre `pg-backups` | ✅ |
+| 2026-12-29 22:44 | A-02 2a | azcopy 10.34.4, script `/usr/local/bin/pg-backup.sh` y `/etc/cron.d/pg-backup` a las 07:30 UTC (01:30 Costa Rica). Log en `/var/log/pg-backup.log` | ✅ |
+| 2026-12-29 22:45 | A-02 2a | **Prueba completa:** 10 bases + roles, 151 MB comprimidos, 28 s, subidos a `pg-backups/dumps/20261229T224433Z/` | ✅ |
+| 2026-12-29 22:48 | A-02 1 | Primer backup completo de `vm-sql-server` en el vault (snapshot, transferencia y validación) | ✅ |
+
+**Costo real esperado del backup:** `vm-sql-server` usa ≈ 5 GB (3.6 GB de sistema + 1.4 GB de datos), así que su
+instancia protegida es de 5 USD y no de 10. Si las demás VMs también usan menos de 50 GB, el backup quedará
+cerca del mínimo (≈ 30 USD/mes en vez de ≈ 54). Se confirma en el vault a las 48 h.
+
 **Pendiente de la fase 0:**
-- A-02 capa 2a (`pg_dump` diario) y 2b (archivado de WAL con reinicio de PostgreSQL a las 20:00 hora de
-  Costa Rica): requieren un token nuevo en ese momento.
+- A-02 capa 2b: archivado de WAL con reinicio de PostgreSQL a las 20:00 hora de Costa Rica (requiere token nuevo).
+- A-02 2a, mejoras: alerta si el `pg_dump` falla (hoy solo queda en el log local); soft delete de blobs y
+  firewall de `stqmaticbcreus2`, que afectan a toda la cuenta y se revisan con el equipo antes de cambiarlos.
 - A-02 prueba de restauración de `vm-sql-server` (día 10).
 - A-01: elegir JIT o Bastion Developer (IPs variables), y luego cerrar RDP, SSH y Jenkins.
 - A-04 (necesita I-4, dueños de cada carga), A-05 (I-5) y A-06.
