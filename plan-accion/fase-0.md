@@ -18,6 +18,13 @@
 | I-5 | ¿La base SQL de `vm-synapptica-prod` tiene datos productivos? ¿Cuánto pesa? | A-05 |
 | I-6 | Ventana permitida para cambios en producción de BCR | A-02, fase 2 |
 
+**Respuestas del CTO (2026-12-29):**
+- **I-1:** no hay IPs fijas; se administra desde las casas del equipo, con IP variable. Restringir por IP no
+  sirve: A-01a cambia de diseño (ver abajo).
+- **I-3:** alertas a `soporte@synapptica.net` y al correo del CTO.
+- **I-6:** ventana para reiniciar PostgreSQL de BCR: **20:00 hora de Costa Rica** (02:00 UTC).
+- El CTO aprobó iniciar la fase 0.
+
 ## Calendario
 
 | Día | Acción |
@@ -58,7 +65,23 @@ Los NSGs de producción de Qmatic BCR en `eastus2` **no** tienen reglas abiertas
    az network nsg show -g rg-qmatic-bcr-prod -n nsg-data --query "{subnets:subnets[].id, nics:networkInterfaces[].id}"
    ```
 
-**Alternativas de acceso administrativo, sin abrir puertos:**
+**Rediseño por IP variable (2026-12-29).** Sin IPs fijas, la regla no se puede limitar a un origen. Opciones
+(precios de lista, Retail Prices API, 29 dic 2026):
+
+| Opción | Costo USD/mes | Cubre Jenkins 8080 | Comentario |
+|---|---|---|---|
+| **JIT** (Defender for Servers Plan 2) | 14.60 por VM encendida (0.02 USD/h). A nivel de suscripción ≈ 97 (6 VMs 24×7 + QA 8 h/día) | Sí | El puerto queda cerrado; el admin pide acceso en el portal y se abre solo para **su IP del momento** por 1–3 h, con auditoría. Incluye EDR y análisis de vulnerabilidades (cubre F-22) |
+| **Azure Bastion Developer** | 0 | No (solo RDP/SSH desde el portal) | Una sesión a la vez y disponible solo en algunas regiones: verificar eastus2, westus2 y northcentralus antes de elegirla |
+| Azure Bastion Basic | ≈ 139 por VNet (0.19 USD/h) | No | Hay 3–4 VNets en 3 regiones: ≈ 420–560/mes. Desproporcionado |
+| VPN punto a sitio (VPN Gateway Basic) | ≈ 26 por gateway + 0.01 USD/h por conexión | Sí | Certificados por usuario; un gateway por región o peering global. Más operación |
+| Cerrar y usar Run Command / Serial Console | 0 | No | Solo para emergencias; no sirve para trabajo diario |
+
+**Recomendación:** cerrar RDP, SSH y Jenkins a Internet el día 1 y habilitar **JIT** en las VMs que se
+administran a diario (`vm-synapptica-prod`, `portal-synapptica` y QA). Las VMs de BCR ya limitan SSH a IPs
+conocidas y a la red interna. Si el costo de JIT no se justifica, Bastion Developer cubre RDP/SSH sin costo
+(si está disponible en la región), y Jenkins se accede por un túnel SSH hasta que salga de la VM (fase 2).
+
+**Alternativas de acceso administrativo, sin abrir puertos (análisis original):**
 
 | Opción | Costo | Comentario |
 |---|---|---|
@@ -248,6 +271,30 @@ VM atiende producción (Synappsis, Kontena, Aplicantes), hay un incumplimiento d
 En la fase 0 queda el plan y la estimación. La ejecución se hace con A-28 (fase 2).
 
 ---
+
+## Registro de ejecución
+
+Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005). Hora en UTC.
+
+| Fecha y hora | Acción | Recurso creado | Resultado |
+|---|---|---|---|
+| 2026-12-29 21:50 | A-03 | Grupo de recursos `rg-monitoreo` (eastus2) | ✅ |
+| 2026-12-29 21:50 | A-03 | Grupo de acciones `ag-finops`: `soporte@` y correo del CTO | ✅ (Azure envía un correo de confirmación a cada destinatario) |
+| 2026-12-29 21:50 | A-03 | Alerta `alerta-service-health`: incidentes, mantenimientos, seguridad y acción requerida en East US 2, West US 2, North Central US y Global | ✅ |
+| 2026-12-29 21:50 | A-03 | Alerta `alerta-resource-health-vms-prod`: VMs no disponibles o degradadas en `rg-qmatic-bcr-eus2`, `rg-synapptica-prod` y `portal-synapptica` | ✅ |
+| 2026-12-29 21:50 | A-03 | Presupuesto `presupuesto-synapptica-qmatic`: 2,000 USD/mes, avisos al 80 % y 100 % real y 120 % pronosticado | ✅ |
+| 2026-12-29 21:50 | A-03 | Alerta de anomalías de costo diaria `anomalias-diarias` | ✅ |
+| 2026-12-29 21:52 | A-02 | Vault `rsv-prod-eus2` (eastus2): LRS, inmutabilidad desbloqueada, soft delete 14 días | ✅ |
+| 2026-12-29 21:53 | A-02 | Vault `rsv-portal-ncus` (northcentralus): misma configuración | ✅ |
+| 2026-12-29 21:54 | A-02 | Política `pol-diaria-bcr` en ambos vaults: 02:00 hora de Costa Rica, restauración instantánea 2 días, 30 diarias + 8 semanales | ✅ |
+| 2026-12-29 21:55–22:05 | A-02 | Protección y primer backup a demanda de `vm-sql-server`, `vm-orch-central`, `vm-frontend`, `vm-api-gw` y `portal-synapptica` | ✅ protegidas; primer backup completo en curso |
+
+**Pendiente de la fase 0:**
+- A-02 capa 2a (`pg_dump` diario) y 2b (archivado de WAL con reinicio de PostgreSQL a las 20:00 hora de
+  Costa Rica): requieren un token nuevo en ese momento.
+- A-02 prueba de restauración de `vm-sql-server` (día 10).
+- A-01: elegir JIT o Bastion Developer (IPs variables), y luego cerrar RDP, SSH y Jenkins.
+- A-04 (necesita I-4, dueños de cada carga), A-05 (I-5) y A-06.
 
 ## Criterio de cierre de la fase 0
 - [ ] Ningún NSG con RDP, SSH o Jenkins abierto a `*` o `Internet`.

@@ -20,6 +20,7 @@
 | H7 | `vm-synapptica-prod` aloja la base de datos SQL Server, con días pico (p. ej., los martes). | CTO, 2026-12-16 |
 | H8 | **Punto País** sale en enero 2027: más de 3,000 citas/día en Qmatic BCR; meta en unos meses de más de 8,000 tiquetes móviles/día con 110 sucursales. `vm-frontend` es parte de ese flujo. | CTO, 2026-12-16 |
 | H9 | El tiquete móvil y las citas de BCR pasan por `vm-api-gw` (Front Door → puertos 9090 y 3002). | CTO, 2026-12-16; `nsg-perimetro` |
+| H10 | Beneficios de partner sin usar: crédito de Azure de 30,000 USD (FAM Build & Publish Premium, vence 4 nov) y 18 licencias de Visual Studio Enterprise. | Partner Center, 2026-12-29 |
 | H3 | Organización de GitHub: `synappticacr`. Repos conocidos: `voz-en-accion`, `bcr-citas-web`, `counterCajaAnde`, `orchestra-counter` (fork). | GitHub |
 
 ## Supuestos por validar
@@ -59,6 +60,8 @@ _Se completa tras el snapshot._
 | Fecha | Evento |
 |---|---|
 | 2026-12-04 | Creación del repositorio, metodología, recolector y solicitud de accesos. |
+| 2026-12-29 | Ejecutado: A-03 (alertas, presupuesto, anomalías) y A-02 capa 1 (vaults LRS inmutables y backup de 5 VMs). Beneficios de partner: crédito de 30,000 USD sin canjear y 18 licencias VS Enterprise sin asignar (docs/05). ADR-0005. |
+| 2026-12-29 | CTO aprueba iniciar la fase 0. I-1: IPs de administración variables (casas) → A-01 se rediseña (JIT o Bastion). I-3: `soporte@` y correo del CTO. I-6: ventana 20:00 CR. |
 | 2026-12-22 | Backup de BCR detallado (A-02 en `fase-0.md`): dos capas (VM + PostgreSQL con WAL), costo recalculado con precios vigentes ≈ 54 USD/mes (rango 40–91). Ahorro neto ≈ 385 USD/mes. |
 | 2026-12-16 | P2 respondida (H9): `vm-api-gw` es crítica para Punto País. Nuevas A-45 (segunda instancia D2as_v5 y salida de Dv3) y A-46 (validar `X-Azure-FDID`). |
 | 2026-12-16 | Por H7 y H8: `vm-synapptica-prod` y toda la cadena de Qmatic BCR quedan sin serie B y sin reducción hasta medir Punto País (ADR-0004). Ahorro neto ≈ 394 USD/mes + palancas condicionadas. |

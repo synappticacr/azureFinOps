@@ -23,6 +23,8 @@
 | Ajustar tamaños de Qmatic BCR (A-20…A-23) | Que la carga real de Punto País (medida en feb 2027) deje holgura | 0–281 |
 | Sacar SQL Server de `vm-synapptica-prod` a Azure SQL Database y pasar la VM a serie B | Cambio de arquitectura (A-05) | hasta ≈ 136, menos el costo de Azure SQL |
 | Front Door: caché y compresión por encima de lo estimado | Logs de acceso (A-14) | 25–65 adicionales |
+| **Crédito de Azure de partner (30,000 USD, vence 4 nov)** | Canjearlo y mover cargas elegibles a esa suscripción; confirmar uso permitido ([docs/05-beneficios-partner.md](../docs/05-beneficios-partner.md)) | Hasta ≈ 600 (solo internas y QA) o ≈ 1,420 (todo) mientras dure; no es ahorro estructural |
+| Visual Studio Enterprise: 18 licencias sin asignar | Suscripción Pay-As-You-Go Dev/Test para QA (sin licencia Windows) | Parte de licencia Windows de QA |
 
 > **Por qué bajó de ≈ 763 a ≈ 385 USD/mes (2026-12-16 y 2026-12-22):** el backup se recalculó con precios vigentes (≈ 54 en vez de 45) y hubo dos hechos de negocio que no se ven en las métricas.
 > (1) `vm-synapptica-prod` aloja la base de datos SQL Server con días pico (p. ej., los martes): no se pasa a

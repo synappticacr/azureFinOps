@@ -16,6 +16,8 @@ Todo el contexto del análisis vive aquí: objetivos, supuestos, datos recolecta
 | 3. Diagnóstico | ✅ 2026-12-15 | [`diagnostico/diagnostico.md`](diagnostico/diagnostico.md) |
 | 4. Plan de acción | ✅ 2026-12-15 (pendiente de aprobación) | [`plan-accion/plan.md`](plan-accion/plan.md) |
 | 4.2 ADR-0004: Qmatic BCR por demanda proyectada (Punto País) | ✅ 2026-12-16 | [`decisiones/ADR-0004-dimensionar-bcr-por-demanda-proyectada.md`](decisiones/ADR-0004-dimensionar-bcr-por-demanda-proyectada.md) |
+| 5. Ejecución fase 0 | 🟡 En curso desde 2026-12-29: A-03 y backup de VMs (A-02) hechos | [`plan-accion/fase-0.md`](plan-accion/fase-0.md#registro-de-ejecución) |
+| — Beneficios de partner (crédito 30,000 USD, VS Enterprise) | 🟡 Por confirmar términos | [`docs/05-beneficios-partner.md`](docs/05-beneficios-partner.md) |
 | 4.1 Detalle fase 0 | ✅ 2026-12-16 (pendiente de aprobación por acción) | [`plan-accion/fase-0.md`](plan-accion/fase-0.md) |
 | — Página web del diagnóstico | ✅ 2026-12-15 | `site/index.html` (artifact privado en claude.ai: https://claude.ai/artifact/UHzj7RWzk5xhk9rGgMLQyJ) |
 | 5. Ejecución y seguimiento (FinOps continuo) | ⏳ Pendiente | `plan-accion/seguimiento.md` |
