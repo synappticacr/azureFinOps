@@ -21,3 +21,6 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# Configuración local de Claude Code (permisos personales)
+.claude/settings.local.json
