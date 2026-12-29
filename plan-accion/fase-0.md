@@ -296,13 +296,19 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-29 22:45 | A-02 2a | **Prueba completa:** 10 bases + roles, 151 MB comprimidos, 28 s, subidos a `pg-backups/dumps/20261229T224433Z/` | ✅ |
 | 2026-12-29 22:48 | A-02 1 | Primer backup completo de `vm-sql-server` en el vault (snapshot, transferencia y validación) | ✅ |
 
+| 2026-12-29 23:10 | A-02 2a | Rol *Monitoring Metrics Publisher* (solo sobre `vm-sql-server`) y alerta `alerta-pg-dump-fallo` (severidad 1, a `ag-finops`) si la métrica `pgbackup/fallo` > 0 | ✅ |
+| 2026-12-29 23:12 | A-02 2a | `pg-backup.sh` v2: publica `pgbackup/fallo` (0/1) y `pgbackup/tamano_mb`. Prueba: `fallo = 0`, 145 MB, visible en Azure Monitor | ✅ |
+
+**Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
+se apaga, avisa `alerta-resource-health-vms-prod`.
+
 **Costo real esperado del backup:** `vm-sql-server` usa ≈ 5 GB (3.6 GB de sistema + 1.4 GB de datos), así que su
 instancia protegida es de 5 USD y no de 10. Si las demás VMs también usan menos de 50 GB, el backup quedará
 cerca del mínimo (≈ 30 USD/mes en vez de ≈ 54). Se confirma en el vault a las 48 h.
 
 **Pendiente de la fase 0:**
 - A-02 capa 2b: archivado de WAL con reinicio de PostgreSQL a las 20:00 hora de Costa Rica (requiere token nuevo).
-- A-02 2a, mejoras: alerta si el `pg_dump` falla (hoy solo queda en el log local); soft delete de blobs y
+- A-02 2a, mejoras: soft delete de blobs y
   firewall de `stqmaticbcreus2`, que afectan a toda la cuenta y se revisan con el equipo antes de cambiarlos.
 - A-02 prueba de restauración de `vm-sql-server` (día 10).
 - A-01: elegir JIT o Bastion Developer (IPs variables), y luego cerrar RDP, SSH y Jenkins.
