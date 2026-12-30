@@ -306,6 +306,8 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 
 | 2026-12-30 02:00 | A-02 2b | Activación de WAL **no ejecutada**: el token de Azure había vencido y no se cargó uno nuevo. PostgreSQL sin reiniciar, `archive_mode = off` | ⏸️ reprogramar |
 
+| 2026-12-30 14:20 | A-03 | Grupo `ag-vm-synapptica-prod` (rquesada, gespinoza y correo del CTO) y 4 alertas solo de `vm-synapptica-prod`: Resource Health, disponibilidad < 1 (5 min), CPU > 90 % (15 min), memoria libre < 1 GB (15 min). Umbral de memoria fijado con 30 días de historial (con 1.5 GB habría 77 muestras en alarma; con 1 GB, 3). El espacio en disco no queda cubierto (requiere Azure Monitor Agent) | ✅ |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
