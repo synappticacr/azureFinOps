@@ -313,6 +313,8 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-30 16:00 | A-03 | Disco de `vm-synapptica-prod` (vía clásica): `law-vm-synapptica`, Azure Monitor Agent 1.47, `dcr-vm-synapptica-discos` (espacio libre por unidad cada 5 min) y alertas `…-disco-15` y `…-disco-5` hacia `ag-vm-synapptica-prod`. ≈ 2 USD/mes | ✅ |
 | 2026-12-30 16:03 | Hallazgo | **`D:` (disco de datos, 128 GB Premium P10) con 6.3 % libre (≈ 8 GB)**; `C:` con 31.8 %. Ampliar a P15 (256 GB): 34.56 vs 17.92 USD/mes (+16.64/mes, +199.68/año, lista West US 2). Se puede ampliar sin detener la VM; no se puede reducir después | ⚠️ decidir |
 
+| 2026-12-30 | Decisión CTO | La revisión del espacio de `D:` en `vm-synapptica-prod` se hace con el equipo en **enero 2027**. Mientras tanto la vigilan las alertas de disco; el historial queda en `law-vm-synapptica` | ⏳ enero |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
