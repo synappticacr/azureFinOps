@@ -315,6 +315,11 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 
 | 2026-12-30 | Decisión CTO | La revisión del espacio de `D:` en `vm-synapptica-prod` se hace con el equipo en **enero 2027**. Mientras tanto la vigilan las alertas de disco; el historial queda en `law-vm-synapptica` | ⏳ enero |
 
+| 2026-12-30 16:4x | A-42 | Grupo `ag-bcr-capacidad` (soporte, jporras y correo del CTO) y 7 alertas: VMs de BCR (disponibilidad, CPU > 70 %, memoria > 85 % de uso en 16 GB y 8 GB) y Front Door (5xx > 10 %, latencia de origen > 3 s, salud de origen < 50 %). ≈ 1.50 USD/mes | ✅ |
+| 2026-12-30 16:4x | A-03 | Presupuesto `presupuesto-synapptica-qmatic`: destinatarios solo jporras y correo del CTO (se quitan soporte y el grupo `ag-finops`). Umbrales y monto sin cambios. La alerta de anomalías no se modificó | ✅ |
+| 2026-12-30 16:4x | Hallazgo | Sondeo de salud de Front Door en 0 % para `40.70.28.83:8888` (orchestra-ws, wsdc) y `20.122.164.195:9090` (API Gateway). Quedan fuera de la alerta de salud hasta corregir el sondeo; hacerlo antes de A-45 | ⚠️ revisar |
+| 2026-12-30 16:4x | Hallazgo | `/reports-frontend/rest/api/request-map/status` en Orchestra devuelve 500 unas 2 veces por minuto (1,434 en 12 h) | ⚠️ revisar |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
