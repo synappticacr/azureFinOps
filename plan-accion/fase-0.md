@@ -320,6 +320,8 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-30 16:4x | Hallazgo | Sondeo de salud de Front Door en 0 % para `40.70.28.83:8888` (orchestra-ws, wsdc) y `20.122.164.195:9090` (API Gateway). Quedan fuera de la alerta de salud hasta corregir el sondeo; hacerlo antes de A-45 | ⚠️ revisar |
 | 2026-12-30 16:4x | Hallazgo | `/reports-frontend/rest/api/request-map/status` en Orchestra devuelve 500 unas 2 veces por minuto (1,434 en 12 h) | ⚠️ revisar |
 
+| 2026-12-30 17:0x | A-03 | Alerta de anomalías `anomalias-diarias`: destinatarios solo jporras y correo del CTO (se quita soporte) | ✅ |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
