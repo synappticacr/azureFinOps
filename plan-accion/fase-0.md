@@ -310,6 +310,9 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 
 | 2026-12-30 14:4x | A-02 2b | Activación de WAL programada en la VM (`systemd` `pg-wal-activacion`, 2026-12-31 02:00 UTC = 30/12 20:00 Costa Rica). Revierte si PostgreSQL no levanta; publica `pgbackup/wal_fallo` si algo falla o Orchestra no se reconecta. Cancelar antes: `systemctl stop pg-wal-activacion.timer` | ⏳ verificar |
 
+| 2026-12-30 16:00 | A-03 | Disco de `vm-synapptica-prod` (vía clásica): `law-vm-synapptica`, Azure Monitor Agent 1.47, `dcr-vm-synapptica-discos` (espacio libre por unidad cada 5 min) y alertas `…-disco-15` y `…-disco-5` hacia `ag-vm-synapptica-prod`. ≈ 2 USD/mes | ✅ |
+| 2026-12-30 16:03 | Hallazgo | **`D:` (disco de datos, 128 GB Premium P10) con 6.3 % libre (≈ 8 GB)**; `C:` con 31.8 %. Ampliar a P15 (256 GB): 34.56 vs 17.92 USD/mes (+16.64/mes, +199.68/año, lista West US 2). Se puede ampliar sin detener la VM; no se puede reducir después | ⚠️ decidir |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
