@@ -304,6 +304,8 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-30 00:5x | A-02 2b | `/usr/local/bin/pg-wal.sh` y `/etc/cron.d/pg-wal` (full domingo, diff diario a las 06:30 UTC, verificación cada 15 min) y alerta `alerta-pg-wal-fallo` | ✅ |
 | 2026-12-30 00:5x | A-02 1 | Primer backup completo de `vm-orch-central`, `vm-frontend` y `vm-api-gw`; `portal-synapptica` en curso | ✅ |
 
+| 2026-12-30 02:00 | A-02 2b | Activación de WAL **no ejecutada**: el token de Azure había vencido y no se cargó uno nuevo. PostgreSQL sin reiniciar, `archive_mode = off` | ⏸️ reprogramar |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
