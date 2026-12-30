@@ -299,6 +299,11 @@ Ejecutado por Claude desde la sesión cloud con token de ARM del CTO (ADR-0005).
 | 2026-12-29 23:10 | A-02 2a | Rol *Monitoring Metrics Publisher* (solo sobre `vm-sql-server`) y alerta `alerta-pg-dump-fallo` (severidad 1, a `ag-finops`) si la métrica `pgbackup/fallo` > 0 | ✅ |
 | 2026-12-29 23:12 | A-02 2a | `pg-backup.sh` v2: publica `pgbackup/fallo` (0/1) y `pgbackup/tamano_mb`. Prueba: `fallo = 0`, 145 MB, visible en Azure Monitor | ✅ |
 
+| 2026-12-30 00:5x | A-02 2a | Regla de borrado a 30 días limitada a `pg-backups/dumps/` (antes cubría todo el contenedor y habría dañado el repositorio de pgBackRest) | ✅ |
+| 2026-12-30 00:5x | A-02 2b | pgBackRest 2.60.2 en `vm-sql-server` con identidad administrada; stanza `bcr` creada en `pg-backups/pgbackrest/`. Retención 14 días, zstd, `archive-push-queue-max` 8 GiB. PostgreSQL sin reiniciar | ✅ |
+| 2026-12-30 00:5x | A-02 2b | `/usr/local/bin/pg-wal.sh` y `/etc/cron.d/pg-wal` (full domingo, diff diario a las 06:30 UTC, verificación cada 15 min) y alerta `alerta-pg-wal-fallo` | ✅ |
+| 2026-12-30 00:5x | A-02 1 | Primer backup completo de `vm-orch-central`, `vm-frontend` y `vm-api-gw`; `portal-synapptica` en curso | ✅ |
+
 **Límite de la alerta:** avisa cuando el script corre y falla. No avisa si el cron deja de ejecutarse; si la VM
 se apaga, avisa `alerta-resource-health-vms-prod`.
 
